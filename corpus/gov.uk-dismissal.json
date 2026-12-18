@@ -1,0 +1,72 @@
+{
+  "fmt": "estate.data",
+  "ver": 1,
+  "kind": "policylens.policydoc",
+  "updated_at": "2026-12-18T23:24:11Z",
+  "data": {
+    "source": "public",
+    "doc_type": "hr_policy",
+    "version_history": [
+      {
+        "retrieved_at": "2012-04-05T10:48:48Z",
+        "content_hash": "wayback:WET5JXDC3P3CCMIBCPEKVNX6BGX2QE6U",
+        "origin_url": "https://web.archive.org"
+      },
+      {
+        "retrieved_at": "2026-11-18T10:54:18Z",
+        "content_hash": "wayback:QARDIRFKPYUQCKJEFOPVCOIXSDEZ2Q2C",
+        "origin_url": "https://web.archive.org"
+      },
+      {
+        "retrieved_at": "2026-12-18T23:24:11Z",
+        "content_hash": "sha256:efa6352891baf3b0fd6dd3d52ec742c284058f39d4eb35ceea15bc0dba344cc6",
+        "origin_url": "https://www.gov.uk/dismissal"
+      }
+    ],
+    "sections": [
+      {
+        "id": "s1",
+        "heading": "Dismissal: your rights: Overview - GOV.UK",
+        "text": "Dismissal: your rights: Overview - GOV.UK\n\nSkip to main content",
+        "normative_sentences": []
+      },
+      {
+        "id": "s2",
+        "heading": "Overview",
+        "text": "A dismissal is when your employment comes to an end in one of the following ways:\n\nyour employer ends your employment (also called ‘being sacked’ or ‘fired’)\n\na fixed-term or limited-term contract expires without renewal\n\nyou resign because of a serious breach in your employment contract - known as constructive dismissal\n\nFor a dismissal to be fair, your employer must be able to show they have:\n\na valid, fair reason for dismissing you that they can justify\n\nacted reasonably in all the circumstances\n\nActing reasonably means that your employer must have followed a fair procedure. Their decision to dismiss you must also be one that a reasonable employer could make in the same circumstances. This usually means that they must:\n\nbe consistent - for example, not dismiss you for doing something that they let other employees do\n\ninvestigate a situation fully before dismissing you - for example, if a complaint was made about you\n\nIf your employer did not have a fair reason for dismissing you, or did not act reasonably, you may be able to make an unfair dismissal claim to an employment tribunal. You should try to resolve the issue directly with your employer first.\n\nIf you’re a part-time or fixed-term worker, you cannot be treated less favourably than a full-time or permanent employee.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s3",
+        "heading": "Automatically unfair reasons for dismissal",
+        "text": "There are some reasons for dismissal that are classed as automatically unfair, such as being dismissed because you are pregnant or because you acted as a trade union representative.\n\nIf you’re dismissed for an automatically unfair reason, you can usually make a claim from your first day of employment.\n\nView a printable version of the whole guide",
+        "normative_sentences": []
+      },
+      {
+        "id": "s4",
+        "heading": "Is this page useful?",
+        "text": "Maybe\n\nYes this page is useful\n\nNo this page is not useful\n\nThank you for your feedback\n\nReport a problem with this page",
+        "normative_sentences": []
+      },
+      {
+        "id": "s5",
+        "heading": "Help us improve GOV.UK",
+        "text": "Do not include personal or financial information like your National Insurance number or credit card details.\n\nThis field is for robots only. Please leave blank\n\nWhat were you doing?\n\nWhat went wrong?\n\nSend\n\nCancel",
+        "normative_sentences": []
+      },
+      {
+        "id": "s6",
+        "heading": "Help us improve GOV.UK",
+        "text": "To help us improve GOV.UK, we’d like to know more about your visit today.\nPlease fill in this survey (opens in a new tab).\n\nCancel",
+        "normative_sentences": []
+      }
+    ],
+    "defined_terms": {},
+    "cross_refs": [],
+    "metadata": {
+      "owner": null,
+      "approved_at": null,
+      "review_cycle": null
+    }
+  }
+}

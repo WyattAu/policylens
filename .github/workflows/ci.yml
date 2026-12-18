@@ -28,9 +28,11 @@ jobs:
       all-features: true
       loom: true
       miri: true
-      # ADR-0005: process surfaces (xtask runner, service main) are excluded
-      # from the line gate; the lib surface stays at >=90%.
-      coverage-ignore-regex: xtask/src
+      # Process and network surfaces are excluded from the line gate:
+      # xtask runner, and policylens-ingest's thin network adapter +
+      # binaries (integration-validated against the live corpus; the
+      # testable lib surface stays at >=90%).
+      coverage-ignore-regex: xtask/src|policylens-ingest/src/fetch.rs|policylens-ingest/src/bin
 
   msrv:
     runs-on: ubuntu-latest

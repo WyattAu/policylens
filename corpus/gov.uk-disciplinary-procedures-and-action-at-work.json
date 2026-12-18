@@ -1,0 +1,66 @@
+{
+  "fmt": "estate.data",
+  "ver": 1,
+  "kind": "policylens.policydoc",
+  "updated_at": "2026-12-18T23:24:11Z",
+  "data": {
+    "source": "public",
+    "doc_type": "hr_policy",
+    "version_history": [
+      {
+        "retrieved_at": "2012-10-30T13:15:28Z",
+        "content_hash": "wayback:U4VPWPYKMIQVAQV54SOGYQSZ3RERSK5A",
+        "origin_url": "https://web.archive.org"
+      },
+      {
+        "retrieved_at": "2026-10-13T09:34:14Z",
+        "content_hash": "wayback:LDY7PHHHZ7NAX2Y25FOFHTI7XG6VPVJ3",
+        "origin_url": "https://web.archive.org"
+      },
+      {
+        "retrieved_at": "2026-12-18T23:24:11Z",
+        "content_hash": "sha256:74bb22400e74f580839f2d5a3ab7927f30ac0f09510f5b748200c9abd5e58908",
+        "origin_url": "https://www.gov.uk/disciplinary-procedures-and-action-at-work"
+      }
+    ],
+    "sections": [
+      {
+        "id": "s1",
+        "heading": "Disciplinary procedures and action against you at work: Overview - GOV.UK",
+        "text": "Disciplinary procedures and action against you at work: Overview - GOV.UK\n\nSkip to main content",
+        "normative_sentences": []
+      },
+      {
+        "id": "s2",
+        "heading": "Overview",
+        "text": "Your employer could start formal disciplinary action against you if they have concerns about your work, conduct or absence.\n\nBefore taking formal disciplinary action or dismissing you, your employer may try to raise the matter informally with you. However, they can go straight to their formal disciplinary or dismissal procedures.\n\nDisciplinary procedures are a set way for an employer to deal with disciplinary issues. They should include a disciplinary hearing where you’re given a chance to explain your side of the story.\n\nThere should also be a chance to appeal any disciplinary action your employer decides to take.\n\nView a printable version of the whole guide",
+        "normative_sentences": []
+      },
+      {
+        "id": "s3",
+        "heading": "Is this page useful?",
+        "text": "Maybe\n\nYes this page is useful\n\nNo this page is not useful\n\nThank you for your feedback\n\nReport a problem with this page",
+        "normative_sentences": []
+      },
+      {
+        "id": "s4",
+        "heading": "Help us improve GOV.UK",
+        "text": "Do not include personal or financial information like your National Insurance number or credit card details.\n\nThis field is for robots only. Please leave blank\n\nWhat were you doing?\n\nWhat went wrong?\n\nSend\n\nCancel",
+        "normative_sentences": []
+      },
+      {
+        "id": "s5",
+        "heading": "Help us improve GOV.UK",
+        "text": "To help us improve GOV.UK, we’d like to know more about your visit today.\nPlease fill in this survey (opens in a new tab).\n\nCancel",
+        "normative_sentences": []
+      }
+    ],
+    "defined_terms": {},
+    "cross_refs": [],
+    "metadata": {
+      "owner": null,
+      "approved_at": null,
+      "review_cycle": null
+    }
+  }
+}

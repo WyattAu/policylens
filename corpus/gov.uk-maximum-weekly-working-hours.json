@@ -1,0 +1,78 @@
+{
+  "fmt": "estate.data",
+  "ver": 1,
+  "kind": "policylens.policydoc",
+  "updated_at": "2026-12-18T23:24:11Z",
+  "data": {
+    "source": "public",
+    "doc_type": "hr_policy",
+    "version_history": [
+      {
+        "retrieved_at": "2012-04-05T10:42:02Z",
+        "content_hash": "wayback:WLYTWAMVPIPZE27EP5RNWECFLGCFTRZJ",
+        "origin_url": "https://web.archive.org"
+      },
+      {
+        "retrieved_at": "2026-11-13T11:58:34Z",
+        "content_hash": "wayback:EUL3WDH6MMYIEVZ6FS4S5QD2E2P5J7PC",
+        "origin_url": "https://web.archive.org"
+      },
+      {
+        "retrieved_at": "2026-12-18T23:24:11Z",
+        "content_hash": "sha256:4481e25590a4a472124664816ebd796a081c9b0072ac35d34737fe2bf8ec2713",
+        "origin_url": "https://www.gov.uk/maximum-weekly-working-hours"
+      }
+    ],
+    "sections": [
+      {
+        "id": "s1",
+        "heading": "Maximum weekly working hours: Overview - GOV.UK",
+        "text": "Maximum weekly working hours: Overview - GOV.UK\n\nSkip to main content",
+        "normative_sentences": []
+      },
+      {
+        "id": "s2",
+        "heading": "Overview",
+        "text": "You cannot work more than 48 hours a week on average - normally averaged over 17 weeks. This law is sometimes called the ‘working time directive’ or ‘working time regulations’.\n\nYou can choose to work more by opting out of the 48-hour week.\n\nIf you’re under 18, you cannot work more than 8 hours a day or 40 hours a week.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s3",
+        "heading": "Exceptions",
+        "text": "You may have to work more than 48 hours a week on average if you work in a job:\n\nwhere 24-hour staffing is required\n\nin the armed forces, emergency services or police\n\nin security and surveillance\n\nas a domestic servant in a private household\n\nas a seafarer, sea-fisherman or worker on vessels on inland waterways\n\nwhere working time is not measured and you’re in control, for example you’re a managing executive with control over your decisions\n\nContact the Advisory, Conciliation and Arbitration Service (Acas) helpline to get further advice on working hours.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s4",
+        "heading": "What employers must do",
+        "text": "Your employer needs to keep some records about working hours. Visit the Acas website for information about the records they need to keep.\n\nView a printable version of the whole guide",
+        "normative_sentences": []
+      },
+      {
+        "id": "s5",
+        "heading": "Is this page useful?",
+        "text": "Maybe\n\nYes this page is useful\n\nNo this page is not useful\n\nThank you for your feedback\n\nReport a problem with this page",
+        "normative_sentences": []
+      },
+      {
+        "id": "s6",
+        "heading": "Help us improve GOV.UK",
+        "text": "Do not include personal or financial information like your National Insurance number or credit card details.\n\nThis field is for robots only. Please leave blank\n\nWhat were you doing?\n\nWhat went wrong?\n\nSend\n\nCancel",
+        "normative_sentences": []
+      },
+      {
+        "id": "s7",
+        "heading": "Help us improve GOV.UK",
+        "text": "To help us improve GOV.UK, we’d like to know more about your visit today.\nPlease fill in this survey (opens in a new tab).\n\nCancel",
+        "normative_sentences": []
+      }
+    ],
+    "defined_terms": {},
+    "cross_refs": [],
+    "metadata": {
+      "owner": null,
+      "approved_at": null,
+      "review_cycle": null
+    }
+  }
+}

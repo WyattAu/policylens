@@ -25,6 +25,17 @@ original rather than fork logic locally.
 | Report rendering | plain templates | markdown out; `ldir-md`/`docs-core` are doc-site machinery, too heavy for finding reports |
 | Keys | `~/.config/opencode/keys/` | 0600 per-service files; no LLM key file exists yet, must be provisioned before first LLM pass |
 
+**Addendum (2026-12-18, build-order step 3)**: two deviations recorded
+at implementation. (1) PDF *text extraction* uses `pdf-extract`
+(crates.io; estate precedent in clawdius/ironclaw) because
+`suture-driver-pdf`'s public surface is page-level diff and merge, not
+extraction; `suture-driver-pdf` remains the planned engine for
+report-stage version diffs. (2) The estate.data envelope is implemented
+in `policylens-ingest::envelope` per the estate data standard because
+`clawdius-core` `datafmt` is not published to crates.io; files are
+format-identical, and the crate name `datafmt` returns as a dependency
+if it publishes.
+
 ## Alternatives Considered
 
 ### Implement as a crawlkit plugin

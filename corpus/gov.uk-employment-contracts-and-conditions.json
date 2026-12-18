@@ -1,0 +1,72 @@
+{
+  "fmt": "estate.data",
+  "ver": 1,
+  "kind": "policylens.policydoc",
+  "updated_at": "2026-12-18T23:24:11Z",
+  "data": {
+    "source": "public",
+    "doc_type": "hr_policy",
+    "version_history": [
+      {
+        "retrieved_at": "2012-03-06T10:19:33Z",
+        "content_hash": "wayback:RSL3RDPH3KYILOTZZK4ZELXTDC4TNKBU",
+        "origin_url": "https://web.archive.org"
+      },
+      {
+        "retrieved_at": "2026-12-07T22:51:04Z",
+        "content_hash": "wayback:KYXF3CQQBKEDHMLMFOX65ZU4A4R37DWB",
+        "origin_url": "https://web.archive.org"
+      },
+      {
+        "retrieved_at": "2026-12-18T23:24:11Z",
+        "content_hash": "sha256:fb8a22178b2c393c4c5a07bdbc56ee208453d768a657bfef52f5c9338ff9e9e3",
+        "origin_url": "https://www.gov.uk/employment-contracts-and-conditions"
+      }
+    ],
+    "sections": [
+      {
+        "id": "s1",
+        "heading": "Employment contracts: Overview - GOV.UK",
+        "text": "Employment contracts: Overview - GOV.UK\n\nSkip to main content",
+        "normative_sentences": []
+      },
+      {
+        "id": "s2",
+        "heading": "Overview",
+        "text": "All employees have an employment contract with their employer. A contract is an agreement that sets out an employee’s:\n\nemployment conditions\n\nrights\n\nresponsibilities\n\nduties\n\nThese are called the ‘terms’ of the contract.\n\nEmployees and employers must stick to a contract until it ends (for example, by an employer or employee giving notice or an employee being dismissed) or until the terms are changed (usually by agreement between the employee and employer).\n\nIf a person has an agreement to do some work for someone (like paint their house), this is not an employment contract but a ‘contract to provide services’.\n\nFind out more about employment contracts on the Acas (Advisory, Conciliation and Arbitration Service) website.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s3",
+        "heading": "Accepting a contract",
+        "text": "As soon as someone accepts a job offer they have a contract with their employer. An employment contract does not have to be written down.\n\nView a printable version of the whole guide",
+        "normative_sentences": []
+      },
+      {
+        "id": "s4",
+        "heading": "Is this page useful?",
+        "text": "Maybe\n\nYes this page is useful\n\nNo this page is not useful\n\nThank you for your feedback\n\nReport a problem with this page",
+        "normative_sentences": []
+      },
+      {
+        "id": "s5",
+        "heading": "Help us improve GOV.UK",
+        "text": "Do not include personal or financial information like your National Insurance number or credit card details.\n\nThis field is for robots only. Please leave blank\n\nWhat were you doing?\n\nWhat went wrong?\n\nSend\n\nCancel",
+        "normative_sentences": []
+      },
+      {
+        "id": "s6",
+        "heading": "Help us improve GOV.UK",
+        "text": "To help us improve GOV.UK, we’d like to know more about your visit today.\nPlease fill in this survey (opens in a new tab).\n\nCancel",
+        "normative_sentences": []
+      }
+    ],
+    "defined_terms": {},
+    "cross_refs": [],
+    "metadata": {
+      "owner": null,
+      "approved_at": null,
+      "review_cycle": null
+    }
+  }
+}

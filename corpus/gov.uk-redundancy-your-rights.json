@@ -1,0 +1,72 @@
+{
+  "fmt": "estate.data",
+  "ver": 1,
+  "kind": "policylens.policydoc",
+  "updated_at": "2026-12-18T23:24:11Z",
+  "data": {
+    "source": "public",
+    "doc_type": "hr_policy",
+    "version_history": [
+      {
+        "retrieved_at": "2019-10-06T18:59:50Z",
+        "content_hash": "wayback:AI4THX5A2SD4L4JKML2YWY5K5DXU477R",
+        "origin_url": "https://web.archive.org"
+      },
+      {
+        "retrieved_at": "2026-12-05T22:09:42Z",
+        "content_hash": "wayback:CHZQD5NIICLT54KS4EPXP2GN6JEV2OUQ",
+        "origin_url": "https://web.archive.org"
+      },
+      {
+        "retrieved_at": "2026-12-18T23:24:11Z",
+        "content_hash": "sha256:2c9d9cd77d6d81d294dd975b75c08211a78fb6aee063cd71da81d7ceb4c29a4c",
+        "origin_url": "https://www.gov.uk/redundancy-your-rights"
+      }
+    ],
+    "sections": [
+      {
+        "id": "s1",
+        "heading": "Redundancy: your rights: Overview - GOV.UK",
+        "text": "Redundancy: your rights: Overview - GOV.UK\n\nSkip to main content",
+        "normative_sentences": []
+      },
+      {
+        "id": "s2",
+        "heading": "Overview",
+        "text": "Redundancy is a form of dismissal from your job. It happens when employers need to reduce their workforce.\n\nIf you’re being made redundant, you might be eligible for certain things, including:\n\nredundancy pay\n\na notice period\n\na consultation with your employer\n\nthe option to move into a different job\n\ntime off to find a new job\n\nYou also have specific rights if your employer is insolvent.\n\nYou must be selected for redundancy in a fair way, for example because of your level of experience or capability to do the job.\n\nYou cannot be selected because of age, gender, or if you’re disabled or pregnant. If you are, this could be classed as an unfair dismissal.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s3",
+        "heading": "Get advice",
+        "text": "You can get advice on redundancy from Acas (Advisory, Conciliation and Arbitration Service) or Citizens Advice.\n\nView a printable version of the whole guide",
+        "normative_sentences": []
+      },
+      {
+        "id": "s4",
+        "heading": "Is this page useful?",
+        "text": "Maybe\n\nYes this page is useful\n\nNo this page is not useful\n\nThank you for your feedback\n\nReport a problem with this page",
+        "normative_sentences": []
+      },
+      {
+        "id": "s5",
+        "heading": "Help us improve GOV.UK",
+        "text": "Do not include personal or financial information like your National Insurance number or credit card details.\n\nThis field is for robots only. Please leave blank\n\nWhat were you doing?\n\nWhat went wrong?\n\nSend\n\nCancel",
+        "normative_sentences": []
+      },
+      {
+        "id": "s6",
+        "heading": "Help us improve GOV.UK",
+        "text": "To help us improve GOV.UK, we’d like to know more about your visit today.\nPlease fill in this survey (opens in a new tab).\n\nCancel",
+        "normative_sentences": []
+      }
+    ],
+    "defined_terms": {},
+    "cross_refs": [],
+    "metadata": {
+      "owner": null,
+      "approved_at": null,
+      "review_cycle": null
+    }
+  }
+}

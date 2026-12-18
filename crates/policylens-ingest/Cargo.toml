@@ -1,6 +1,6 @@
 [package]
 name = "policylens-ingest"
-description = "Ingestion adapters: public scrape path and internal export path, emitting canonical PolicyDoc (ADR-0008); build-order step 3"
+description = "Ingestion adapters: public scrape path and internal export path, emitting canonical PolicyDoc (ADR-0008); io-lanes lane 3 (fetch IO behind fetch-kit)"
 version.workspace = true
 edition.workspace = true
 rust-version.workspace = true
@@ -10,7 +10,14 @@ repository.workspace = true
 
 [dependencies]
 policylens-core.workspace = true
-serde_json = "1"
+serde.workspace = true
+serde_json.workspace = true
+fetch-kit.workspace = true
+pdf-extract.workspace = true
+sha2.workspace = true
+time.workspace = true
+tokio.workspace = true
+thiserror.workspace = true
 
 [lints]
 workspace = true

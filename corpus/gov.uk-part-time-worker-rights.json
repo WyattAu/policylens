@@ -1,0 +1,78 @@
+{
+  "fmt": "estate.data",
+  "ver": 1,
+  "kind": "policylens.policydoc",
+  "updated_at": "2026-12-18T23:24:11Z",
+  "data": {
+    "source": "public",
+    "doc_type": "hr_policy",
+    "version_history": [
+      {
+        "retrieved_at": "2012-04-05T10:40:43Z",
+        "content_hash": "wayback:ILYQAJYWP7Z6YS5PFJHP2QDOJISSFTKQ",
+        "origin_url": "https://web.archive.org"
+      },
+      {
+        "retrieved_at": "2026-12-08T19:40:05Z",
+        "content_hash": "wayback:VW4EUWRC5V56BXYWX44OOLI2I55WXAW5",
+        "origin_url": "https://web.archive.org"
+      },
+      {
+        "retrieved_at": "2026-12-18T23:24:11Z",
+        "content_hash": "sha256:bdb84d99fcf96c0c892acefd66ffe2ec5641f3bd143cb959a8a8f76dc271fa44",
+        "origin_url": "https://www.gov.uk/part-time-worker-rights"
+      }
+    ],
+    "sections": [
+      {
+        "id": "s1",
+        "heading": "Part-time workers' rights - GOV.UK",
+        "text": "Part-time workers' rights - GOV.UK\n\nSkip to main content",
+        "normative_sentences": []
+      },
+      {
+        "id": "s2",
+        "heading": "Part-time workers' rights",
+        "text": "Part-time workers are protected from being treated less favourably than equivalent full-time workers just because they’re part time.\n\nA part-time worker is someone who works fewer hours than a full-time worker. There is no specific number of hours that makes someone full or part-time, but a full-time worker will usually work 35 hours or more a week.\n\nPart-time workers should get the same treatment for:\n\npay rates (including sick pay, maternity, paternity and adoption leave and pay)\n\npension opportunities and benefits\n\nholidays\n\ntraining and career development\n\nselection for promotion and transfer, or for redundancy\n\nopportunities for career breaks\n\nSome benefits are applied ‘pro rata’ (in proportion to hours worked). For example, if a full-time worker gets a £1,000 Christmas bonus, and a part-time worker works half the number of hours, they should get £500.\n\nOvertime pay - part-time workers may not get overtime pay until they’ve worked over the normal hours of a full-time worker.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s3",
+        "heading": "When employers can treat part-time workers differently",
+        "text": "There are some situations when employers do not have to treat part-time workers in the same way as full-time employees. In these situations the employer must be able to show there is a good reason to do so - this is called ‘objective justification’.\n\nExample\n\nAn employer may provide health insurance for full-time employees but not part-timers if this can be objectively justified.\n\nTheir reason may be that the costs involved are disproportionate to the benefits part-timers are entitled to.\n\nIn this case the employer may come up with an alternative like asking the part-time worker to make a contribution to the extra cost.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s4",
+        "heading": "If a part-time worker’s been treated less favourably",
+        "text": "Part-time workers should first discuss this with their employer or trade union representative.\n\nThey have the right to get a written statement of reasons for the treatment from their employer. The request should be in writing and the employer must write back within 21 days.\n\nIf the worker is not satisfied that the reason given was objectively justified, they may be able to take a case to an employment tribunal.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s5",
+        "heading": "Is this page useful?",
+        "text": "Maybe\n\nYes this page is useful\n\nNo this page is not useful\n\nThank you for your feedback\n\nReport a problem with this page",
+        "normative_sentences": []
+      },
+      {
+        "id": "s6",
+        "heading": "Help us improve GOV.UK",
+        "text": "Do not include personal or financial information like your National Insurance number or credit card details.\n\nThis field is for robots only. Please leave blank\n\nWhat were you doing?\n\nWhat went wrong?\n\nSend\n\nCancel",
+        "normative_sentences": []
+      },
+      {
+        "id": "s7",
+        "heading": "Help us improve GOV.UK",
+        "text": "To help us improve GOV.UK, we’d like to know more about your visit today.\nPlease fill in this survey (opens in a new tab).\n\nCancel",
+        "normative_sentences": []
+      }
+    ],
+    "defined_terms": {},
+    "cross_refs": [],
+    "metadata": {
+      "owner": null,
+      "approved_at": null,
+      "review_cycle": null
+    }
+  }
+}

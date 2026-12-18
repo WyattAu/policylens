@@ -1,0 +1,50 @@
+[
+  {
+    "url": "https://www.gov.uk/holiday-entitlement-rights",
+    "note": "gov.uk statutory holiday entitlement (verified static)"
+  },
+  {
+    "url": "https://www.gov.uk/maximum-weekly-working-hours",
+    "note": "gov.uk working hours (verified static)"
+  },
+  {
+    "url": "https://www.gov.uk/disciplinary-procedures-and-action-at-work",
+    "note": "gov.uk disciplinary procedures (verified static)"
+  },
+  {
+    "url": "https://www.gov.uk/redundancy-your-rights",
+    "note": "gov.uk redundancy rights (verified static)"
+  },
+  {
+    "url": "https://www.apple.com/legal/privacy/en-ww/",
+    "note": "Apple privacy policy landing (verified static)"
+  },
+  {
+    "url": "https://www.gov.uk/dismissal",
+    "note": "gov.uk dismissal rules"
+  },
+  {
+    "url": "https://www.gov.uk/employment-contracts-and-conditions",
+    "note": "gov.uk employment contracts"
+  },
+  {
+    "url": "https://www.gov.uk/part-time-worker-rights",
+    "note": "gov.uk part-time worker rights (scope population)"
+  },
+  {
+    "url": "https://www.gov.uk/whistleblowing",
+    "note": "gov.uk whistleblowing (retaliation language)"
+  },
+  {
+    "url": "https://www.gov.uk/employment-status",
+    "note": "gov.uk employment status"
+  },
+  {
+    "url": "https://www.python.org/psf/codeofconduct/",
+    "note": "Python Software Foundation code of conduct (static)"
+  },
+  {
+    "url": "https://www.rust-lang.org/policies/code-of-conduct",
+    "note": "Rust project code of conduct (static)"
+  }
+]
