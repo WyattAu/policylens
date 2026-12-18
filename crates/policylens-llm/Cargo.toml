@@ -1,0 +1,13 @@
+[package]
+name = "policylens-llm"
+description = "Grounded LLM passes: exception classification, loophole hypotheses with counter-scenarios, contradiction detection (ADR-0004, ADR-0010); build-order step 2"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+
+[lints]
+workspace = true
+

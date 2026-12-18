@@ -1,6 +1,7 @@
 # policylens
 
-**Status**: design phase; no code yet. Read [ARCHITECTURE.md](ARCHITECTURE.md).
+**Status**: build-order step 1 complete; steps 2 to 4 pending. Read
+[ARCHITECTURE.md](ARCHITECTURE.md).
 
 A policy-document analyzer: ingests company policies (public scrape,
 internal export), detects textual defects that weaken enforcement or

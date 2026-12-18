@@ -1,0 +1,40 @@
+{
+  "source": "public",
+  "doc_type": "code_of_conduct",
+  "version_history": [
+    {
+      "retrieved_at": "2026-12-18T00:00:00Z",
+      "content_hash": "sha256:fixture-conduct-v1",
+      "origin_url": "https://example.com/conduct"
+    }
+  ],
+  "sections": [
+    {
+      "id": "s1",
+      "heading": "Scope and Reporting",
+      "text": "This policy applies to all employees. Managers may provide annual training. Reports must be handled promptly.",
+      "normative_sentences": []
+    },
+    {
+      "id": "s2",
+      "heading": "Violations",
+      "text": "The Chief Compliance Officer may waive violations at their sole discretion. Exceptions may be granted in exceptional circumstances. Failure to comply within 3 business days may result in review.",
+      "normative_sentences": []
+    },
+    {
+      "id": "s3",
+      "heading": "Definitions",
+      "text": "For the purposes of this policy, terms have the meanings given in the employee handbook.",
+      "normative_sentences": []
+    }
+  ],
+  "defined_terms": {
+    "Harassment": "s3"
+  },
+  "cross_refs": ["s1"],
+  "metadata": {
+    "owner": null,
+    "approved_at": null,
+    "review_cycle": null
+  }
+}

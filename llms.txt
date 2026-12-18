@@ -1,0 +1,19 @@
+# policylens
+
+> policylens: policy-document flaw and loophole analyzer. Ingests
+> company policies (public scrape, internal export), detects the nine
+> defect classes that weaken enforcement, and emits grounded redline
+> reports.
+
+Part of the WyattAu estate: composes `fetchkit`, `suture-driver-pdf`,
+`llm-kit`, and `clawdius-core` `datafmt`; state uses the estate.data v1
+envelope; tier-a gates.
+
+## Docs
+
+- [README](https://github.com/WyattAu/policylens/blob/main/README.md): what the tool does
+- [ARCHITECTURE](https://github.com/WyattAu/policylens/blob/main/ARCHITECTURE.md): pipeline, module map, the nine defect classes
+- [ADRs](https://github.com/WyattAu/policylens/blob/main/docs/adr/README.md): decision record, 0001 to 0010
+- [REQUIREMENTS](https://github.com/WyattAu/policylens/blob/main/REQUIREMENTS.md): REQ-tagged requirements and traceability
+- [AGENTS.md](https://github.com/WyattAu/policylens/blob/main/AGENTS.md): instructions for AI agents
+- [OMNI-CORE](https://github.com/WyattAu/engineering-standards/blob/main/OMNI-CORE.md): the estate-wide contract

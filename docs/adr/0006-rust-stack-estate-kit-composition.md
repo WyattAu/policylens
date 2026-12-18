@@ -1,7 +1,7 @@
 # ADR-0006: Rust-first stack composing estate kits; no Python analysis layer
 
 **Date**: 2026-12-18
-**Status**: proposed
+**Status**: accepted
 **Deciders**: wyatt (operator), policylens design session
 
 ## Context

@@ -1,0 +1,26 @@
+[package]
+name = "policylens-core"
+description = "Pure-logic core for policylens: canonical PolicyDoc schema, deterministic defect passes, quote-or-reject grounding gate (L0 pattern, io-lanes lane 4)"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+
+[features]
+default = ["std"]
+# std — gates anything needing the OS. policylens-core has no OS items:
+# the whole crate is alloc-only, so --no-default-features must compile.
+std = []
+
+[dependencies]
+serde.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true
+proptest.workspace = true
+
+[lints]
+workspace = true

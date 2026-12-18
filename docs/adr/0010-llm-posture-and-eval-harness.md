@@ -1,7 +1,7 @@
 # ADR-0010: LLM provider posture and evaluation harness
 
 **Date**: 2026-12-18
-**Status**: proposed
+**Status**: accepted
 **Deciders**: wyatt (operator), policylens design session
 
 ## Context

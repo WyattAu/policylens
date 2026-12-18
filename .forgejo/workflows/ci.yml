@@ -1,0 +1,21 @@
+# Forgejo mirror of .github/workflows/ci.yml: same reusable estate
+# workflow call, same least-privilege posture. Kept in sync by hand;
+# scripts/check-contract.sh verifies both forges declare permissions.
+name: CI
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  quality:
+    uses: WyattAu/engineering-standards/.github/workflows/rust-kit.yml@kit-v1
+    with:
+      tier: a
+      all-features: true
+      loom: true
+      miri: true
+      coverage-ignore-regex: xtask/src

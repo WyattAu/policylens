@@ -1,7 +1,7 @@
 # ADR-0009: Repo shape, naming, tier, and docs convention
 
 **Date**: 2026-12-18
-**Status**: proposed
+**Status**: accepted
 **Deciders**: wyatt (operator), policylens design session
 
 ## Context

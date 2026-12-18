@@ -1,7 +1,7 @@
 # ADR-0007: Estate kit composition map and the content-hash cache gap
 
 **Date**: 2026-12-18
-**Status**: proposed
+**Status**: accepted
 **Deciders**: wyatt (operator), policylens design session
 
 ## Context

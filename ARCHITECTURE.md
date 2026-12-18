@@ -1,6 +1,7 @@
 # ARCHITECTURE.md: policylens
 
-**Status**: draft (design phase; no code yet)
+**Status**: build-order step 1 complete (`policylens-core`: schema,
+static passes, grounding gate, fixtures); steps 2 to 4 pending.
 **Decisions**: see [docs/adr/README.md](docs/adr/README.md)
 
 ## What this is

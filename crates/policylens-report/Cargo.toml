@@ -1,0 +1,15 @@
+[package]
+name = "policylens-report"
+description = "Redline report rendering: per-policy scorecards, cross-corpus summary, version diffs (ADR-0001); build-order step 4"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+
+[dependencies]
+policylens-core.workspace = true
+
+[lints]
+workspace = true

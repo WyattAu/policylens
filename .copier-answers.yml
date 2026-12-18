@@ -1,0 +1,5 @@
+_commit: a6d952e
+_src_path: /home/wyatt/dev/src/github.com/WyattAu/OmniRust-template
+exclude:
+- copier.yml
+project_name: policylens

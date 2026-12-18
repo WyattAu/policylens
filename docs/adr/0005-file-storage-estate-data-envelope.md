@@ -1,7 +1,7 @@
 # ADR-0005: File storage with estate.data v1 envelope, no database
 
 **Date**: 2026-12-18
-**Status**: proposed
+**Status**: accepted
 **Deciders**: wyatt (operator), policylens design session
 
 ## Context

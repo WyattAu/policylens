@@ -1,7 +1,7 @@
 # ADR-0008: Ingestion architecture and known gaps (OCR, version history)
 
 **Date**: 2026-12-18
-**Status**: proposed
+**Status**: accepted
 **Deciders**: wyatt (operator), policylens design session
 
 ## Context

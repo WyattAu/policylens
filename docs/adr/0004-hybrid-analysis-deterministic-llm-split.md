@@ -1,7 +1,7 @@
 # ADR-0004: Hybrid analysis: deterministic passes plus grounded LLM passes
 
 **Date**: 2026-12-18
-**Status**: proposed
+**Status**: accepted
 **Deciders**: wyatt (operator), policylens design session
 
 ## Context
