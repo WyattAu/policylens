@@ -5,7 +5,7 @@ name: security
 
 on:
   push:
-    branches: [main]
+    branches: [main, master]
   pull_request:
   # merge_group: GitHub merge queues validate a grouped future state of main;
   # without this trigger the queue would wait forever for checks that never

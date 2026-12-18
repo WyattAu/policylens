@@ -6,7 +6,7 @@ on:
   schedule:
     - cron: "30 6 * * 3" # Wednesdays 06:30 UTC
   push:
-    branches: [main]
+    branches: [main, master]
 
 permissions: read-all
 
