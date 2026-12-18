@@ -1,0 +1,17 @@
+# Architecture Decision Records: policylens
+
+Index of all ADRs. Statuses follow the proposed → accepted →
+deprecated/superseded lifecycle.
+
+| ADR | Title | Status | Date |
+|-----|-------|--------|------|
+| [0001](0001-dual-corpus-redline-reports.md) | Dual-corpus scope with redline-report output | accepted | 2026-12-18 |
+| [0002](0002-canonical-policydoc-schema-seam.md) | Canonical PolicyDoc schema as the single seam | accepted | 2026-12-18 |
+| [0003](0003-grounded-findings-quote-or-reject.md) | Findings are grounded: quote-or-reject invariant | accepted | 2026-12-18 |
+| [0004](0004-hybrid-analysis-deterministic-llm-split.md) | Hybrid analysis: deterministic passes plus grounded LLM passes | proposed | 2026-12-18 |
+| [0005](0005-file-storage-estate-data-envelope.md) | File storage with estate.data v1 envelope, no database | proposed | 2026-12-18 |
+| [0006](0006-rust-stack-estate-kit-composition.md) | Rust-first stack composing estate kits; no Python analysis layer | proposed | 2026-12-18 |
+| [0007](0007-estate-composition-and-cache-gap.md) | Estate kit composition map and the content-hash cache gap | proposed | 2026-12-18 |
+| [0008](0008-ingestion-and-known-gaps.md) | Ingestion architecture and known gaps (OCR, version history) | proposed | 2026-12-18 |
+| [0009](0009-repo-shape-tier-docs.md) | Repo shape, naming, tier, and docs convention | proposed | 2026-12-18 |
+| [0010](0010-llm-posture-and-eval-harness.md) | LLM provider posture and evaluation harness | proposed | 2026-12-18 |
