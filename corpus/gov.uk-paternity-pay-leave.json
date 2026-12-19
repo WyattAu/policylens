@@ -1,0 +1,72 @@
+{
+  "fmt": "estate.data",
+  "ver": 1,
+  "kind": "policylens.policydoc",
+  "updated_at": "2026-12-19T00:55:56Z",
+  "data": {
+    "source": "public",
+    "doc_type": "hr_policy",
+    "version_history": [
+      {
+        "retrieved_at": "2013-09-28T05:31:47Z",
+        "content_hash": "wayback:QPB34LEPDIBNKYBYKUJYUGXNOHOBI7JX",
+        "origin_url": "https://web.archive.org"
+      },
+      {
+        "retrieved_at": "2026-12-07T04:30:18Z",
+        "content_hash": "wayback:KQH6V4JI4IBNOBMNTS5QNBQ56HJJYY4J",
+        "origin_url": "https://web.archive.org"
+      },
+      {
+        "retrieved_at": "2026-12-19T00:55:56Z",
+        "content_hash": "sha256:bfef945f0c74b6194724bdbd5766a1b57265d28770da0d7cb11aa7e543097543",
+        "origin_url": "https://www.gov.uk/paternity-pay-leave"
+      }
+    ],
+    "sections": [
+      {
+        "id": "s1",
+        "heading": "Paternity pay and leave: Overview - GOV.UK",
+        "text": "Paternity pay and leave: Overview - GOV.UK\n\nSkip to main content",
+        "normative_sentences": []
+      },
+      {
+        "id": "s2",
+        "heading": "Overview",
+        "text": "When you take time off because your partner’s having a baby, adopting a child or having a baby through a surrogacy arrangement, you might be eligible for:\n\n2 weeks’ Paternity Leave\n\nPaternity Pay\n\nShared Parental Leave and Pay\n\nUnpaid Parental Leave\n\nThis guide is also available in Welsh (Cymraeg).\n\nYou may not get both leave and pay, and there are rules on how to claim and when your leave can start.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s3",
+        "heading": "Employment rights when on leave",
+        "text": "Your employment rights are protected while on paternity leave. This includes your right to:\n\npay rises\n\nbuild up (accrue) holiday\n\nreturn to work\n\nYou can get time off to accompany your partner (or the surrogate mother) to 2 antenatal appointments.\n\nIf you’re adopting a child, you can get time off to attend 2 adoption appointments after you’ve been matched with a child.\n\nView a printable version of the whole guide",
+        "normative_sentences": []
+      },
+      {
+        "id": "s4",
+        "heading": "Is this page useful?",
+        "text": "Maybe\n\nYes this page is useful\n\nNo this page is not useful\n\nThank you for your feedback\n\nReport a problem with this page",
+        "normative_sentences": []
+      },
+      {
+        "id": "s5",
+        "heading": "Help us improve GOV.UK",
+        "text": "Do not include personal or financial information like your National Insurance number or credit card details.\n\nThis field is for robots only. Please leave blank\n\nWhat were you doing?\n\nWhat went wrong?\n\nSend\n\nCancel",
+        "normative_sentences": []
+      },
+      {
+        "id": "s6",
+        "heading": "Help us improve GOV.UK",
+        "text": "To help us improve GOV.UK, we’d like to know more about your visit today.\nPlease fill in this survey (opens in a new tab).\n\nCancel",
+        "normative_sentences": []
+      }
+    ],
+    "defined_terms": {},
+    "cross_refs": [],
+    "metadata": {
+      "owner": null,
+      "approved_at": null,
+      "review_cycle": null
+    }
+  }
+}

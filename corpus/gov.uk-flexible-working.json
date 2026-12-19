@@ -1,0 +1,72 @@
+{
+  "fmt": "estate.data",
+  "ver": 1,
+  "kind": "policylens.policydoc",
+  "updated_at": "2026-12-19T00:55:56Z",
+  "data": {
+    "source": "public",
+    "doc_type": "hr_policy",
+    "version_history": [
+      {
+        "retrieved_at": "2012-04-05T10:48:45Z",
+        "content_hash": "wayback:F52ZRGNILOVUGGK2AT4TTL7W6SFI3XKL",
+        "origin_url": "https://web.archive.org"
+      },
+      {
+        "retrieved_at": "2026-12-04T04:55:05Z",
+        "content_hash": "wayback:XUIC6S3H5UI6KZ4ODOSVOLOXMVQLHCIK",
+        "origin_url": "https://web.archive.org"
+      },
+      {
+        "retrieved_at": "2026-12-19T00:55:56Z",
+        "content_hash": "sha256:50ed59bbbc4d8da8d8e0cffca88857c57715e1fd17bfd2a4e584749547c88f9c",
+        "origin_url": "https://www.gov.uk/flexible-working"
+      }
+    ],
+    "sections": [
+      {
+        "id": "s1",
+        "heading": "Flexible working: Overview - GOV.UK",
+        "text": "Flexible working: Overview - GOV.UK\n\nSkip to main content",
+        "normative_sentences": []
+      },
+      {
+        "id": "s2",
+        "heading": "Overview",
+        "text": "Flexible working is a way of working that suits an employee’s needs, for example having flexible start and finish times, or working from home.\n\nFlexible working rules are different in Northern Ireland.\n\nAll employees have the legal right to request flexible working. Employees can request a change to:\n\nthe number of hours they work\n\nwhen they start or finish work\n\nthe days they work\n\nwhere they work\n\nThis is known as ‘making a statutory application’.\n\nEmployees can make a request for flexible working from their first day in a job.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s3",
+        "heading": "What employers must do",
+        "text": "Employers must deal with requests in a ‘reasonable manner’.\n\nExamples of handling requests in a reasonable manner include:\n\nassessing the advantages and disadvantages of the application\n\ndiscussing possible alternatives to the request\n\noffering an appeal process\n\nRead the Advisory, Conciliation and Arbitration Service (Acas) code of practice on flexible working requests.\n\nIf an employer does not handle a request in a reasonable manner, the employee can take them to an employment tribunal.\n\nAn employer can refuse an application if they have a good business reason for doing so.\n\nView a printable version of the whole guide",
+        "normative_sentences": []
+      },
+      {
+        "id": "s4",
+        "heading": "Is this page useful?",
+        "text": "Maybe\n\nYes this page is useful\n\nNo this page is not useful\n\nThank you for your feedback\n\nReport a problem with this page",
+        "normative_sentences": []
+      },
+      {
+        "id": "s5",
+        "heading": "Help us improve GOV.UK",
+        "text": "Do not include personal or financial information like your National Insurance number or credit card details.\n\nThis field is for robots only. Please leave blank\n\nWhat were you doing?\n\nWhat went wrong?\n\nSend\n\nCancel",
+        "normative_sentences": []
+      },
+      {
+        "id": "s6",
+        "heading": "Help us improve GOV.UK",
+        "text": "To help us improve GOV.UK, we’d like to know more about your visit today.\nPlease fill in this survey (opens in a new tab).\n\nCancel",
+        "normative_sentences": []
+      }
+    ],
+    "defined_terms": {},
+    "cross_refs": [],
+    "metadata": {
+      "owner": null,
+      "approved_at": null,
+      "review_cycle": null
+    }
+  }
+}

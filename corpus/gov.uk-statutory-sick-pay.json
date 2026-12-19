@@ -1,0 +1,66 @@
+{
+  "fmt": "estate.data",
+  "ver": 1,
+  "kind": "policylens.policydoc",
+  "updated_at": "2026-12-19T00:55:56Z",
+  "data": {
+    "source": "public",
+    "doc_type": "hr_policy",
+    "version_history": [
+      {
+        "retrieved_at": "2012-10-03T07:51:50Z",
+        "content_hash": "wayback:UDFO7XQ4YWY7AMFDRDBAUZR5UYUHRR5H",
+        "origin_url": "https://web.archive.org"
+      },
+      {
+        "retrieved_at": "2026-12-06T10:16:46Z",
+        "content_hash": "wayback:GSC42EXGDA4XNYGMDVEYYQMX7RJWSXED",
+        "origin_url": "https://web.archive.org"
+      },
+      {
+        "retrieved_at": "2026-12-19T00:55:56Z",
+        "content_hash": "sha256:167f9074cba358b9c54ee6667e942873b0fb786d2ac82204bf6d266263dea181",
+        "origin_url": "https://www.gov.uk/statutory-sick-pay"
+      }
+    ],
+    "sections": [
+      {
+        "id": "s1",
+        "heading": "Statutory Sick Pay (SSP) : Overview - GOV.UK",
+        "text": "Statutory Sick Pay (SSP) : Overview - GOV.UK\n\nSkip to main content",
+        "normative_sentences": []
+      },
+      {
+        "id": "s2",
+        "heading": "Overview",
+        "text": "You can get up to £123.25 per week Statutory Sick Pay (SSP) if you’re too ill to work. It’s paid by your employer for up to 28 weeks.\n\nThis guide is also available in Welsh (Cymraeg).\n\nYou cannot get less than the statutory amount. You can get more if your company has a sick pay scheme (or ‘occupational scheme’) - check your employment contract.\n\nThere are different sick pay rules for agricultural workers.\n\nThere’s a separate guide on Statutory Sick Pay if you’re an employer.\n\nView a printable version of the whole guide",
+        "normative_sentences": []
+      },
+      {
+        "id": "s3",
+        "heading": "Is this page useful?",
+        "text": "Maybe\n\nYes this page is useful\n\nNo this page is not useful\n\nThank you for your feedback\n\nReport a problem with this page",
+        "normative_sentences": []
+      },
+      {
+        "id": "s4",
+        "heading": "Help us improve GOV.UK",
+        "text": "Do not include personal or financial information like your National Insurance number or credit card details.\n\nThis field is for robots only. Please leave blank\n\nWhat were you doing?\n\nWhat went wrong?\n\nSend\n\nCancel",
+        "normative_sentences": []
+      },
+      {
+        "id": "s5",
+        "heading": "Help us improve GOV.UK",
+        "text": "To help us improve GOV.UK, we’d like to know more about your visit today.\nPlease fill in this survey (opens in a new tab).\n\nCancel",
+        "normative_sentences": []
+      }
+    ],
+    "defined_terms": {},
+    "cross_refs": [],
+    "metadata": {
+      "owner": null,
+      "approved_at": null,
+      "review_cycle": null
+    }
+  }
+}

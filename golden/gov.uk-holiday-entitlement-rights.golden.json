@@ -1,0 +1,108 @@
+{
+  "fmt": "estate.data",
+  "ver": 1,
+  "kind": "policylens.golden",
+  "updated_at": "2026-12-19T00:56:53Z",
+  "data": {
+    "doc": "gov.uk-holiday-entitlement-rights",
+    "doc_type": "hr_policy",
+    "findings": [
+      {
+        "class": "threshold_gaming",
+        "quote": "Almost all people classed as workers are legally entitled to 5.6 weeks’ paid holiday a year (known as statutory leave entitlement or annual leave).",
+        "anchor": "s2",
+        "severity": "low",
+        "verdict": "unverified",
+        "note": "Boundary-condition exposure: a numeric threshold invites sitting exactly on the boundary, and calendar-dependent wording (business days, written notice) depends on an unstated timezone, holiday calendar, or medium."
+      },
+      {
+        "class": "threshold_gaming",
+        "quote": "Most workers who work a 5-day week must receive at least 28 days’ paid annual leave a year.",
+        "anchor": "s3",
+        "severity": "low",
+        "verdict": "unverified",
+        "note": "Boundary-condition exposure: a numeric threshold invites sitting exactly on the boundary, and calendar-dependent wording (business days, written notice) depends on an unstated timezone, holiday calendar, or medium."
+      },
+      {
+        "class": "threshold_gaming",
+        "quote": "This is the equivalent of 5.6 weeks of holiday.",
+        "anchor": "s3",
+        "severity": "low",
+        "verdict": "unverified",
+        "note": "Boundary-condition exposure: a numeric threshold invites sitting exactly on the boundary, and calendar-dependent wording (business days, written notice) depends on an unstated timezone, holiday calendar, or medium."
+      },
+      {
+        "class": "missing_quadruple",
+        "quote": "Most workers who work a 5-day week must receive at least 28 days’ paid annual leave a year.",
+        "anchor": "s3",
+        "severity": "low",
+        "verdict": "unverified",
+        "note": "Obligation without consequence: nothing in this section states what happens when the obligation is breached, and no owner, SLA, or audit mechanism is recorded, so nothing operationalizes enforcement."
+      },
+      {
+        "class": "threshold_gaming",
+        "quote": "Part-time workers who work regular hours for the whole year are entitled to at least 5.6 weeks’ paid holiday, but this will amount to fewer than 28 days.",
+        "anchor": "s4",
+        "severity": "low",
+        "verdict": "unverified",
+        "note": "Boundary-condition exposure: a numeric threshold invites sitting exactly on the boundary, and calendar-dependent wording (business days, written notice) depends on an unstated timezone, holiday calendar, or medium."
+      },
+      {
+        "class": "threshold_gaming",
+        "quote": "For example, if they work 3 days a week, they must get at least 16.8 days’ leave a year (3 × 5.6).",
+        "anchor": "s4",
+        "severity": "low",
+        "verdict": "unverified",
+        "note": "Boundary-condition exposure: a numeric threshold invites sitting exactly on the boundary, and calendar-dependent wording (business days, written notice) depends on an unstated timezone, holiday calendar, or medium."
+      },
+      {
+        "class": "missing_quadruple",
+        "quote": "For example, if they work 3 days a week, they must get at least 16.8 days’ leave a year (3 × 5.6).",
+        "anchor": "s4",
+        "severity": "low",
+        "verdict": "unverified",
+        "note": "Obligation without consequence: nothing in this section states what happens when the obligation is breached, and no owner, SLA, or audit mechanism is recorded, so nothing operationalizes enforcement."
+      },
+      {
+        "class": "threshold_gaming",
+        "quote": "People working irregular hours or part of the year are entitled to up to 5.6 weeks statutory leave.",
+        "anchor": "s5",
+        "severity": "low",
+        "verdict": "unverified",
+        "note": "Boundary-condition exposure: a numeric threshold invites sitting exactly on the boundary, and calendar-dependent wording (business days, written notice) depends on an unstated timezone, holiday calendar, or medium."
+      },
+      {
+        "class": "threshold_gaming",
+        "quote": "For leave years beginning on or before 31 March 2024, leave entitlement for irregular-hours and part-year workers does not need to be accrued based on hours they’ve already worked.",
+        "anchor": "s5",
+        "severity": "low",
+        "verdict": "unverified",
+        "note": "Boundary-condition exposure: a numeric threshold invites sitting exactly on the boundary, and calendar-dependent wording (business days, written notice) depends on an unstated timezone, holiday calendar, or medium."
+      },
+      {
+        "class": "threshold_gaming",
+        "quote": "Statutory paid holiday entitlement is limited to 28 days.",
+        "anchor": "s6",
+        "severity": "low",
+        "verdict": "unverified",
+        "note": "Boundary-condition exposure: a numeric threshold invites sitting exactly on the boundary, and calendar-dependent wording (business days, written notice) depends on an unstated timezone, holiday calendar, or medium."
+      },
+      {
+        "class": "threshold_gaming",
+        "quote": "For example, staff working 6 days a week are only entitled to 28 days’ paid holiday.",
+        "anchor": "s6",
+        "severity": "low",
+        "verdict": "unverified",
+        "note": "Boundary-condition exposure: a numeric threshold invites sitting exactly on the boundary, and calendar-dependent wording (business days, written notice) depends on an unstated timezone, holiday calendar, or medium."
+      },
+      {
+        "class": "missing_quadruple",
+        "quote": "Paid annual leave is a legal right that an employer must provide.",
+        "anchor": "s10",
+        "severity": "low",
+        "verdict": "unverified",
+        "note": "Obligation without consequence: nothing in this section states what happens when the obligation is breached, and no owner, SLA, or audit mechanism is recorded, so nothing operationalizes enforcement."
+      }
+    ]
+  }
+}

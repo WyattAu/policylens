@@ -1,0 +1,124 @@
+{
+  "fmt": "estate.data",
+  "ver": 1,
+  "kind": "policylens.golden",
+  "updated_at": "2026-12-19T00:56:53Z",
+  "data": {
+    "doc": "gov.uk-night-working-hours",
+    "doc_type": "hr_policy",
+    "findings": [
+      {
+        "class": "threshold_gaming",
+        "quote": "Staff who regularly work at least 3 hours during the ‘night period’ are night workers.",
+        "anchor": "s2",
+        "severity": "low",
+        "verdict": "unverified",
+        "note": "Boundary-condition exposure: a numeric threshold invites sitting exactly on the boundary, and calendar-dependent wording (business days, written notice) depends on an unstated timezone, holiday calendar, or medium."
+      },
+      {
+        "class": "threshold_gaming",
+        "quote": "If they do, it must be 7 hours long and include midnight to 5am.",
+        "anchor": "s2",
+        "severity": "low",
+        "verdict": "unverified",
+        "note": "Boundary-condition exposure: a numeric threshold invites sitting exactly on the boundary, and calendar-dependent wording (business days, written notice) depends on an unstated timezone, holiday calendar, or medium."
+      },
+      {
+        "class": "missing_quadruple",
+        "quote": "If they do, it must be 7 hours long and include midnight to 5am.",
+        "anchor": "s2",
+        "severity": "low",
+        "verdict": "unverified",
+        "note": "Obligation without consequence: nothing in this section states what happens when the obligation is breached, and no owner, SLA, or audit mechanism is recorded, so nothing operationalizes enforcement."
+      },
+      {
+        "class": "missing_quadruple",
+        "quote": "It must be agreed in writing.",
+        "anchor": "s2",
+        "severity": "low",
+        "verdict": "unverified",
+        "note": "Obligation without consequence: nothing in this section states what happens when the obligation is breached, and no owner, SLA, or audit mechanism is recorded, so nothing operationalizes enforcement."
+      },
+      {
+        "class": "threshold_gaming",
+        "quote": "Night workers must not work more than an average of 8 hours in a 24-hour period.",
+        "anchor": "s5",
+        "severity": "low",
+        "verdict": "unverified",
+        "note": "Boundary-condition exposure: a numeric threshold invites sitting exactly on the boundary, and calendar-dependent wording (business days, written notice) depends on an unstated timezone, holiday calendar, or medium."
+      },
+      {
+        "class": "threshold_gaming",
+        "quote": "The average is usually calculated over 17 weeks, but it can be over a longer period of up to 52 weeks if the workers and the employer agree - for example, by collective agreement.",
+        "anchor": "s5",
+        "severity": "low",
+        "verdict": "unverified",
+        "note": "Boundary-condition exposure: a numeric threshold invites sitting exactly on the boundary, and calendar-dependent wording (business days, written notice) depends on an unstated timezone, holiday calendar, or medium."
+      },
+      {
+        "class": "missing_quadruple",
+        "quote": "Night workers must not work more than an average of 8 hours in a 24-hour period.",
+        "anchor": "s5",
+        "severity": "low",
+        "verdict": "unverified",
+        "note": "Obligation without consequence: nothing in this section states what happens when the obligation is breached, and no owner, SLA, or audit mechanism is recorded, so nothing operationalizes enforcement."
+      },
+      {
+        "class": "exception_without_criteria",
+        "quote": "They usually cannot work between 10pm and 6am (this can be changed to not working between 11pm and 7am, by contract) but there are exceptions if they work in:\n\nagriculture\n\ncultural, sporting, artistic or advertising activities\n\na hospital\n\na hotel or catering\n\nretail\n\npost or newspaper delivery\n\nIn exceptional circumstances they can work at night if there’s no adult to do the work and they’re needed to either:\n\nhandle a sudden increase in demand\n\nmaintain the continuity of a service or production - for example, filming\n\nThe employer must give the young person a rest period of the same length as the extended shift.",
+        "anchor": "s6",
+        "severity": "medium",
+        "verdict": "unverified",
+        "note": "Escape hatch without a test: the exception or waiver is decided by someone's discretion with no stated criteria, so the rule can be quietly suspended for any case the enforcer chooses."
+      },
+      {
+        "class": "missing_quadruple",
+        "quote": "They usually cannot work between 10pm and 6am (this can be changed to not working between 11pm and 7am, by contract) but there are exceptions if they work in:\n\nagriculture\n\ncultural, sporting, artistic or advertising activities\n\na hospital\n\na hotel or catering\n\nretail\n\npost or newspaper delivery\n\nIn exceptional circumstances they can work at night if there’s no adult to do the work and they’re needed to either:\n\nhandle a sudden increase in demand\n\nmaintain the continuity of a service or production - for example, filming\n\nThe employer must give the young person a rest period of the same length as the extended shift.",
+        "anchor": "s6",
+        "severity": "low",
+        "verdict": "unverified",
+        "note": "Obligation without consequence: nothing in this section states what happens when the obligation is breached, and no owner, SLA, or audit mechanism is recorded, so nothing operationalizes enforcement."
+      },
+      {
+        "class": "threshold_gaming",
+        "quote": "Night workers who deal with special hazards or whose work involves mental or physical strain cannot work longer than 8 hours in any 24-hour period.",
+        "anchor": "s7",
+        "severity": "low",
+        "verdict": "unverified",
+        "note": "Boundary-condition exposure: a numeric threshold invites sitting exactly on the boundary, and calendar-dependent wording (business days, written notice) depends on an unstated timezone, holiday calendar, or medium."
+      },
+      {
+        "class": "missing_quadruple",
+        "quote": "A risk assessment must be carried out to identify special hazards and work involving mental or physical strain.",
+        "anchor": "s7",
+        "severity": "low",
+        "verdict": "unverified",
+        "note": "Obligation without consequence: nothing in this section states what happens when the obligation is breached, and no owner, SLA, or audit mechanism is recorded, so nothing operationalizes enforcement."
+      },
+      {
+        "class": "threshold_gaming",
+        "quote": "The records must be kept for at least 2 years.",
+        "anchor": "s8",
+        "severity": "low",
+        "verdict": "unverified",
+        "note": "Boundary-condition exposure: a numeric threshold invites sitting exactly on the boundary, and calendar-dependent wording (business days, written notice) depends on an unstated timezone, holiday calendar, or medium."
+      },
+      {
+        "class": "missing_quadruple",
+        "quote": "Employers must keep records of night workers’ working hours to show they are not exceeding the limits.",
+        "anchor": "s8",
+        "severity": "low",
+        "verdict": "unverified",
+        "note": "Obligation without consequence: nothing in this section states what happens when the obligation is breached, and no owner, SLA, or audit mechanism is recorded, so nothing operationalizes enforcement."
+      },
+      {
+        "class": "missing_quadruple",
+        "quote": "The records must be kept for at least 2 years.",
+        "anchor": "s8",
+        "severity": "low",
+        "verdict": "unverified",
+        "note": "Obligation without consequence: nothing in this section states what happens when the obligation is breached, and no owner, SLA, or audit mechanism is recorded, so nothing operationalizes enforcement."
+      }
+    ]
+  }
+}

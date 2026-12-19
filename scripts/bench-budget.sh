@@ -37,11 +37,16 @@ for target in "${bench_targets[@]}"; do
     --warm-up-time 0.5 --measurement-time 1.0 --sample-size 10 >/dev/null
 done
 
+TD="$(cargo metadata --no-deps --format-version 1 --offline 2>/dev/null |
+  python3 -c 'import json, sys; print(json.load(sys.stdin)["target_directory"])')"
+export POLICYLENS_CRITERION_DIR="$TD/criterion"
+
 python3 - <<'PYEMIT' >"$CURRENT"
 import json
+import os
 import pathlib
 
-root = pathlib.Path("target/criterion")
+root = pathlib.Path(os.environ["POLICYLENS_CRITERION_DIR"])
 rows = []
 for estimates in sorted(root.glob("*/current/estimates.json")):
     meta = json.loads((estimates.parent / "benchmark.json").read_text())

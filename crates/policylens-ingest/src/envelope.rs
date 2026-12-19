@@ -12,14 +12,18 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-use policylens_core::PolicyDoc;
+use policylens_core::{GoldenRecord, PolicyDoc};
 
 /// Envelope format tag, fixed by the estate data standard.
 pub const ENVELOPE_FMT: &str = "estate.data";
 /// Envelope payload kind for canonical policy documents.
 pub const POLICYDOC_KIND: &str = "policylens.policydoc";
+/// Envelope payload kind for golden-set records (ADR-0010, ADR-0011).
+pub const GOLDEN_KIND: &str = "policylens.golden";
 /// Payload schema version. Bump on breaking `PolicyDoc` changes.
 pub const POLICYDOC_VER: u32 = 1;
+/// Payload schema version for golden records.
+pub const GOLDEN_VER: u32 = 1;
 
 /// The estate.data v1 envelope wrapping a payload.
 #[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
@@ -108,6 +112,43 @@ pub fn write_policydoc(path: &str, updated_at: &str, doc: &PolicyDoc) -> std::io
 ///
 /// Returns `EnvelopeError` per variant on any validation failure.
 pub fn load_policydoc(raw: &str) -> Result<PolicyDoc, EnvelopeError> {
+    load_typed(raw, POLICYDOC_KIND, POLICYDOC_VER)
+}
+
+/// Load and fully validate a golden-record envelope (ADR-0010).
+///
+/// # Errors
+///
+/// Returns `EnvelopeError` per variant on any validation failure.
+pub fn load_golden(raw: &str) -> Result<GoldenRecord, EnvelopeError> {
+    load_typed(raw, GOLDEN_KIND, GOLDEN_VER)
+}
+
+/// Atomically write a golden-record envelope.
+///
+/// # Errors
+///
+/// Returns `std::io::Error` on write or rename failure.
+pub fn write_golden(path: &str, updated_at: &str, record: &GoldenRecord) -> std::io::Result<()> {
+    let envelope = Envelope {
+        fmt: String::from(ENVELOPE_FMT),
+        ver: GOLDEN_VER,
+        kind: String::from(GOLDEN_KIND),
+        updated_at: String::from(updated_at),
+        data: record.clone(),
+    };
+    let body = serde_json::to_string_pretty(&envelope).map_err(std::io::Error::other)?;
+    let tmp = format!("{path}.tmp");
+    std::fs::write(&tmp, body.as_bytes())?;
+    std::fs::rename(&tmp, path)
+}
+
+/// Generic envelope load: format tag, kind, version, then payload shape.
+fn load_typed<T: serde::de::DeserializeOwned>(
+    raw: &str,
+    expected_kind: &str,
+    supported_ver: u32,
+) -> Result<T, EnvelopeError> {
     let value: serde_json::Value = serde_json::from_str(raw).map_err(|_| EnvelopeError::Corrupt)?;
     let fmt = value
         .get("fmt")
@@ -122,9 +163,9 @@ pub fn load_policydoc(raw: &str) -> Result<PolicyDoc, EnvelopeError> {
         .get("kind")
         .and_then(serde_json::Value::as_str)
         .unwrap_or_default();
-    if kind != POLICYDOC_KIND {
+    if kind != expected_kind {
         return Err(EnvelopeError::WrongKind {
-            expected: String::from(POLICYDOC_KIND),
+            expected: String::from(expected_kind),
             found: String::from(kind),
         });
     }
@@ -133,10 +174,10 @@ pub fn load_policydoc(raw: &str) -> Result<PolicyDoc, EnvelopeError> {
         .and_then(serde_json::Value::as_u64)
         .ok_or(EnvelopeError::BadVersion)?;
     let ver = u32::try_from(ver).map_err(|_| EnvelopeError::BadVersion)?;
-    if ver > POLICYDOC_VER {
+    if ver > supported_ver {
         return Err(EnvelopeError::NewerVersion {
             found: ver,
-            supported: POLICYDOC_VER,
+            supported: supported_ver,
         });
     }
     let payload = value.get("data").ok_or(EnvelopeError::BadPayload)?;

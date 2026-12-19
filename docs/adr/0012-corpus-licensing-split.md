@@ -1,7 +1,7 @@
 # ADR-0012: Corpus licensing split: OGL in-repo, copyrighted overlay local
 
 **Date**: 2026-12-19
-**Status**: proposed
+**Status**: accepted
 **Deciders**: wyatt (operator), policylens roadmap session
 
 ## Context

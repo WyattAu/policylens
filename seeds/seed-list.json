@@ -16,35 +16,67 @@
     "note": "gov.uk redundancy rights (verified static)"
   },
   {
-    "url": "https://www.apple.com/legal/privacy/en-ww/",
-    "note": "Apple privacy policy landing (verified static)"
-  },
-  {
     "url": "https://www.gov.uk/dismissal",
-    "note": "gov.uk dismissal rules"
+    "note": "gov.uk dismissal rules (verified static)"
   },
   {
     "url": "https://www.gov.uk/employment-contracts-and-conditions",
-    "note": "gov.uk employment contracts"
+    "note": "gov.uk employment contracts (verified static)"
   },
   {
     "url": "https://www.gov.uk/part-time-worker-rights",
-    "note": "gov.uk part-time worker rights (scope population)"
+    "note": "gov.uk part-time worker rights (verified static)"
   },
   {
     "url": "https://www.gov.uk/whistleblowing",
-    "note": "gov.uk whistleblowing (retaliation language)"
+    "note": "gov.uk whistleblowing (verified static)"
   },
   {
     "url": "https://www.gov.uk/employment-status",
-    "note": "gov.uk employment status"
+    "note": "gov.uk employment status (verified static)"
   },
   {
-    "url": "https://www.python.org/psf/codeofconduct/",
-    "note": "Python Software Foundation code of conduct (static)"
+    "url": "https://www.gov.uk/statutory-sick-pay",
+    "note": "gov.uk statutory sick pay"
   },
   {
-    "url": "https://www.rust-lang.org/policies/code-of-conduct",
-    "note": "Rust project code of conduct (static)"
+    "url": "https://www.gov.uk/flexible-working",
+    "note": "gov.uk flexible working"
+  },
+  {
+    "url": "https://www.gov.uk/rest-breaks-at-work",
+    "note": "gov.uk rest breaks"
+  },
+  {
+    "url": "https://www.gov.uk/night-working-hours",
+    "note": "gov.uk night working"
+  },
+  {
+    "url": "https://www.gov.uk/maternity-pay-leave",
+    "note": "gov.uk maternity pay and leave"
+  },
+  {
+    "url": "https://www.gov.uk/paternity-pay-leave",
+    "note": "gov.uk paternity pay and leave"
+  },
+  {
+    "url": "https://www.gov.uk/shared-parental-leave-and-pay",
+    "note": "gov.uk shared parental leave"
+  },
+  {
+    "url": "https://www.gov.uk/time-off-for-dependants",
+    "note": "gov.uk time off for dependants"
+  },
+  {
+    "url": "https://www.gov.uk/agency-workers-your-rights",
+    "note": "gov.uk agency workers (scope population)"
+  },
+  {
+    "url": "https://www.gov.uk/national-minimum-wage-rates",
+    "note": "gov.uk national minimum wage"
+  },
+  {
+    "url": "https://www.gov.uk/employing-staff-the-basics",
+    "note": "gov.uk employing staff basics"
   }
 ]

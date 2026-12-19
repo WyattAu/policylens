@@ -19,6 +19,7 @@
 extern crate alloc;
 
 pub mod finding;
+pub mod golden;
 pub mod passes;
 pub mod policydoc;
 pub mod taxonomy;
@@ -27,6 +28,7 @@ pub use finding::{
     gate, normalize_ws, verify_quote, Finding, GateReport, GroundingError, RejectedFinding,
     Severity,
 };
+pub use golden::{GoldenFinding, GoldenRecord, Verdict};
 pub use passes::{run_static_passes, split_sentences, tag_modality};
 pub use policydoc::{
     DocType, Modality, NormativeSentence, PolicyDoc, PolicyMetadata, Section, Source, VersionRecord,

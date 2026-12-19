@@ -1,0 +1,28 @@
+{
+  "fmt": "estate.data",
+  "ver": 1,
+  "kind": "policylens.golden",
+  "updated_at": "2026-12-19T00:56:53Z",
+  "data": {
+    "doc": "gov.uk-statutory-sick-pay",
+    "doc_type": "hr_policy",
+    "findings": [
+      {
+        "class": "threshold_gaming",
+        "quote": "You can get up to £123.25 per week Statutory Sick Pay (SSP) if you’re too ill to work.",
+        "anchor": "s2",
+        "severity": "low",
+        "verdict": "unverified",
+        "note": "Boundary-condition exposure: a numeric threshold invites sitting exactly on the boundary, and calendar-dependent wording (business days, written notice) depends on an unstated timezone, holiday calendar, or medium."
+      },
+      {
+        "class": "threshold_gaming",
+        "quote": "It’s paid by your employer for up to 28 weeks.",
+        "anchor": "s2",
+        "severity": "low",
+        "verdict": "unverified",
+        "note": "Boundary-condition exposure: a numeric threshold invites sitting exactly on the boundary, and calendar-dependent wording (business days, written notice) depends on an unstated timezone, holiday calendar, or medium."
+      }
+    ]
+  }
+}

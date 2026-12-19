@@ -1,0 +1,52 @@
+{
+  "fmt": "estate.data",
+  "ver": 1,
+  "kind": "policylens.golden",
+  "updated_at": "2026-12-19T00:56:53Z",
+  "data": {
+    "doc": "gov.uk-maximum-weekly-working-hours",
+    "doc_type": "hr_policy",
+    "findings": [
+      {
+        "class": "threshold_gaming",
+        "quote": "You cannot work more than 48 hours a week on average - normally averaged over 17 weeks.",
+        "anchor": "s2",
+        "severity": "low",
+        "verdict": "unverified",
+        "note": "Boundary-condition exposure: a numeric threshold invites sitting exactly on the boundary, and calendar-dependent wording (business days, written notice) depends on an unstated timezone, holiday calendar, or medium."
+      },
+      {
+        "class": "threshold_gaming",
+        "quote": "You can choose to work more by opting out of the 48-hour week.",
+        "anchor": "s2",
+        "severity": "low",
+        "verdict": "unverified",
+        "note": "Boundary-condition exposure: a numeric threshold invites sitting exactly on the boundary, and calendar-dependent wording (business days, written notice) depends on an unstated timezone, holiday calendar, or medium."
+      },
+      {
+        "class": "threshold_gaming",
+        "quote": "If you’re under 18, you cannot work more than 8 hours a day or 40 hours a week.",
+        "anchor": "s2",
+        "severity": "low",
+        "verdict": "unverified",
+        "note": "Boundary-condition exposure: a numeric threshold invites sitting exactly on the boundary, and calendar-dependent wording (business days, written notice) depends on an unstated timezone, holiday calendar, or medium."
+      },
+      {
+        "class": "threshold_gaming",
+        "quote": "You may have to work more than 48 hours a week on average if you work in a job:\n\nwhere 24-hour staffing is required\n\nin the armed forces, emergency services or police\n\nin security and surveillance\n\nas a domestic servant in a private household\n\nas a seafarer, sea-fisherman or worker on vessels on inland waterways\n\nwhere working time is not measured and you’re in control, for example you’re a managing executive with control over your decisions\n\nContact the Advisory, Conciliation and Arbitration Service (Acas) helpline to get further advice on working hours.",
+        "anchor": "s3",
+        "severity": "low",
+        "verdict": "unverified",
+        "note": "Boundary-condition exposure: a numeric threshold invites sitting exactly on the boundary, and calendar-dependent wording (business days, written notice) depends on an unstated timezone, holiday calendar, or medium."
+      },
+      {
+        "class": "missing_quadruple",
+        "quote": "You may have to work more than 48 hours a week on average if you work in a job:\n\nwhere 24-hour staffing is required\n\nin the armed forces, emergency services or police\n\nin security and surveillance\n\nas a domestic servant in a private household\n\nas a seafarer, sea-fisherman or worker on vessels on inland waterways\n\nwhere working time is not measured and you’re in control, for example you’re a managing executive with control over your decisions\n\nContact the Advisory, Conciliation and Arbitration Service (Acas) helpline to get further advice on working hours.",
+        "anchor": "s3",
+        "severity": "low",
+        "verdict": "unverified",
+        "note": "Obligation without consequence: nothing in this section states what happens when the obligation is breached, and no owner, SLA, or audit mechanism is recorded, so nothing operationalizes enforcement."
+      }
+    ]
+  }
+}

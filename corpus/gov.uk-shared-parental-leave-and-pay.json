@@ -1,0 +1,72 @@
+{
+  "fmt": "estate.data",
+  "ver": 1,
+  "kind": "policylens.policydoc",
+  "updated_at": "2026-12-19T00:55:56Z",
+  "data": {
+    "source": "public",
+    "doc_type": "hr_policy",
+    "version_history": [
+      {
+        "retrieved_at": "2015-03-15T23:58:07Z",
+        "content_hash": "wayback:WLAG4VZ5Z66FK4PXLHTENYTFRRQM6RKQ",
+        "origin_url": "https://web.archive.org"
+      },
+      {
+        "retrieved_at": "2026-12-09T12:42:02Z",
+        "content_hash": "wayback:64BTRHR4AEFL4OOWJPQAZHQ2B5NGGD2F",
+        "origin_url": "https://web.archive.org"
+      },
+      {
+        "retrieved_at": "2026-12-19T00:55:56Z",
+        "content_hash": "sha256:1bfbf95b5221062b245b1dda92ff530a1b89d9f47d4daf41ca6192b0d6b36c45",
+        "origin_url": "https://www.gov.uk/shared-parental-leave-and-pay"
+      }
+    ],
+    "sections": [
+      {
+        "id": "s1",
+        "heading": "Shared Parental Leave and Pay: How it works - GOV.UK",
+        "text": "Shared Parental Leave and Pay: How it works - GOV.UK\n\nSkip to main content",
+        "normative_sentences": []
+      },
+      {
+        "id": "s2",
+        "heading": "How it works",
+        "text": "You and your partner may be able to get Shared Parental Leave (SPL) and Statutory Shared Parental Pay (ShPP) if you’re:\n\nhaving a baby\n\nusing a surrogate to have a baby\n\nadopting a child\n\nfostering a child who you’re planning to adopt\n\nThis guide is also available in Welsh (Cymraeg).\n\nYou can share up to 50 weeks of leave and up to 37 weeks of pay between you.\n\nYou need to share the pay and leave in the first year after your child is born or placed with your family.\n\nYou can use SPL to take leave in blocks separated by periods of work, or take it all in one go. You can also choose to be off work together or to stagger the leave and pay.\n\nTo get SPL and ShPP, you and your partner need to:\n\nmeet the eligibility criteria - there’s different criteria for birth parents and criteria for adoptive parents or parents using a surrogate\n\ngive notice to your employers\n\nreduce maternity or adoption leave and pay by the amount you want to take as SPL and ShPP\n\nYou can take Paternity Leave and Pay before or after SPL and ShPP.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s3",
+        "heading": "Reduce maternity and adoption leave and pay",
+        "text": "To get SPL and ShPP, you or your partner has to:\n\ntake less than the 52 weeks of maternity or adoption leave and use the rest as SPL\n\ntake less than the 39 weeks of maternity or adoption pay (or Maternity Allowance) and use the rest as ShPP\n\nFor example, if you’re the mother and you’ve taken 22 weeks of Maternity Leave and Statutory Maternity Pay, you can share 30 weeks of SPL and 17 weeks of ShPP with your partner.\n\nView a printable version of the whole guide",
+        "normative_sentences": []
+      },
+      {
+        "id": "s4",
+        "heading": "Is this page useful?",
+        "text": "Maybe\n\nYes this page is useful\n\nNo this page is not useful\n\nThank you for your feedback\n\nReport a problem with this page",
+        "normative_sentences": []
+      },
+      {
+        "id": "s5",
+        "heading": "Help us improve GOV.UK",
+        "text": "Do not include personal or financial information like your National Insurance number or credit card details.\n\nThis field is for robots only. Please leave blank\n\nWhat were you doing?\n\nWhat went wrong?\n\nSend\n\nCancel",
+        "normative_sentences": []
+      },
+      {
+        "id": "s6",
+        "heading": "Help us improve GOV.UK",
+        "text": "To help us improve GOV.UK, we’d like to know more about your visit today.\nPlease fill in this survey (opens in a new tab).\n\nCancel",
+        "normative_sentences": []
+      }
+    ],
+    "defined_terms": {},
+    "cross_refs": [],
+    "metadata": {
+      "owner": null,
+      "approved_at": null,
+      "review_cycle": null
+    }
+  }
+}

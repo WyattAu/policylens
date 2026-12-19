@@ -1,0 +1,102 @@
+{
+  "fmt": "estate.data",
+  "ver": 1,
+  "kind": "policylens.policydoc",
+  "updated_at": "2026-12-19T00:55:56Z",
+  "data": {
+    "source": "public",
+    "doc_type": "hr_policy",
+    "version_history": [
+      {
+        "retrieved_at": "2012-10-30T11:10:11Z",
+        "content_hash": "wayback:UANT343JFI5DU3QOLE7PYWZRLRKCV5TG",
+        "origin_url": "https://web.archive.org"
+      },
+      {
+        "retrieved_at": "2026-09-30T01:04:29Z",
+        "content_hash": "wayback:CXNQFFEYUTF4SNALD2AXFWBUIJJLPLL6",
+        "origin_url": "https://web.archive.org"
+      },
+      {
+        "retrieved_at": "2026-12-19T00:55:56Z",
+        "content_hash": "sha256:cfce78a0ba04b2fe95133625248d0faa317ecf20690486ea9503bb6d367385c9",
+        "origin_url": "https://www.gov.uk/night-working-hours"
+      }
+    ],
+    "sections": [
+      {
+        "id": "s1",
+        "heading": "Night working hours: Hours and limits - GOV.UK",
+        "text": "Night working hours: Hours and limits - GOV.UK\n\nSkip to main content",
+        "normative_sentences": []
+      },
+      {
+        "id": "s2",
+        "heading": "Hours and limits",
+        "text": "Staff who regularly work at least 3 hours during the ‘night period’ are night workers.\n\nThe night period is 11pm to 6am, unless the worker and employer agree a different night period.\n\nIf they do, it must be 7 hours long and include midnight to 5am. It must be agreed in writing.\n\nStaff may also be night workers if there’s a collective agreement (for example, trade union agreement) that states their work is night work.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s3",
+        "heading": "National Minimum Wage",
+        "text": "The National Minimum Wage applies to night workers but there is not a higher night working rate.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s4",
+        "heading": "Sleep-in shifts",
+        "text": "The number of hours that workers get paid the National Minimum Wage depends on whether they’re expected to sleep or work for most of their shift.\n\nWorkers who are expected to sleep for most of a sleep-in shift (for example, a care worker), and are provided with suitable sleeping facilities, will only get the National Minimum Wage for the periods when they’re awake to perform tasks.\n\nWorkers who are expected to work for most of a shift will get the National Minimum Wage for their whole shift, even if they’re allowed to sleep between tasks.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s5",
+        "heading": "Limits on working hours for night workers",
+        "text": "Additional rules apply to night workers on top of the rules on maximum weekly working hours and rest breaks.\n\nNight workers must not work more than an average of 8 hours in a 24-hour period.\n\nThe average is usually calculated over 17 weeks, but it can be over a longer period of up to 52 weeks if the workers and the employer agree - for example, by collective agreement.\n\nRegular overtime is included in the average, but not occasional overtime.\n\nWorkers cannot opt out of the limit.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s6",
+        "heading": "Workers aged 16 or 17",
+        "text": "Staff aged 16 or 17 cannot work between midnight and 4am.\n\nThey usually cannot work between 10pm and 6am (this can be changed to not working between 11pm and 7am, by contract) but there are exceptions if they work in:\n\nagriculture\n\ncultural, sporting, artistic or advertising activities\n\na hospital\n\na hotel or catering\n\nretail\n\npost or newspaper delivery\n\nIn exceptional circumstances they can work at night if there’s no adult to do the work and they’re needed to either:\n\nhandle a sudden increase in demand\n\nmaintain the continuity of a service or production - for example, filming\n\nThe employer must give the young person a rest period of the same length as the extended shift.\n\nThere are other restrictions on employing young people.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s7",
+        "heading": "Special hazards and mental or physical strain",
+        "text": "Night workers who deal with special hazards or whose work involves mental or physical strain cannot work longer than 8 hours in any 24-hour period.\n\nA risk assessment must be carried out to identify special hazards and work involving mental or physical strain.\n\nThe hazards and strains may also be set out in collective or workforce agreements.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s8",
+        "heading": "What employers must do",
+        "text": "Employers must keep records of night workers’ working hours to show they are not exceeding the limits.\n\nThe records must be kept for at least 2 years.\n\nContact Acas for more information.\n\nYou cannot discriminate against a worker if they do not want to work nights.\n\nView a printable version of the whole guide",
+        "normative_sentences": []
+      },
+      {
+        "id": "s9",
+        "heading": "Is this page useful?",
+        "text": "Maybe\n\nYes this page is useful\n\nNo this page is not useful\n\nThank you for your feedback\n\nReport a problem with this page",
+        "normative_sentences": []
+      },
+      {
+        "id": "s10",
+        "heading": "Help us improve GOV.UK",
+        "text": "Do not include personal or financial information like your National Insurance number or credit card details.\n\nThis field is for robots only. Please leave blank\n\nWhat were you doing?\n\nWhat went wrong?\n\nSend\n\nCancel",
+        "normative_sentences": []
+      },
+      {
+        "id": "s11",
+        "heading": "Help us improve GOV.UK",
+        "text": "To help us improve GOV.UK, we’d like to know more about your visit today.\nPlease fill in this survey (opens in a new tab).\n\nCancel",
+        "normative_sentences": []
+      }
+    ],
+    "defined_terms": {},
+    "cross_refs": [],
+    "metadata": {
+      "owner": null,
+      "approved_at": null,
+      "review_cycle": null
+    }
+  }
+}

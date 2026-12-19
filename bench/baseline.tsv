@@ -1,0 +1,3 @@
+# Committed performance baseline. Regenerate deliberately with `make bench-update`; never hand-edited.
+split_sentences_100x	154345.164	ns	gate	60005.418
+tag_modality_1000x	4063.074	ns	gate	432.801

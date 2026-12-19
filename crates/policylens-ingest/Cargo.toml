@@ -10,6 +10,7 @@ repository.workspace = true
 
 [dependencies]
 policylens-core.workspace = true
+policylens-report.workspace = true
 serde.workspace = true
 serde_json.workspace = true
 fetch-kit.workspace = true

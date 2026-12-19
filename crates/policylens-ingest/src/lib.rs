@@ -18,6 +18,7 @@ pub mod envelope;
 pub mod extract;
 pub mod fetch;
 pub mod policydoc_record;
+pub mod terms;
 
 use fetch::{Fetcher, IngestError};
 use policydoc_record::VersionStamp;
@@ -128,6 +129,7 @@ pub async fn ingest_url(
         .collect::<Vec<&str>>()
         .join(" ");
     let doc_type = crate::classify::classify(&extracted.title, &body_text);
+    let defined_terms = crate::terms::extract_defined_terms(&extracted.sections);
     let mut version_history: Vec<VersionRecord> = Vec::new();
     if let Ok(rows) = fetcher.wayback_rows(url).await {
         if let Some(first) = rows.first() {
@@ -161,10 +163,44 @@ pub async fn ingest_url(
         doc_type,
         version_history,
         sections: extracted.sections,
-        defined_terms: std::collections::BTreeMap::new(),
+        defined_terms,
         cross_refs: Vec::new(),
         metadata: policylens_core::PolicyMetadata::default(),
     })
+}
+
+/// Extraction-quality signal (ADR-0011 Phase 0 item 3): cheap heuristics
+/// that separate healthy extractions from garbage ones without changing
+/// the `PolicyDoc` schema.
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub struct QualitySignal {
+    /// Total extracted text length.
+    pub text_len: usize,
+    /// Section count (heading structure survived extraction).
+    pub sections: usize,
+    /// Mean sentence length in chars, rounded; very short or very long
+    /// means the text layer is broken or unstructured.
+    pub avg_sentence_chars: usize,
+}
+
+/// Compute the quality signal for an ingested document.
+#[must_use]
+pub fn quality_signal(doc: &PolicyDoc) -> QualitySignal {
+    let text_len: usize = doc.sections.iter().map(|s| s.text.len()).sum();
+    let mut sentence_count: usize = 0;
+    let mut sentence_chars: usize = 0;
+    for section in &doc.sections {
+        for sentence in policylens_core::split_sentences(&section.text) {
+            sentence_count += 1;
+            sentence_chars += sentence.len();
+        }
+    }
+    let avg = sentence_chars.checked_div(sentence_count).unwrap_or(0);
+    QualitySignal {
+        text_len,
+        sections: doc.sections.len(),
+        avg_sentence_chars: avg,
+    }
 }
 
 impl VersionStamp {

@@ -1,0 +1,72 @@
+{
+  "fmt": "estate.data",
+  "ver": 1,
+  "kind": "policylens.policydoc",
+  "updated_at": "2026-12-19T00:55:56Z",
+  "data": {
+    "source": "public",
+    "doc_type": "hr_policy",
+    "version_history": [
+      {
+        "retrieved_at": "2013-09-25T21:42:40Z",
+        "content_hash": "wayback:ACE6IRL6RATRTANHSSXQBKTJLZ3EPXAG",
+        "origin_url": "https://web.archive.org"
+      },
+      {
+        "retrieved_at": "2026-12-03T04:44:53Z",
+        "content_hash": "wayback:PQ4XTKW5L7R2PLBJ426BPRUG622FZYZP",
+        "origin_url": "https://web.archive.org"
+      },
+      {
+        "retrieved_at": "2026-12-19T00:55:56Z",
+        "content_hash": "sha256:b901baf89a85027232bac30ff01a6060b13f5bc72e112ed9b5ea02832f3651aa",
+        "origin_url": "https://www.gov.uk/maternity-pay-leave"
+      }
+    ],
+    "sections": [
+      {
+        "id": "s1",
+        "heading": "Maternity pay and leave: Overview - GOV.UK",
+        "text": "Maternity pay and leave: Overview - GOV.UK\n\nSkip to main content",
+        "normative_sentences": []
+      },
+      {
+        "id": "s2",
+        "heading": "Overview",
+        "text": "When you take time off to have a baby you might be eligible for:\n\nStatutory Maternity Leave\n\nStatutory Maternity Pay\n\npaid time off for antenatal care\n\nextra help from the government\n\nYou can check what maternity pay and leave you’re eligible for.\n\nThis guide is also available in Welsh (Cymraeg).\n\nThere are rules on when and how to claim your paid leave and if you want to change your dates.\n\nYou can work out your maternity pay and leave with the maternity planner.\n\nYou may also be eligible to get Shared Parental Leave and Pay.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s3",
+        "heading": "Employment rights when on leave",
+        "text": "Your employment rights are protected while on Statutory Maternity Leave. This includes your right to:\n\npay rises\n\nbuild up (accrue) holiday\n\nreturn to work\n\nView a printable version of the whole guide",
+        "normative_sentences": []
+      },
+      {
+        "id": "s4",
+        "heading": "Is this page useful?",
+        "text": "Maybe\n\nYes this page is useful\n\nNo this page is not useful\n\nThank you for your feedback\n\nReport a problem with this page",
+        "normative_sentences": []
+      },
+      {
+        "id": "s5",
+        "heading": "Help us improve GOV.UK",
+        "text": "Do not include personal or financial information like your National Insurance number or credit card details.\n\nThis field is for robots only. Please leave blank\n\nWhat were you doing?\n\nWhat went wrong?\n\nSend\n\nCancel",
+        "normative_sentences": []
+      },
+      {
+        "id": "s6",
+        "heading": "Help us improve GOV.UK",
+        "text": "To help us improve GOV.UK, we’d like to know more about your visit today.\nPlease fill in this survey (opens in a new tab).\n\nCancel",
+        "normative_sentences": []
+      }
+    ],
+    "defined_terms": {},
+    "cross_refs": [],
+    "metadata": {
+      "owner": null,
+      "approved_at": null,
+      "review_cycle": null
+    }
+  }
+}

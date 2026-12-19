@@ -1,0 +1,20 @@
+{
+  "fmt": "estate.data",
+  "ver": 1,
+  "kind": "policylens.golden",
+  "updated_at": "2026-12-19T00:56:53Z",
+  "data": {
+    "doc": "gov.uk-time-off-for-dependants",
+    "doc_type": "hr_policy",
+    "findings": [
+      {
+        "class": "vague_trigger",
+        "quote": "You’re allowed a reasonable amount of time off to deal with the emergency, but there’s no set amount of time as it depends on the situation.",
+        "anchor": "s3",
+        "severity": "low",
+        "verdict": "unverified",
+        "note": "Enforcement depends on undefined judgment: the phrasing uses the vague qualifier(s) `reasonable`, so no breach is measurable and enforcement becomes discretionary in practice."
+      }
+    ]
+  }
+}

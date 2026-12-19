@@ -1,7 +1,7 @@
 # ADR-0011: Phase 0 sequencing: report-first with tool-assisted labeling
 
 **Date**: 2026-12-19
-**Status**: proposed
+**Status**: accepted
 **Deciders**: wyatt (operator), policylens roadmap session
 
 ## Context

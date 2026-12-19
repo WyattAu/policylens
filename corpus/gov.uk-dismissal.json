@@ -2,7 +2,7 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.policydoc",
-  "updated_at": "2026-12-18T23:24:11Z",
+  "updated_at": "2026-12-19T00:55:56Z",
   "data": {
     "source": "public",
     "doc_type": "hr_policy",
@@ -18,8 +18,8 @@
         "origin_url": "https://web.archive.org"
       },
       {
-        "retrieved_at": "2026-12-18T23:24:11Z",
-        "content_hash": "sha256:efa6352891baf3b0fd6dd3d52ec742c284058f39d4eb35ceea15bc0dba344cc6",
+        "retrieved_at": "2026-12-19T00:55:56Z",
+        "content_hash": "sha256:c2ab15d56c30f00ab8398329bbf22feac403a844bbc864de3d7ddf99a3752f21",
         "origin_url": "https://www.gov.uk/dismissal"
       }
     ],

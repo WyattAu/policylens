@@ -1,0 +1,28 @@
+{
+  "fmt": "estate.data",
+  "ver": 1,
+  "kind": "policylens.golden",
+  "updated_at": "2026-12-19T00:56:53Z",
+  "data": {
+    "doc": "gov.uk-shared-parental-leave-and-pay",
+    "doc_type": "hr_policy",
+    "findings": [
+      {
+        "class": "threshold_gaming",
+        "quote": "You can share up to 50 weeks of leave and up to 37 weeks of pay between you.",
+        "anchor": "s2",
+        "severity": "low",
+        "verdict": "unverified",
+        "note": "Boundary-condition exposure: a numeric threshold invites sitting exactly on the boundary, and calendar-dependent wording (business days, written notice) depends on an unstated timezone, holiday calendar, or medium."
+      },
+      {
+        "class": "threshold_gaming",
+        "quote": "To get SPL and ShPP, you or your partner has to:\n\ntake less than the 52 weeks of maternity or adoption leave and use the rest as SPL\n\ntake less than the 39 weeks of maternity or adoption pay (or Maternity Allowance) and use the rest as ShPP\n\nFor example, if you’re the mother and you’ve taken 22 weeks of Maternity Leave and Statutory Maternity Pay, you can share 30 weeks of SPL and 17 weeks of ShPP with your partner.",
+        "anchor": "s3",
+        "severity": "low",
+        "verdict": "unverified",
+        "note": "Boundary-condition exposure: a numeric threshold invites sitting exactly on the boundary, and calendar-dependent wording (business days, written notice) depends on an unstated timezone, holiday calendar, or medium."
+      }
+    ]
+  }
+}

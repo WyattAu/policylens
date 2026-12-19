@@ -1,0 +1,108 @@
+{
+  "fmt": "estate.data",
+  "ver": 1,
+  "kind": "policylens.policydoc",
+  "updated_at": "2026-12-19T00:55:56Z",
+  "data": {
+    "source": "public",
+    "doc_type": "hr_policy",
+    "version_history": [
+      {
+        "retrieved_at": "2012-02-13T01:27:45Z",
+        "content_hash": "wayback:QARQPLINFRYBC52QXLUVOI4JQYFTLIKW",
+        "origin_url": "https://web.archive.org"
+      },
+      {
+        "retrieved_at": "2026-12-15T21:09:41Z",
+        "content_hash": "wayback:D2FHRHKMCILOKXS7T2KZEGVE3SP3S56Y",
+        "origin_url": "https://web.archive.org"
+      },
+      {
+        "retrieved_at": "2026-12-19T00:55:56Z",
+        "content_hash": "sha256:71d47b3aa5919c7fd185d9ee46024c3f8fd3d075eb230d8bcc146ac3925f2fe1",
+        "origin_url": "https://www.gov.uk/national-minimum-wage-rates"
+      }
+    ],
+    "sections": [
+      {
+        "id": "s1",
+        "heading": "National Minimum Wage and National Living Wage rates - GOV.UK",
+        "text": "National Minimum Wage and National Living Wage rates - GOV.UK\n\nSkip to main content",
+        "normative_sentences": []
+      },
+      {
+        "id": "s2",
+        "heading": "National Minimum Wage and National Living Wage rates",
+        "text": "The hourly rate for the minimum wage depends on your age and whether you’re an apprentice.\n\nThis page is also available in Welsh (Cymraeg).\n\nYou must be at least:\n\nschool leaving age to get the National Minimum Wage\n\naged 21 to get the National Living Wage - the minimum wage will still apply for workers aged 20 and under",
+        "normative_sentences": []
+      },
+      {
+        "id": "s3",
+        "heading": "Current rates",
+        "text": "The rates change on 1 April every year.\n\n21 and over\n18 to 20\nUnder 18\nApprentice\n\nApril 2026\n\n£12.71\n\n£10.85\n\n£8\n\n£8\n\nApril 2027\n\n£13.21\n\n£11.27\n\n£8.31\n\n£8.31",
+        "normative_sentences": []
+      },
+      {
+        "id": "s4",
+        "heading": "Apprentices",
+        "text": "Apprentices are entitled to the apprentice rate if they’re either:\n\naged under 19\n\naged 19 or over and in the first year of their apprenticeship\n\nExample\n\nAn apprentice aged 21 in the first year of their apprenticeship is entitled to a minimum hourly rate of £8.\n\nApprentices are entitled to the minimum wage for their age if they both:\n\nare aged 19 or over\n\nhave completed the first year of their apprenticeship\n\nExample\n\nAn apprentice aged 21 who has completed the first year of their apprenticeship is entitled to a minimum hourly rate of £12.71.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s5",
+        "heading": "Previous rates",
+        "text": "The following rates were for the National Living Wage and the National Minimum Wage from April 2019.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s6",
+        "heading": "Rates between 1 April 2024 and 31 March 2026",
+        "text": "Since 1 April 2024 the National Living Wage has been for those aged 21 and over.\n\n21 and over\n18 to 20\nUnder 18\nApprentice\n\nApril 2025 to March 2026\n\n£12.21\n\n£10\n\n£7.55\n\n£7.55\n\nApril 2024 to March 2025\n\n£11.44\n\n£8.60\n\n£6.40\n\n£6.40",
+        "normative_sentences": []
+      },
+      {
+        "id": "s7",
+        "heading": "Rates between 1 April 2021 and 31 March 2024",
+        "text": "Between 1 April 2021 and 31 March 2024 the National Living Wage was for those aged 23 and over.\n\n23 and over\n21 to 22\n18 to 20\nUnder 18\nApprentice\n\nApril 2023 to March 2024\n\n£10.42\n\n£10.18\n\n£7.49\n\n£5.28\n\n£5.28\n\nApril 2022 to March 2023\n\n£9.50\n\n£9.18\n\n£6.83\n\n£4.81\n\n£4.81\n\nApril 2021 to March 2022\n\n£8.91\n\n£8.36\n\n£6.56\n\n£4.62\n\n£4.30",
+        "normative_sentences": []
+      },
+      {
+        "id": "s8",
+        "heading": "Rates before 1 April 2021",
+        "text": "Before 1 April 2021 the National Living Wage was for those aged 25 and over.\n\n25 and over\n21 to 24\n18 to 20\nUnder 18\nApprentice\n\nApril 2020 to March 2021\n\n£8.72\n\n£8.20\n\n£6.45\n\n£4.55\n\n£4.15\n\nApril 2019 to March 2020\n\n£8.21\n\n£7.70\n\n£6.15\n\n£4.35\n\n£3.90",
+        "normative_sentences": []
+      },
+      {
+        "id": "s9",
+        "heading": "Who gets the minimum wage",
+        "text": "Read the information on who is entitled to the minimum wage.\n\nYou can use the minimum wage calculator to check whether the National Minimum Wage or National Living Wage is being paid.\n\nContact Acas if you’re not getting the National Minimum Wage and think you should be.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s10",
+        "heading": "Is this page useful?",
+        "text": "Maybe\n\nYes this page is useful\n\nNo this page is not useful\n\nThank you for your feedback\n\nReport a problem with this page",
+        "normative_sentences": []
+      },
+      {
+        "id": "s11",
+        "heading": "Help us improve GOV.UK",
+        "text": "Do not include personal or financial information like your National Insurance number or credit card details.\n\nThis field is for robots only. Please leave blank\n\nWhat were you doing?\n\nWhat went wrong?\n\nSend\n\nCancel",
+        "normative_sentences": []
+      },
+      {
+        "id": "s12",
+        "heading": "Help us improve GOV.UK",
+        "text": "To help us improve GOV.UK, we’d like to know more about your visit today.\nPlease fill in this survey (opens in a new tab).\n\nCancel",
+        "normative_sentences": []
+      }
+    ],
+    "defined_terms": {},
+    "cross_refs": [],
+    "metadata": {
+      "owner": null,
+      "approved_at": null,
+      "review_cycle": null
+    }
+  }
+}

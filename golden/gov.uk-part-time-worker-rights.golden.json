@@ -1,0 +1,60 @@
+{
+  "fmt": "estate.data",
+  "ver": 1,
+  "kind": "policylens.golden",
+  "updated_at": "2026-12-19T00:56:53Z",
+  "data": {
+    "doc": "gov.uk-part-time-worker-rights",
+    "doc_type": "hr_policy",
+    "findings": [
+      {
+        "class": "threshold_gaming",
+        "quote": "There is no specific number of hours that makes someone full or part-time, but a full-time worker will usually work 35 hours or more a week.",
+        "anchor": "s2",
+        "severity": "low",
+        "verdict": "unverified",
+        "note": "Boundary-condition exposure: a numeric threshold invites sitting exactly on the boundary, and calendar-dependent wording (business days, written notice) depends on an unstated timezone, holiday calendar, or medium."
+      },
+      {
+        "class": "threshold_gaming",
+        "quote": "For example, if a full-time worker gets a £1,000 Christmas bonus, and a part-time worker works half the number of hours, they should get £500.",
+        "anchor": "s2",
+        "severity": "low",
+        "verdict": "unverified",
+        "note": "Boundary-condition exposure: a numeric threshold invites sitting exactly on the boundary, and calendar-dependent wording (business days, written notice) depends on an unstated timezone, holiday calendar, or medium."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "Example\n\nAn employer may provide health insurance for full-time employees but not part-timers if this can be objectively justified.",
+        "anchor": "s3",
+        "severity": "low",
+        "verdict": "unverified",
+        "note": "Possible duty phrased as an option: `may` wording converts an expected action into a permission, so non-performance is not a breach."
+      },
+      {
+        "class": "missing_quadruple",
+        "quote": "In these situations the employer must be able to show there is a good reason to do so - this is called ‘objective justification’.",
+        "anchor": "s3",
+        "severity": "low",
+        "verdict": "unverified",
+        "note": "Obligation without consequence: nothing in this section states what happens when the obligation is breached, and no owner, SLA, or audit mechanism is recorded, so nothing operationalizes enforcement."
+      },
+      {
+        "class": "threshold_gaming",
+        "quote": "The request should be in writing and the employer must write back within 21 days.",
+        "anchor": "s4",
+        "severity": "low",
+        "verdict": "unverified",
+        "note": "Boundary-condition exposure: a numeric threshold invites sitting exactly on the boundary, and calendar-dependent wording (business days, written notice) depends on an unstated timezone, holiday calendar, or medium."
+      },
+      {
+        "class": "missing_quadruple",
+        "quote": "The request should be in writing and the employer must write back within 21 days.",
+        "anchor": "s4",
+        "severity": "low",
+        "verdict": "unverified",
+        "note": "Obligation without consequence: nothing in this section states what happens when the obligation is breached, and no owner, SLA, or audit mechanism is recorded, so nothing operationalizes enforcement."
+      }
+    ]
+  }
+}

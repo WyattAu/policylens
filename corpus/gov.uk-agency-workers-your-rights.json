@@ -1,0 +1,66 @@
+{
+  "fmt": "estate.data",
+  "ver": 1,
+  "kind": "policylens.policydoc",
+  "updated_at": "2026-12-19T00:55:56Z",
+  "data": {
+    "source": "public",
+    "doc_type": "hr_policy",
+    "version_history": [
+      {
+        "retrieved_at": "2012-04-05T10:48:36Z",
+        "content_hash": "wayback:KNKQJKEZIZ75MDNZDY7ZFNS763TZVBDM",
+        "origin_url": "https://web.archive.org"
+      },
+      {
+        "retrieved_at": "2026-11-23T04:39:19Z",
+        "content_hash": "wayback:SEAPCPXGWEINQFZOBBJC2ALQXBHNXM62",
+        "origin_url": "https://web.archive.org"
+      },
+      {
+        "retrieved_at": "2026-12-19T00:55:56Z",
+        "content_hash": "sha256:114b22a08158b8333d8486587f50e6acbf94b589d05569ba80d5a795e733034b",
+        "origin_url": "https://www.gov.uk/agency-workers-your-rights"
+      }
+    ],
+    "sections": [
+      {
+        "id": "s1",
+        "heading": "Your rights as an agency worker: When you're an agency worker - GOV.UK",
+        "text": "Your rights as an agency worker: When you're an agency worker - GOV.UK\n\nSkip to main content",
+        "normative_sentences": []
+      },
+      {
+        "id": "s2",
+        "heading": "When you're an agency worker",
+        "text": "You’re an agency worker if you have a contract with an agency but you work temporarily for a hirer. Agencies can include recruitment agencies, for example ‘temp agencies’.\n\nYou’re also an agency worker if you look for work through entertainment and modelling agencies.\n\nYou’re not an agency worker if you use an agency to find permanent or fixed-term employment. Check with the company that hired you.\n\nContact the Advisory, Conciliation and Arbitration Service (Acas) for advice if you’re unsure if you’re an agency worker.\n\nView a printable version of the whole guide",
+        "normative_sentences": []
+      },
+      {
+        "id": "s3",
+        "heading": "Is this page useful?",
+        "text": "Maybe\n\nYes this page is useful\n\nNo this page is not useful\n\nThank you for your feedback\n\nReport a problem with this page",
+        "normative_sentences": []
+      },
+      {
+        "id": "s4",
+        "heading": "Help us improve GOV.UK",
+        "text": "Do not include personal or financial information like your National Insurance number or credit card details.\n\nThis field is for robots only. Please leave blank\n\nWhat were you doing?\n\nWhat went wrong?\n\nSend\n\nCancel",
+        "normative_sentences": []
+      },
+      {
+        "id": "s5",
+        "heading": "Help us improve GOV.UK",
+        "text": "To help us improve GOV.UK, we’d like to know more about your visit today.\nPlease fill in this survey (opens in a new tab).\n\nCancel",
+        "normative_sentences": []
+      }
+    ],
+    "defined_terms": {},
+    "cross_refs": [],
+    "metadata": {
+      "owner": null,
+      "approved_at": null,
+      "review_cycle": null
+    }
+  }
+}

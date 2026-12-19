@@ -6,14 +6,15 @@
 
 use policylens_core::{gate, run_static_passes, DefectClass};
 use policylens_ingest::envelope::{corpus_files, load_policydoc};
+use policylens_ingest::quality_signal;
 
 fn main() {
-    let dir = std::env::args()
-        .nth(1)
-        .unwrap_or_else(|| String::from("corpus"));
-    let files = corpus_files(&dir);
+    let mut files = corpus_files("corpus");
+    files.extend(corpus_files("corpus-local"));
+    files.sort();
+    files.dedup();
     if files.is_empty() {
-        eprintln!("no corpus envelopes in {dir}");
+        eprintln!("no corpus envelopes in corpus/ or corpus-local/");
         std::process::exit(2);
     }
     let mut total: usize = 0;
@@ -43,17 +44,20 @@ fn main() {
             }
         }
         let max_sev = report.accepted.iter().map(|f| f.severity).max();
+        let q = quality_signal(&doc);
         let counts: String = class_counts
             .iter()
             .map(|(c, n)| format!("{}={n}", c.slug()))
             .collect::<Vec<String>>()
             .join(" ");
         println!(
-            "{name}: type={:?} sections={} findings={} max_sev={:?} {}",
+            "{name}: type={:?} sections={} findings={} max_sev={:?} quality(text_len={}, avg_sent={}) {}",
             doc.doc_type,
             doc.sections.len(),
             report.accepted.len(),
             max_sev,
+            q.text_len,
+            q.avg_sentence_chars,
             counts
         );
         if !report.rejected.is_empty() {
