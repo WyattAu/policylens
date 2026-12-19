@@ -521,6 +521,19 @@ fn clean_html(html: &str) -> String {
     remove_noise_blocks(&s11, "table")
 }
 
+/// Line-level archive chrome that survives tag stripping (Wayback's
+/// rewrite wrapper markers leak as visible text when comment openers
+/// are dropped by the malformed-pair cap).
+const CHROME_MARKERS: &[&str] = &["Wayback Rewrite", "Skip to main content"];
+
+/// Drop archive-chrome lines from extracted text.
+fn scrub_chrome(text: &str) -> String {
+    text.split('\n')
+        .filter(|line| !CHROME_MARKERS.iter().any(|m| line.contains(m)))
+        .collect::<Vec<&str>>()
+        .join("\n")
+}
+
 /// Extract sections from HTML: the preamble becomes section 1 with the
 /// document title as heading (when non-trivial); each `h1`/`h2`/`h3`
 /// opens a new section. Body text is block-split, tag-stripped,
@@ -532,7 +545,7 @@ pub fn extract_html(html: &str, title_fallback: &str) -> ExtractedDoc {
     let title = extract_title(&cleaned).unwrap_or_else(|| String::from(title_fallback));
     let mut sections: Vec<Section> = Vec::new();
     for (heading, body) in segments(&cleaned) {
-        let plain = decode_entities(&strip_tags(&block_newlines(&body)));
+        let plain = scrub_chrome(&decode_entities(&strip_tags(&block_newlines(&body))));
         let text = normalize_lines(&plain).join("\n").trim().to_string();
         if text.len() < 20 {
             continue;
@@ -554,14 +567,12 @@ pub fn extract_html(html: &str, title_fallback: &str) -> ExtractedDoc {
         });
     }
     if sections.is_empty() {
-        let plain = normalize_lines(&decode_entities(&strip_tags(&cleaned)))
-            .join("\n")
-            .trim()
-            .to_string();
+        let plain = scrub_chrome(&decode_entities(&strip_tags(&cleaned)));
+        let text = normalize_lines(&plain).join("\n").trim().to_string();
         sections.push(Section {
             id: String::from("s1"),
             heading: title.clone(),
-            text: plain,
+            text,
             normative_sentences: Vec::new(),
         });
     }
@@ -680,6 +691,25 @@ mod tests {
     fn short_documents_are_detectable() {
         let doc = extract_html("<p>tiny</p>", "t");
         assert!(doc.text_len < 200, "caller gates on text_len (REQ-D-004)");
+    }
+
+    #[test]
+    fn archive_chrome_lines_are_scrubbed() {
+        let html = "<h1>Rules</h1><p>Real content about dismissal rules lives here.</p>\
+            <p>End Wayback Rewrite JS Include -- Dismissal: your rights: Overview - GOV.UK \" Skip to main content</p>";
+        let doc = extract_html(html, "t");
+        let joined: String = doc
+            .sections
+            .iter()
+            .map(|s| s.text.clone())
+            .collect::<Vec<_>>()
+            .join("\n");
+        assert!(
+            !joined.contains("Wayback Rewrite"),
+            "chrome must be scrubbed"
+        );
+        assert!(!joined.contains("Skip to main content"));
+        assert!(joined.contains("Real content"));
     }
 
     #[test]
