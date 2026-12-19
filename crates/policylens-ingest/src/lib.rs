@@ -25,6 +25,20 @@ use policydoc_record::VersionStamp;
 
 use policylens_core::{PolicyDoc, VersionRecord};
 
+/// Parse one raw `PolicyDoc` JSON document (an internal export or a
+/// stored fixture). This is the strict boundary for all export input:
+/// unknown fields fail, maps normalize to `BTreeMap` order, and no
+/// best-effort recovery happens (REQ-D-001).
+///
+/// # Errors
+///
+/// Returns the `serde_json::Error` when the payload is not a valid
+/// `PolicyDoc`; callers surface it loudly (ADR-0005: state loss is
+/// never silent).
+pub fn parse_policydoc_json(raw: &str) -> Result<PolicyDoc, serde_json::Error> {
+    serde_json::from_str(raw)
+}
+
 /// Hex-encode a SHA-256 digest (no hex crate; 64 chars).
 fn hex_digest(bytes: &[u8]) -> String {
     use std::fmt::Write;

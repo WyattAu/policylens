@@ -26,8 +26,11 @@ jobs:
     with:
       tier: a
       all-features: true
-      loom: true
-      miri: true
+      # House extras loom/miri disabled per ADR-0013: forbid(unsafe_code)
+      # crate-wide and no shared-state concurrency; loom additionally
+      # requires loom-args the template never supplied.
+      loom: false
+      miri: false
       # Process and network surfaces are excluded from the line gate:
       # xtask runner, and policylens-ingest's thin network adapter +
       # binaries (integration-validated against the live corpus; the

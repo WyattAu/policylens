@@ -17,3 +17,4 @@ deprecated/superseded lifecycle.
 | [0010](0010-llm-posture-and-eval-harness.md) | LLM provider posture and evaluation harness | accepted | 2026-12-18 |
 | [0011](0011-report-first-tool-assisted-labeling.md) | Phase 0 sequencing: report-first with tool-assisted labeling | accepted | 2026-12-19 |
 | [0012](0012-corpus-licensing-split.md) | Corpus licensing split: OGL in-repo, copyrighted overlay local | accepted | 2026-12-19 |
+| [0013](0013-loom-miri-disabled-at-mvp.md) | House extras loom and miri disabled at MVP | accepted | 2026-12-19 |

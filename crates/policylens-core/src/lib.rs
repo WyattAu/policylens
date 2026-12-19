@@ -23,6 +23,7 @@ pub mod golden;
 pub mod passes;
 pub mod policydoc;
 pub mod taxonomy;
+pub mod versiondiff;
 
 pub use finding::{
     gate, normalize_ws, verify_quote, Finding, GateReport, GroundingError, RejectedFinding,
@@ -34,3 +35,4 @@ pub use policydoc::{
     DocType, Modality, NormativeSentence, PolicyDoc, PolicyMetadata, Section, Source, VersionRecord,
 };
 pub use taxonomy::DefectClass;
+pub use versiondiff::{diff_versions, VersionDiff};

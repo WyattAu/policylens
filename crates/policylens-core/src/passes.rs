@@ -86,7 +86,11 @@ const DUTY_VERBS: &[&str] = &[
 ];
 
 /// Consequence cues: evidence that a section states what happens on
-/// violation.
+/// violation. Exposed for the version-diff weakening detector.
+#[must_use]
+pub fn has_consequence_cue(lower: &str) -> bool {
+    any_phrase(&lower.to_ascii_lowercase(), CONSEQUENCE_CUES)
+}
 const CONSEQUENCE_CUES: &[&str] = &[
     "terminat",
     "suspend",

@@ -147,6 +147,49 @@ pub fn severity_label(severity: Severity) -> &'static str {
     }
 }
 
+/// Render a cross-revision diff report (ADR-0008 quiet-weakening
+/// detection): weakening signals first, then the full removed/added
+/// sentence lists.
+#[must_use]
+pub fn render_diff(doc_name: &str, diff: &policylens_core::VersionDiff) -> String {
+    use std::fmt::Write as _;
+    let mut out = String::new();
+    let _ = writeln!(out, "# Version diff: {doc_name}\n");
+    let _ = writeln!(
+        out,
+        "- Removed sentences: {}\n- Added sentences: {}\n- Weakening signals: {}\n",
+        diff.removed.len(),
+        diff.added.len(),
+        diff.weakening.len()
+    );
+    if diff.weakening.is_empty() {
+        out.push_str("No weakening signals: no obligations or consequence language disappeared.\n");
+        return out;
+    }
+    out.push_str("## Weakening signals\n\n");
+    for finding in &diff.weakening {
+        let _ = writeln!(
+            out,
+            "### [{}] {} - `{}`\n\n> {}\n\n**Counter-scenario**: {}\n\n**Suggested redline**: {}\n",
+            severity_label(finding.severity),
+            finding.class.title(),
+            finding.anchor,
+            finding.quote,
+            finding.counter_scenario,
+            finding.redline_suggestion
+        );
+    }
+    let _ = writeln!(out, "## Removed sentences\n");
+    for s in &diff.removed {
+        let _ = writeln!(out, "> {s}\n");
+    }
+    let _ = writeln!(out, "## Added sentences\n");
+    for s in &diff.added {
+        let _ = writeln!(out, "> {s}\n");
+    }
+    out
+}
+
 #[cfg(test)]
 mod tests {
     #![allow(clippy::unwrap_used, clippy::expect_used)]

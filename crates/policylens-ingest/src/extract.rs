@@ -78,18 +78,38 @@ fn opens_tag(lower: &str, at: usize, tag: &str) -> bool {
 /// included. An unclosed noise tag removes the remainder: an unterminated
 /// script block cannot be fenced, so the rest of the document is junk.
 fn remove_tag_blocks(html: &str, tag: &str) -> String {
-    remove_spans(html, &format!("<{tag}"), &format!("</{tag}>"), Some(tag))
+    remove_spans_capped(
+        html,
+        &format!("<{tag}"),
+        &format!("</{tag}>"),
+        Some(tag),
+        None,
+    )
 }
 
 /// Remove comment spans `<!-- ... -->`.
+///
+/// A comment whose closer is more than 8 KB away is treated as
+/// malformed (archived pages embed far-apart comment pairs around
+/// injected toolbars that would otherwise swallow the document body):
+/// only the opener is dropped and the content survives.
 fn remove_comments(html: &str) -> String {
-    remove_spans(html, "<!--", "-->", None)
+    remove_spans_capped(html, "<!--", "-->", None, Some(8_192))
 }
 
 /// Generic span removal: from `open_pat` to the next `close_pat`
 /// (case-insensitive). When `tag` is `Some`, the opening match must
 /// actually open that tag name (so `<div` does not match `<divx`).
-fn remove_spans(html: &str, open_pat: &str, close_pat: &str, tag: Option<&str>) -> String {
+/// `max_span` bounds the removal span; when the closer is missing or
+/// farther than the cap, only the opener is dropped (comments) or the
+/// remainder is dropped (tag blocks, no cap).
+fn remove_spans_capped(
+    html: &str,
+    open_pat: &str,
+    close_pat: &str,
+    tag: Option<&str>,
+    max_span: Option<usize>,
+) -> String {
     let mut out = String::with_capacity(html.len());
     let mut cursor = 0;
     while let Some(start) = find_ci_from(html, open_pat, cursor) {
@@ -106,7 +126,19 @@ fn remove_spans(html: &str, open_pat: &str, close_pat: &str, tag: Option<&str>) 
             break;
         };
         match find_ci_from(html, close_pat, after_open) {
-            Some(close) => cursor = close + close_pat.len(),
+            Some(close) => {
+                let span = (close + close_pat.len()).saturating_sub(start);
+                if max_span.is_some_and(|cap| span > cap) {
+                    // malformed far pair: drop the opener, keep scanning
+                    cursor = start + open_pat.len();
+                } else {
+                    cursor = close + close_pat.len();
+                }
+            }
+            None if max_span.is_some() => {
+                // comments: drop the opener, keep the rest
+                cursor = start + open_pat.len();
+            }
             None => {
                 cursor = html.len();
             }
@@ -648,5 +680,43 @@ mod tests {
     fn short_documents_are_detectable() {
         let doc = extract_html("<p>tiny</p>", "t");
         assert!(doc.text_len < 200, "caller gates on text_len (REQ-D-004)");
+    }
+
+    #[test]
+    #[ignore = "manual probe against a saved Wayback capture"]
+    fn probe_wayback_page() {
+        let html =
+            std::fs::read_to_string("/tmp/opencode/wb-ua.html").expect("saved capture must exist");
+        println!("probe: raw len={}", html.len());
+        let s1 = remove_tag_blocks(&html, "script");
+        println!("probe: after script: {}", s1.len());
+        let s2 = remove_tag_blocks(&s1, "style");
+        println!("probe: after style: {}", s2.len());
+        let s3 = remove_tag_blocks(&s2, "noscript");
+        println!("probe: after noscript: {}", s3.len());
+        let s4 = remove_comments(&s3);
+        println!("probe: after comments: {}", s4.len());
+        let s5 = remove_tag_blocks(&s4, "nav");
+        println!("probe: after nav: {}", s5.len());
+        let s6 = remove_tag_blocks(&s5, "aside");
+        println!("probe: after aside: {}", s6.len());
+        let s7 = remove_tag_blocks(&s6, "footer");
+        println!("probe: after footer: {}", s7.len());
+        let s8 = remove_tag_blocks(&s7, "header");
+        println!("probe: after header: {}", s8.len());
+        let s9 = remove_noise_blocks(&s8, "div");
+        println!("probe: after div: {}", s9.len());
+        let s10 = remove_noise_blocks(&s9, "section");
+        println!("probe: after section: {}", s10.len());
+        let s11 = remove_noise_blocks(&s10, "ul");
+        println!("probe: after ul: {}", s11.len());
+        let s12 = remove_noise_blocks(&s11, "table");
+        println!("probe: after table: {}", s12.len());
+        let doc = extract_html(&html, "probe");
+        println!(
+            "probe: text_len={} sections={}",
+            doc.text_len,
+            doc.sections.len()
+        );
     }
 }

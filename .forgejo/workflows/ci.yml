@@ -16,6 +16,7 @@ jobs:
     with:
       tier: a
       all-features: true
-      loom: true
-      miri: true
-      coverage-ignore-regex: xtask/src
+      # House extras loom/miri disabled per ADR-0013.
+      loom: false
+      miri: false
+      coverage-ignore-regex: xtask/src|policylens-ingest/src/fetch.rs|policylens-ingest/src/bin
