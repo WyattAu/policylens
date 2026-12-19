@@ -39,15 +39,15 @@ impl DefectClass {
     #[must_use]
     pub fn slug(self) -> String {
         let raw: &str = match self {
-            Self::DiscretionaryObligation => "discretionary_obligation",
-            Self::VagueTrigger => "vague_trigger",
-            Self::MissingQuadruple => "missing_quadruple",
-            Self::ExceptionWithoutCriteria => "exception_without_criteria",
-            Self::ThresholdGaming => "threshold_gaming",
-            Self::ScopeCarveOut => "scope_carve_out",
-            Self::CircularEnforcement => "circular_enforcement",
-            Self::CrossDocConflict => "cross_doc_conflict",
-            Self::UndefinedTerm => "undefined_term",
+            DefectClass::DiscretionaryObligation => "discretionary_obligation",
+            DefectClass::VagueTrigger => "vague_trigger",
+            DefectClass::MissingQuadruple => "missing_quadruple",
+            DefectClass::ExceptionWithoutCriteria => "exception_without_criteria",
+            DefectClass::ThresholdGaming => "threshold_gaming",
+            DefectClass::ScopeCarveOut => "scope_carve_out",
+            DefectClass::CircularEnforcement => "circular_enforcement",
+            DefectClass::CrossDocConflict => "cross_doc_conflict",
+            DefectClass::UndefinedTerm => "undefined_term",
         };
         String::from(raw)
     }
@@ -56,16 +56,39 @@ impl DefectClass {
     #[must_use]
     pub fn title(self) -> String {
         let raw: &str = match self {
-            Self::DiscretionaryObligation => "Discretionary obligation",
-            Self::VagueTrigger => "Vague trigger",
-            Self::MissingQuadruple => "Missing enforcement quadruple",
-            Self::ExceptionWithoutCriteria => "Exception without criteria",
-            Self::ThresholdGaming => "Threshold gaming",
-            Self::ScopeCarveOut => "Scope carve-out",
-            Self::CircularEnforcement => "Circular enforcement",
-            Self::CrossDocConflict => "Cross-document conflict",
-            Self::UndefinedTerm => "Undefined load-bearing term",
+            DefectClass::DiscretionaryObligation => "Discretionary obligation",
+            DefectClass::VagueTrigger => "Vague trigger",
+            DefectClass::MissingQuadruple => "Missing enforcement quadruple",
+            DefectClass::ExceptionWithoutCriteria => "Exception without criteria",
+            DefectClass::ThresholdGaming => "Threshold gaming",
+            DefectClass::ScopeCarveOut => "Scope carve-out",
+            DefectClass::CircularEnforcement => "Circular enforcement",
+            DefectClass::CrossDocConflict => "Cross-document conflict",
+            DefectClass::UndefinedTerm => "Undefined load-bearing term",
         };
         String::from(raw)
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn slugs_and_titles_cover_all_classes() {
+        for class in [
+            DefectClass::DiscretionaryObligation,
+            DefectClass::VagueTrigger,
+            DefectClass::MissingQuadruple,
+            DefectClass::ExceptionWithoutCriteria,
+            DefectClass::ThresholdGaming,
+            DefectClass::ScopeCarveOut,
+            DefectClass::CircularEnforcement,
+            DefectClass::CrossDocConflict,
+            DefectClass::UndefinedTerm,
+        ] {
+            assert!(!class.slug().is_empty());
+            assert!(!class.title().is_empty());
+        }
     }
 }

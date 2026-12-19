@@ -284,6 +284,37 @@ mod tests {
     }
 
     #[test]
+    fn golden_envelope_round_trips() {
+        use policylens_core::{DefectClass, Finding, GoldenFinding, GoldenRecord, Severity};
+        let record = GoldenRecord {
+            doc: String::from("doc"),
+            doc_type: policylens_core::DocType::HrPolicy,
+            findings: vec![GoldenFinding {
+                class: DefectClass::VagueTrigger,
+                quote: String::from("promptly"),
+                anchor: String::from("s1"),
+                severity: Severity::Low,
+                verdict: policylens_core::Verdict::Unverified,
+                note: String::from("seeded"),
+            }],
+        };
+        let dir = std::env::temp_dir().join("policylens-golden-test");
+        std::fs::create_dir_all(&dir).expect("temp dir must create");
+        let path = dir.join("doc.golden.json");
+        let path_str = path.to_string_lossy().to_string();
+        write_golden(&path_str, "2026-12-19T00:00:00Z", &record)
+            .expect("golden write must succeed");
+        let body = std::fs::read_to_string(&path).expect("file must read");
+        assert!(
+            load_policydoc(&body).is_err(),
+            "golden envelope is not a policydoc"
+        );
+        let back = load_golden(&body).expect("golden load must validate");
+        assert_eq!(back, record);
+        std::fs::remove_file(&path).ok();
+    }
+
+    #[test]
     fn corpus_files_lists_json_sorted() {
         let dir = std::env::temp_dir().join("policylens-corpus-list-test");
         std::fs::create_dir_all(&dir).expect("temp dir must create");
