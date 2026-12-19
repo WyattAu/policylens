@@ -359,13 +359,16 @@ mod tests {
         for name in ["chromium", "google-chrome-stable"] {
             assert!(candidates.contains(&String::from(name)), "missing {name}");
         }
-        // the playwright cache glob is present on this fleet; the
-        // candidates list should reflect it when HOME is set
-        if std::env::var("HOME").is_ok() {
-            let cache_hit = candidates
-                .iter()
-                .any(|c| c.contains("ms-playwright/chromium-"));
-            assert!(cache_hit, "playwright cache candidates missing");
+        // the playwright cache glob is present only where the cache
+        // exists (fleet workstations; ADR-0014 environment dependency)
+        if let Ok(home) = std::env::var("HOME") {
+            let cache = format!("{home}/.cache/ms-playwright");
+            if std::path::Path::new(&cache).exists() {
+                let cache_hit = candidates
+                    .iter()
+                    .any(|c| c.contains("ms-playwright/chromium-"));
+                assert!(cache_hit, "playwright cache candidates missing");
+            }
         }
     }
 
