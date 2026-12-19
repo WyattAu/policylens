@@ -87,8 +87,8 @@ mod tests {
             DefectClass::CrossDocConflict,
             DefectClass::UndefinedTerm,
         ] {
-            assert!(!class.slug().is_empty());
-            assert!(!class.title().is_empty());
+            assert_ne!(class.slug(), "", "slug must not be empty");
+            assert_ne!(class.title(), "", "title must not be empty");
         }
     }
 }
