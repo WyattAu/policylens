@@ -2,7 +2,7 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.policydoc",
-  "updated_at": "2026-12-19T00:55:56Z",
+  "updated_at": "2026-12-19T23:08:35Z",
   "data": {
     "source": "public",
     "doc_type": "hr_policy",
@@ -18,8 +18,8 @@
         "origin_url": "https://web.archive.org"
       },
       {
-        "retrieved_at": "2026-12-19T00:55:56Z",
-        "content_hash": "sha256:50ed59bbbc4d8da8d8e0cffca88857c57715e1fd17bfd2a4e584749547c88f9c",
+        "retrieved_at": "2026-12-19T23:08:35Z",
+        "content_hash": "sha256:5554f781442cabb72fe5288cc2e776d78d238bcd32e9ea02dc5436534f9b96b9",
         "origin_url": "https://www.gov.uk/flexible-working"
       }
     ],
@@ -27,7 +27,7 @@
       {
         "id": "s1",
         "heading": "Flexible working: Overview - GOV.UK",
-        "text": "Flexible working: Overview - GOV.UK\n\nSkip to main content",
+        "text": "Flexible working: Overview - GOV.UK",
         "normative_sentences": []
       },
       {
@@ -67,6 +67,11 @@
       "owner": null,
       "approved_at": null,
       "review_cycle": null
-    }
+    },
+    "outbound_links": [
+      "http://www.nidirect.gov.uk/flexible-working",
+      "https://www.acas.org.uk/acas-code-of-practice-on-flexible-working-requests",
+      "https://www.smartsurvey.co.uk/s/gov-uk-banner/?c=no-js"
+    ]
   }
 }

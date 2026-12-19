@@ -502,6 +502,74 @@ pub struct ExtractedDoc {
     /// Total extracted text length; callers gate on this (REQ-D-004:
     /// unanalyzable inputs surface loudly).
     pub text_len: usize,
+    /// Outbound http(s) links, deduplicated, Wayback-prefixed URLs
+    /// unwrapped to their original targets (diff-runner reorganization
+    /// resolution, ADR-0008 triage).
+    pub links: Vec<String>,
+}
+
+/// Capture outbound http(s) links from cleaned HTML: deduplicated,
+/// order-preserving, capped at 100. Wayback-prefixed captures unwrap to
+/// the original target; anchors, relative URLs, mailto, and javascript
+/// are skipped.
+#[must_use]
+pub fn extract_links(cleaned: &str) -> Vec<String> {
+    let lower = cleaned.to_ascii_lowercase();
+    let mut out: Vec<String> = Vec::new();
+    let mut cursor = 0;
+    while out.len() < 100 {
+        let Some(start) = find_ci_from(cleaned, "<a ", cursor) else {
+            break;
+        };
+        let Some(tag_close) = tag_end(cleaned, start) else {
+            break;
+        };
+        let attrs = cleaned.get(start..tag_close).unwrap_or_default();
+        cursor = tag_close;
+        let lower_attrs = lower.get(start..tag_close).unwrap_or_default();
+        let Some(href_rel) = lower_attrs.find("href=") else {
+            continue;
+        };
+        let after_eq = &lower_attrs[href_rel + 5..];
+        let quote = after_eq.chars().next();
+        let (open_q, body_start) = match quote {
+            Some(q) if q == '"' || q == '\'' => (q, href_rel + 6),
+            _ => continue,
+        };
+        let raw = &attrs[body_start..];
+        let Some(end_rel) = raw.find(open_q) else {
+            continue;
+        };
+        let url = raw.get(0..end_rel).unwrap_or_default().trim();
+        if let Some(link) = normalize_link(url) {
+            if !out.contains(&link) {
+                out.push(link);
+            }
+        }
+    }
+    out
+}
+
+/// Normalize one href into an outbound link, or reject it.
+fn normalize_link(url: &str) -> Option<String> {
+    let url = url.trim();
+    if url.starts_with('#') || url.starts_with("mailto:") || url.starts_with("javascript:") {
+        return None;
+    }
+    let lower = url.to_ascii_lowercase();
+    if lower.starts_with("https://web.archive.org/web/") {
+        // unwrap the Wayback prefix: /web/<digits>/<original>
+        let after = url.get("https://web.archive.org/web/".len()..)?;
+        let original = after
+            .find('/')
+            .and_then(|p| after.get(p + 1..))
+            .unwrap_or(after);
+        return normalize_link(original);
+    }
+    if lower.starts_with("http://") || lower.starts_with("https://") {
+        return Some(String::from(url));
+    }
+    None // relative URLs cannot be resolved without the page origin
 }
 
 /// Clean raw HTML: comments, script/style/noscript, semantic noise
@@ -577,10 +645,12 @@ pub fn extract_html(html: &str, title_fallback: &str) -> ExtractedDoc {
         });
     }
     let text_len: usize = sections.iter().map(|s| s.text.len()).sum();
+    let links = extract_links(&cleaned);
     ExtractedDoc {
         title,
         sections,
         text_len,
+        links,
     }
 }
 
@@ -614,6 +684,7 @@ pub fn extract_pdf(bytes: &[u8]) -> Result<ExtractedDoc, String> {
             normative_sentences: Vec::new(),
         }],
         text_len: body_len,
+        links: Vec::new(),
     })
 }
 
@@ -691,6 +762,24 @@ mod tests {
     fn short_documents_are_detectable() {
         let doc = extract_html("<p>tiny</p>", "t");
         assert!(doc.text_len < 200, "caller gates on text_len (REQ-D-004)");
+    }
+
+    #[test]
+    fn extract_links_filters_and_unwraps_wayback() {
+        let html = "<a href=\"https://example.com/rules\">Rules</a>\
+            <a href=\"/relative\">rel</a>\
+            <a href=\"mailto:x@y\">mail</a>\
+            <a href=\"#top\">top</a>\
+            <a href=\"https://web.archive.org/web/20260101/https://www.gov.uk/sibling\">sibling</a>\
+            <a href=\"https://example.com/rules\">dup</a>";
+        let links = extract_links(html);
+        assert_eq!(
+            links,
+            vec![
+                String::from("https://example.com/rules"),
+                String::from("https://www.gov.uk/sibling")
+            ]
+        );
     }
 
     #[test]

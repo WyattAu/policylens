@@ -2,7 +2,7 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.policydoc",
-  "updated_at": "2026-12-19T00:55:56Z",
+  "updated_at": "2026-12-19T23:08:35Z",
   "data": {
     "source": "public",
     "doc_type": "hr_policy",
@@ -18,8 +18,8 @@
         "origin_url": "https://web.archive.org"
       },
       {
-        "retrieved_at": "2026-12-19T00:55:56Z",
-        "content_hash": "sha256:71d47b3aa5919c7fd185d9ee46024c3f8fd3d075eb230d8bcc146ac3925f2fe1",
+        "retrieved_at": "2026-12-19T23:08:35Z",
+        "content_hash": "sha256:1509d1a448c8041dbb644337759646b74303ad53b7079ac3f353512f1fb89231",
         "origin_url": "https://www.gov.uk/national-minimum-wage-rates"
       }
     ],
@@ -27,7 +27,7 @@
       {
         "id": "s1",
         "heading": "National Minimum Wage and National Living Wage rates - GOV.UK",
-        "text": "National Minimum Wage and National Living Wage rates - GOV.UK\n\nSkip to main content",
+        "text": "National Minimum Wage and National Living Wage rates - GOV.UK",
         "normative_sentences": []
       },
       {
@@ -103,6 +103,9 @@
       "owner": null,
       "approved_at": null,
       "review_cycle": null
-    }
+    },
+    "outbound_links": [
+      "https://www.smartsurvey.co.uk/s/gov-uk-banner/?c=no-js"
+    ]
   }
 }

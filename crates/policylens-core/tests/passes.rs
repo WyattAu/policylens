@@ -60,6 +60,7 @@ fn synthetic_doc() -> PolicyDoc {
         defined_terms,
         cross_refs: vec![String::from("s1")],
         metadata: PolicyMetadata::default(),
+        outbound_links: Vec::new(),
     }
 }
 

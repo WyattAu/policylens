@@ -555,6 +555,7 @@ mod tests {
             defined_terms: alloc::collections::BTreeMap::new(),
             cross_refs: Vec::new(),
             metadata: crate::policydoc::PolicyMetadata::default(),
+            outbound_links: Vec::new(),
         };
         let findings = run_static_passes(&doc);
         assert!(

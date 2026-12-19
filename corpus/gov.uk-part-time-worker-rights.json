@@ -2,7 +2,7 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.policydoc",
-  "updated_at": "2026-12-19T00:55:56Z",
+  "updated_at": "2026-12-19T23:08:35Z",
   "data": {
     "source": "public",
     "doc_type": "hr_policy",
@@ -18,8 +18,8 @@
         "origin_url": "https://web.archive.org"
       },
       {
-        "retrieved_at": "2026-12-19T00:55:56Z",
-        "content_hash": "sha256:868ba6ddec0355ff687be709857519da3cf9398a807118a7d592cf8c84ac2ac5",
+        "retrieved_at": "2026-12-19T23:08:35Z",
+        "content_hash": "sha256:08bfe3f83f41b37fb2bb62097d3c429ef2def8f75c3e608bbbf88c27a59d9ab4",
         "origin_url": "https://www.gov.uk/part-time-worker-rights"
       }
     ],
@@ -27,7 +27,7 @@
       {
         "id": "s1",
         "heading": "Part-time workers' rights - GOV.UK",
-        "text": "Part-time workers' rights - GOV.UK\n\nSkip to main content",
+        "text": "Part-time workers' rights - GOV.UK",
         "normative_sentences": []
       },
       {
@@ -73,6 +73,9 @@
       "owner": null,
       "approved_at": null,
       "review_cycle": null
-    }
+    },
+    "outbound_links": [
+      "https://www.smartsurvey.co.uk/s/gov-uk-banner/?c=no-js"
+    ]
   }
 }

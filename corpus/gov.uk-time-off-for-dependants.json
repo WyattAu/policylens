@@ -2,7 +2,7 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.policydoc",
-  "updated_at": "2026-12-19T00:55:56Z",
+  "updated_at": "2026-12-19T23:08:35Z",
   "data": {
     "source": "public",
     "doc_type": "hr_policy",
@@ -18,8 +18,8 @@
         "origin_url": "https://web.archive.org"
       },
       {
-        "retrieved_at": "2026-12-19T00:55:56Z",
-        "content_hash": "sha256:d27748769a8f79001b40a2ba7a5cb752e395720493a8505eb2b037b88c0aac91",
+        "retrieved_at": "2026-12-19T23:08:35Z",
+        "content_hash": "sha256:64ba41e767655971ffa15c2eb894d4eb6441bdcc4bcc46985f83a66a1dd5240e",
         "origin_url": "https://www.gov.uk/time-off-for-dependants"
       }
     ],
@@ -27,7 +27,7 @@
       {
         "id": "s1",
         "heading": "Time off for family and dependants: Your rights - GOV.UK",
-        "text": "Time off for family and dependants: Your rights - GOV.UK\n\nSkip to main content",
+        "text": "Time off for family and dependants: Your rights - GOV.UK",
         "normative_sentences": []
       },
       {
@@ -91,6 +91,9 @@
       "owner": null,
       "approved_at": null,
       "review_cycle": null
-    }
+    },
+    "outbound_links": [
+      "https://www.smartsurvey.co.uk/s/gov-uk-banner/?c=no-js"
+    ]
   }
 }

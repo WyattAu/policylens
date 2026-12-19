@@ -180,6 +180,7 @@ pub async fn ingest_url(
         defined_terms,
         cross_refs: Vec::new(),
         metadata: policylens_core::PolicyMetadata::default(),
+        outbound_links: extracted.links,
     })
 }
 
@@ -283,6 +284,27 @@ mod tests {
     }
 
     #[test]
+    fn old_envelopes_load_with_default_links() {
+        // Pre-outbound_links envelopes (ver 1 without the field) must
+        // load via the serde default (ADR-0002: additive fields need no
+        // version bump).
+        let old = r#"{
+            "source": "public",
+            "doc_type": "hr_policy",
+            "version_history": [],
+            "sections": [{"id": "s1", "heading": "H", "text": "T.", "normative_sentences": []}],
+            "defined_terms": {},
+            "cross_refs": [],
+            "metadata": {"owner": null, "approved_at": null, "review_cycle": null}
+        }"#;
+        let doc = parse_policydoc_json(old).expect("old envelope must parse");
+        assert!(
+            doc.outbound_links.is_empty(),
+            "additive field must default to empty"
+        );
+    }
+
+    #[test]
     fn quality_signal_measures_documents() {
         let doc = PolicyDoc {
             source: policylens_core::Source::Public,
@@ -297,6 +319,7 @@ mod tests {
             defined_terms: std::collections::BTreeMap::new(),
             cross_refs: Vec::new(),
             metadata: policylens_core::PolicyMetadata::default(),
+            outbound_links: Vec::new(),
         };
         let q = quality_signal(&doc);
         let expected_len = doc.sections.first().map_or(0, |s| s.text.len());

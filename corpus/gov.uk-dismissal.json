@@ -2,7 +2,7 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.policydoc",
-  "updated_at": "2026-12-19T00:55:56Z",
+  "updated_at": "2026-12-19T23:08:35Z",
   "data": {
     "source": "public",
     "doc_type": "hr_policy",
@@ -18,8 +18,8 @@
         "origin_url": "https://web.archive.org"
       },
       {
-        "retrieved_at": "2026-12-19T00:55:56Z",
-        "content_hash": "sha256:c2ab15d56c30f00ab8398329bbf22feac403a844bbc864de3d7ddf99a3752f21",
+        "retrieved_at": "2026-12-19T23:08:35Z",
+        "content_hash": "sha256:8b34ace3fea72f18202cbeb08ffb8f671209fdc850a821df4ab14120eea2bc57",
         "origin_url": "https://www.gov.uk/dismissal"
       }
     ],
@@ -27,7 +27,7 @@
       {
         "id": "s1",
         "heading": "Dismissal: your rights: Overview - GOV.UK",
-        "text": "Dismissal: your rights: Overview - GOV.UK\n\nSkip to main content",
+        "text": "Dismissal: your rights: Overview - GOV.UK",
         "normative_sentences": []
       },
       {
@@ -67,6 +67,9 @@
       "owner": null,
       "approved_at": null,
       "review_cycle": null
-    }
+    },
+    "outbound_links": [
+      "https://www.smartsurvey.co.uk/s/gov-uk-banner/?c=no-js"
+    ]
   }
 }

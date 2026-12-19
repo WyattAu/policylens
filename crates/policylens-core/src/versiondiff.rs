@@ -133,6 +133,7 @@ mod tests {
             defined_terms: BTreeMap::new(),
             cross_refs: Vec::new(),
             metadata: PolicyMetadata::default(),
+            outbound_links: Vec::new(),
         }
     }
 

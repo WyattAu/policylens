@@ -123,6 +123,12 @@ pub struct PolicyDoc {
     pub cross_refs: Vec<String>,
     /// Internal-only operator metadata.
     pub metadata: PolicyMetadata,
+    /// Outbound http(s) links captured from the source document, used by
+    /// the diff runner to resolve content reorganization (moved to a
+    /// linked sibling page). Additive field: old envelopes load with an
+    /// empty default (no version bump per ADR-0002).
+    #[serde(default)]
+    pub outbound_links: Vec<String>,
 }
 
 impl PolicyDoc {

@@ -2,7 +2,7 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.policydoc",
-  "updated_at": "2026-12-19T00:55:56Z",
+  "updated_at": "2026-12-19T23:08:35Z",
   "data": {
     "source": "public",
     "doc_type": "hr_policy",
@@ -18,8 +18,8 @@
         "origin_url": "https://web.archive.org"
       },
       {
-        "retrieved_at": "2026-12-19T00:55:56Z",
-        "content_hash": "sha256:c839eb984b0c0b313a1002a85ae8631bdf9fa1d97449fe1194db8c43f803345b",
+        "retrieved_at": "2026-12-19T23:08:35Z",
+        "content_hash": "sha256:ffd13f8d8957676b20309aca5dd87cb26811699f140fd463a5daa1087bc47278",
         "origin_url": "https://www.gov.uk/disciplinary-procedures-and-action-at-work"
       }
     ],
@@ -27,7 +27,7 @@
       {
         "id": "s1",
         "heading": "Disciplinary procedures and action against you at work: Overview - GOV.UK",
-        "text": "Disciplinary procedures and action against you at work: Overview - GOV.UK\n\nSkip to main content",
+        "text": "Disciplinary procedures and action against you at work: Overview - GOV.UK",
         "normative_sentences": []
       },
       {
@@ -61,6 +61,9 @@
       "owner": null,
       "approved_at": null,
       "review_cycle": null
-    }
+    },
+    "outbound_links": [
+      "https://www.smartsurvey.co.uk/s/gov-uk-banner/?c=no-js"
+    ]
   }
 }

@@ -2,7 +2,7 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.policydoc",
-  "updated_at": "2026-12-19T00:55:56Z",
+  "updated_at": "2026-12-19T23:08:35Z",
   "data": {
     "source": "public",
     "doc_type": "hr_policy",
@@ -18,8 +18,8 @@
         "origin_url": "https://web.archive.org"
       },
       {
-        "retrieved_at": "2026-12-19T00:55:56Z",
-        "content_hash": "sha256:71eac8ffe5f9aeb35727df2d3f6e27c39f03ef168b0f701ad45b8fde321f457d",
+        "retrieved_at": "2026-12-19T23:08:35Z",
+        "content_hash": "sha256:bf3eae511c0a0cc296cf17750e651cb95cc560933c828fc87b8d4c8ef6967fd4",
         "origin_url": "https://www.gov.uk/holiday-entitlement-rights"
       }
     ],
@@ -27,7 +27,7 @@
       {
         "id": "s1",
         "heading": "Holiday entitlement: Entitlement - GOV.UK",
-        "text": "Holiday entitlement: Entitlement - GOV.UK\n\nSkip to main content",
+        "text": "Holiday entitlement: Entitlement - GOV.UK",
         "normative_sentences": []
       },
       {
@@ -109,6 +109,9 @@
       "owner": null,
       "approved_at": null,
       "review_cycle": null
-    }
+    },
+    "outbound_links": [
+      "https://www.smartsurvey.co.uk/s/gov-uk-banner/?c=no-js"
+    ]
   }
 }

@@ -222,6 +222,7 @@ mod tests {
             defined_terms: BTreeMap::new(),
             cross_refs: Vec::new(),
             metadata: policylens_core::PolicyMetadata::default(),
+            outbound_links: Vec::new(),
         }
     }
 

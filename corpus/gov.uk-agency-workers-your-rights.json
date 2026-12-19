@@ -2,7 +2,7 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.policydoc",
-  "updated_at": "2026-12-19T00:55:56Z",
+  "updated_at": "2026-12-19T23:08:35Z",
   "data": {
     "source": "public",
     "doc_type": "hr_policy",
@@ -18,8 +18,8 @@
         "origin_url": "https://web.archive.org"
       },
       {
-        "retrieved_at": "2026-12-19T00:55:56Z",
-        "content_hash": "sha256:114b22a08158b8333d8486587f50e6acbf94b589d05569ba80d5a795e733034b",
+        "retrieved_at": "2026-12-19T23:08:35Z",
+        "content_hash": "sha256:d38916fac52e89f865a935a9cd38244fe8447367a89ca11a6f41f64a64ada9f2",
         "origin_url": "https://www.gov.uk/agency-workers-your-rights"
       }
     ],
@@ -27,7 +27,7 @@
       {
         "id": "s1",
         "heading": "Your rights as an agency worker: When you're an agency worker - GOV.UK",
-        "text": "Your rights as an agency worker: When you're an agency worker - GOV.UK\n\nSkip to main content",
+        "text": "Your rights as an agency worker: When you're an agency worker - GOV.UK",
         "normative_sentences": []
       },
       {
@@ -61,6 +61,9 @@
       "owner": null,
       "approved_at": null,
       "review_cycle": null
-    }
+    },
+    "outbound_links": [
+      "https://www.smartsurvey.co.uk/s/gov-uk-banner/?c=no-js"
+    ]
   }
 }

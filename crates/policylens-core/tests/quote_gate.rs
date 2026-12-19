@@ -21,6 +21,7 @@ fn doc_with(text: &str) -> PolicyDoc {
         defined_terms: std::collections::BTreeMap::new(),
         cross_refs: Vec::new(),
         metadata: PolicyMetadata::default(),
+        outbound_links: Vec::new(),
     }
 }
 

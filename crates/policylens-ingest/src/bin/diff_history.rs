@@ -9,6 +9,8 @@ use policylens_ingest::fetch::Fetcher;
 use policylens_ingest::{extract, slugify};
 use policylens_report::render_diff;
 
+use std::fmt::Write as _;
+
 /// Wayback RFC-3339 timestamp back to the compact `YYYYMMDDhhmmss`
 /// form the snapshot URL needs.
 fn compact_timestamp(rfc3339: &str) -> Option<String> {
@@ -67,6 +69,7 @@ async fn snapshot_old_doc(
         defined_terms: std::collections::BTreeMap::new(),
         cross_refs: Vec::new(),
         metadata: policylens_core::PolicyMetadata::default(),
+        outbound_links: Vec::new(),
     })
 }
 
@@ -127,7 +130,17 @@ async fn main() {
         let md = render_diff(&name, &diff);
         let slug = slugify(&live_url_for(&doc));
         let path = format!("{out_dir}/{slug}.md");
-        std::fs::write(&path, &md).unwrap_or_else(|e| {
+        let mut md_with_links = md;
+        if !doc.outbound_links.is_empty() {
+            md_with_links.push_str("\n## Outbound links on the current page\n\n");
+            for link in &doc.outbound_links {
+                let _ = writeln!(md_with_links, "- {link}");
+            }
+            md_with_links.push_str(&String::from(
+                "\nTriage aid: reorganized content usually lives on one of these sibling pages.\n",
+            ));
+        }
+        std::fs::write(&path, &md_with_links).unwrap_or_else(|e| {
             eprintln!("cannot write {path}: {e}");
             std::process::exit(2);
         });

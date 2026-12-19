@@ -2,7 +2,7 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.policydoc",
-  "updated_at": "2026-12-19T00:55:56Z",
+  "updated_at": "2026-12-19T23:08:35Z",
   "data": {
     "source": "public",
     "doc_type": "hr_policy",
@@ -18,8 +18,8 @@
         "origin_url": "https://web.archive.org"
       },
       {
-        "retrieved_at": "2026-12-19T00:55:56Z",
-        "content_hash": "sha256:bfef945f0c74b6194724bdbd5766a1b57265d28770da0d7cb11aa7e543097543",
+        "retrieved_at": "2026-12-19T23:08:35Z",
+        "content_hash": "sha256:78f6e9e4b8d4d6d7aa3ac5a8b5ea0c307f33e8832213f9d33d9c0aca87af4170",
         "origin_url": "https://www.gov.uk/paternity-pay-leave"
       }
     ],
@@ -27,7 +27,7 @@
       {
         "id": "s1",
         "heading": "Paternity pay and leave: Overview - GOV.UK",
-        "text": "Paternity pay and leave: Overview - GOV.UK\n\nSkip to main content",
+        "text": "Paternity pay and leave: Overview - GOV.UK",
         "normative_sentences": []
       },
       {
@@ -67,6 +67,9 @@
       "owner": null,
       "approved_at": null,
       "review_cycle": null
-    }
+    },
+    "outbound_links": [
+      "https://www.smartsurvey.co.uk/s/gov-uk-banner/?c=no-js"
+    ]
   }
 }

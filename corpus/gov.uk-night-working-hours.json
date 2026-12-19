@@ -2,7 +2,7 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.policydoc",
-  "updated_at": "2026-12-19T00:55:56Z",
+  "updated_at": "2026-12-19T23:08:35Z",
   "data": {
     "source": "public",
     "doc_type": "hr_policy",
@@ -18,8 +18,8 @@
         "origin_url": "https://web.archive.org"
       },
       {
-        "retrieved_at": "2026-12-19T00:55:56Z",
-        "content_hash": "sha256:cfce78a0ba04b2fe95133625248d0faa317ecf20690486ea9503bb6d367385c9",
+        "retrieved_at": "2026-12-19T23:08:35Z",
+        "content_hash": "sha256:581b6071e1ea987cffbd2f86f35ad0a50bdd0d493766e595dd6a420daa6b4616",
         "origin_url": "https://www.gov.uk/night-working-hours"
       }
     ],
@@ -27,7 +27,7 @@
       {
         "id": "s1",
         "heading": "Night working hours: Hours and limits - GOV.UK",
-        "text": "Night working hours: Hours and limits - GOV.UK\n\nSkip to main content",
+        "text": "Night working hours: Hours and limits - GOV.UK",
         "normative_sentences": []
       },
       {
@@ -97,6 +97,10 @@
       "owner": null,
       "approved_at": null,
       "review_cycle": null
-    }
+    },
+    "outbound_links": [
+      "http://www.hse.gov.uk/risk/faq.htm#q1",
+      "https://www.smartsurvey.co.uk/s/gov-uk-banner/?c=no-js"
+    ]
   }
 }

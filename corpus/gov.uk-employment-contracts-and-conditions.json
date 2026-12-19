@@ -2,7 +2,7 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.policydoc",
-  "updated_at": "2026-12-19T00:55:56Z",
+  "updated_at": "2026-12-19T23:08:35Z",
   "data": {
     "source": "public",
     "doc_type": "hr_policy",
@@ -18,8 +18,8 @@
         "origin_url": "https://web.archive.org"
       },
       {
-        "retrieved_at": "2026-12-19T00:55:56Z",
-        "content_hash": "sha256:8722bdd1f080d3b1b16561ac1acfc7dba24a783aadb77dfe94211bf7bc2f3dff",
+        "retrieved_at": "2026-12-19T23:08:35Z",
+        "content_hash": "sha256:baab4a3c12c80b0cae9e6fd7ec0ad2fdffaffd8312e2e3cfeeab427e0a18b8ac",
         "origin_url": "https://www.gov.uk/employment-contracts-and-conditions"
       }
     ],
@@ -27,7 +27,7 @@
       {
         "id": "s1",
         "heading": "Employment contracts: Overview - GOV.UK",
-        "text": "Employment contracts: Overview - GOV.UK\n\nSkip to main content",
+        "text": "Employment contracts: Overview - GOV.UK",
         "normative_sentences": []
       },
       {
@@ -67,6 +67,10 @@
       "owner": null,
       "approved_at": null,
       "review_cycle": null
-    }
+    },
+    "outbound_links": [
+      "https://www.acas.org.uk/employment-contracts",
+      "https://www.smartsurvey.co.uk/s/gov-uk-banner/?c=no-js"
+    ]
   }
 }

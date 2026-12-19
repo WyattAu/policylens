@@ -2,7 +2,7 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.policydoc",
-  "updated_at": "2026-12-19T00:55:56Z",
+  "updated_at": "2026-12-19T23:08:35Z",
   "data": {
     "source": "public",
     "doc_type": "hr_policy",
@@ -18,8 +18,8 @@
         "origin_url": "https://web.archive.org"
       },
       {
-        "retrieved_at": "2026-12-19T00:55:56Z",
-        "content_hash": "sha256:167f9074cba358b9c54ee6667e942873b0fb786d2ac82204bf6d266263dea181",
+        "retrieved_at": "2026-12-19T23:08:35Z",
+        "content_hash": "sha256:25db5d5e77bf5de6ab75486227194cfe5f1a5fe190bedc9d3d031d1a1252f20b",
         "origin_url": "https://www.gov.uk/statutory-sick-pay"
       }
     ],
@@ -27,7 +27,7 @@
       {
         "id": "s1",
         "heading": "Statutory Sick Pay (SSP) : Overview - GOV.UK",
-        "text": "Statutory Sick Pay (SSP) : Overview - GOV.UK\n\nSkip to main content",
+        "text": "Statutory Sick Pay (SSP) : Overview - GOV.UK",
         "normative_sentences": []
       },
       {
@@ -61,6 +61,9 @@
       "owner": null,
       "approved_at": null,
       "review_cycle": null
-    }
+    },
+    "outbound_links": [
+      "https://www.smartsurvey.co.uk/s/gov-uk-banner/?c=no-js"
+    ]
   }
 }
