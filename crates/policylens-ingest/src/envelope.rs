@@ -285,7 +285,7 @@ mod tests {
 
     #[test]
     fn golden_envelope_round_trips() {
-        use policylens_core::{DefectClass, Finding, GoldenFinding, GoldenRecord, Severity};
+        use policylens_core::{DefectClass, GoldenFinding, GoldenRecord, Severity};
         let record = GoldenRecord {
             doc: String::from("doc"),
             doc_type: policylens_core::DocType::HrPolicy,

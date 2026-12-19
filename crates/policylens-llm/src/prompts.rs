@@ -70,7 +70,6 @@ Rules:
 
 #[cfg(test)]
 mod tests {
-    use super::*;
     use super::{CONTRADICTION_PROMPT, EXCEPTION_PROMPT, LOOPHOLE_PROMPT};
 
     #[test]

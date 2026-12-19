@@ -17,14 +17,6 @@ fn compact_timestamp(rfc3339: &str) -> Option<String> {
     (compact.len() >= 14).then(|| compact.chars().take(14).collect())
 }
 
-fn now_rfc3339() -> String {
-    time::OffsetDateTime::now_utc()
-        .format(&time::macros::format_description!(
-            "[year]-[month]-[day]T[hour]:[minute]:[second]Z"
-        ))
-        .unwrap_or_else(|_| String::from("1970-01-01T00:00:00Z"))
-}
-
 /// Fetch and extract the *previous* Wayback revision for `doc` (the
 /// most recent capture before the fresh fetch — consecutive-revision
 /// semantics; oldest-vs-current would compare across site redesigns).

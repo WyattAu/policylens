@@ -3,7 +3,7 @@
 //! precision per defect class is computed against it by the LLM-pass
 //! evaluation and by the labeling workflow (ADR-0011).
 
-use alloc::string::{String, ToString};
+use alloc::string::String;
 use alloc::vec::Vec;
 
 use serde::{Deserialize, Serialize};

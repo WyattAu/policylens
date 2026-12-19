@@ -7,7 +7,6 @@
 //! `Term shall mean` patterns with plausible term shapes are accepted.
 
 use std::collections::BTreeMap;
-use std::string::ToString;
 use std::vec::Vec;
 
 use policylens_core::{split_sentences, Section};

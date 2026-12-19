@@ -1,5 +1,6 @@
 //! Criterion benches for the static passes: the hot loop is sentence
 //! splitting plus lexicon scanning over section text (ADR-0004 family 1).
+#![allow(missing_docs)]
 
 use criterion::{criterion_group, criterion_main, Criterion};
 use policylens_core::{split_sentences, tag_modality};

@@ -9,7 +9,7 @@
 //! remove-plus-add honestly rather than being silently merged.
 
 use alloc::collections::BTreeSet;
-use alloc::string::{String, ToString};
+use alloc::string::String;
 use alloc::vec::Vec;
 
 use crate::finding::normalize_ws;

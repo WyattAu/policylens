@@ -3,7 +3,6 @@
 //! precision — a verdict cast by nobody measures nobody (ADR-0011:
 //! operator confirmation is the switch).
 
-use alloc::string::{String, ToString};
 use alloc::vec::Vec;
 
 use crate::finding::{Finding, Severity};
@@ -145,6 +144,7 @@ mod tests {
 
     use super::*;
     use crate::policydoc::DocType;
+    use alloc::string::String;
 
     fn finding(class: DefectClass, quote: &str, anchor: &str, severity: Severity) -> Finding {
         Finding {
