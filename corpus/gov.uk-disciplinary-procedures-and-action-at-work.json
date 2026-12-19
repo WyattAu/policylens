@@ -2,7 +2,7 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.policydoc",
-  "updated_at": "2026-12-19T23:08:35Z",
+  "updated_at": "2026-12-19T23:21:28Z",
   "data": {
     "source": "public",
     "doc_type": "hr_policy",
@@ -18,8 +18,8 @@
         "origin_url": "https://web.archive.org"
       },
       {
-        "retrieved_at": "2026-12-19T23:08:35Z",
-        "content_hash": "sha256:ffd13f8d8957676b20309aca5dd87cb26811699f140fd463a5daa1087bc47278",
+        "retrieved_at": "2026-12-19T23:21:28Z",
+        "content_hash": "sha256:94c1c55a58e3a15d3bc5fe07d90069721d2ba4eb34e8fb95ae6f1c3790a38407",
         "origin_url": "https://www.gov.uk/disciplinary-procedures-and-action-at-work"
       }
     ],

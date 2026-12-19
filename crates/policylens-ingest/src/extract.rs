@@ -75,9 +75,17 @@ fn opens_tag(lower: &str, at: usize, tag: &str) -> bool {
 }
 
 /// Remove every `<tag ...>...</tag>` span (case-insensitive), tags
-/// included. An unclosed noise tag removes the remainder: an unterminated
-/// script block cannot be fenced, so the rest of the document is junk.
+/// included. An unclosed noise tag removes the remainder: an
+/// unterminated script block cannot be fenced, so the rest of the
+/// document is junk.
 fn remove_tag_blocks(html: &str, tag: &str) -> String {
+    // Container tags nest (MkDocs md-nav trees, theme headers wrapping
+    // content); their removal must count nesting or the span eats
+    // everything between mismatched closers.
+    const CONTAINERS: &[&str] = &["nav", "header", "footer", "aside"];
+    if CONTAINERS.contains(&tag) {
+        return remove_block_tags(html, tag, false);
+    }
     remove_spans_capped(
         html,
         &format!("<{tag}"),
@@ -176,7 +184,7 @@ fn is_noise_attrs(attrs: &str) -> bool {
 /// opening tag carries noise attributes, so nav menus and cookie
 /// banners do not pollute extracted text. Self-closing variants are
 /// counted as opens; acceptable noise-tolerance for policy pages.
-fn remove_noise_blocks(html: &str, tag: &str) -> String {
+fn remove_block_tags(html: &str, tag: &str, noise_only: bool) -> String {
     let lower = html.to_ascii_lowercase();
     let close_pat = format!("</{tag}>");
     let mut cuts: Vec<(usize, usize)> = Vec::new();
@@ -192,7 +200,7 @@ fn remove_noise_blocks(html: &str, tag: &str) -> String {
         let attrs = html
             .get(start..tag_close.saturating_sub(1))
             .unwrap_or_default();
-        if !is_noise_attrs(attrs) {
+        if noise_only && !is_noise_attrs(attrs) {
             cursor = tag_close;
             continue;
         }
@@ -583,10 +591,10 @@ fn clean_html(html: &str) -> String {
     let s6 = remove_tag_blocks(&s5, "aside");
     let s7 = remove_tag_blocks(&s6, "footer");
     let s8 = remove_tag_blocks(&s7, "header");
-    let s9 = remove_noise_blocks(&s8, "div");
-    let s10 = remove_noise_blocks(&s9, "section");
-    let s11 = remove_noise_blocks(&s10, "ul");
-    remove_noise_blocks(&s11, "table")
+    let s9 = remove_block_tags(&s8, "div", true);
+    let s10 = remove_block_tags(&s9, "section", true);
+    let s11 = remove_block_tags(&s10, "ul", true);
+    remove_block_tags(&s11, "table", true)
 }
 
 /// Line-level archive chrome that survives tag stripping (Wayback's
@@ -805,7 +813,7 @@ mod tests {
     #[ignore = "manual probe against a saved Wayback capture"]
     fn probe_wayback_page() {
         let html =
-            std::fs::read_to_string("/tmp/opencode/wb-ua.html").expect("saved capture must exist");
+            std::fs::read_to_string("/tmp/opencode/py-dom.html").expect("saved capture must exist");
         println!("probe: raw len={}", html.len());
         let s1 = remove_tag_blocks(&html, "script");
         println!("probe: after script: {}", s1.len());
@@ -823,13 +831,13 @@ mod tests {
         println!("probe: after footer: {}", s7.len());
         let s8 = remove_tag_blocks(&s7, "header");
         println!("probe: after header: {}", s8.len());
-        let s9 = remove_noise_blocks(&s8, "div");
+        let s9 = remove_block_tags(&s8, "div", true);
         println!("probe: after div: {}", s9.len());
-        let s10 = remove_noise_blocks(&s9, "section");
+        let s10 = remove_block_tags(&s9, "section", true);
         println!("probe: after section: {}", s10.len());
-        let s11 = remove_noise_blocks(&s10, "ul");
+        let s11 = remove_block_tags(&s10, "ul", true);
         println!("probe: after ul: {}", s11.len());
-        let s12 = remove_noise_blocks(&s11, "table");
+        let s12 = remove_block_tags(&s11, "table", true);
         println!("probe: after table: {}", s12.len());
         let doc = extract_html(&html, "probe");
         println!(

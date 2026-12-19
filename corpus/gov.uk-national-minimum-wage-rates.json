@@ -2,7 +2,7 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.policydoc",
-  "updated_at": "2026-12-19T23:08:35Z",
+  "updated_at": "2026-12-19T23:21:28Z",
   "data": {
     "source": "public",
     "doc_type": "hr_policy",
@@ -18,8 +18,8 @@
         "origin_url": "https://web.archive.org"
       },
       {
-        "retrieved_at": "2026-12-19T23:08:35Z",
-        "content_hash": "sha256:1509d1a448c8041dbb644337759646b74303ad53b7079ac3f353512f1fb89231",
+        "retrieved_at": "2026-12-19T23:21:28Z",
+        "content_hash": "sha256:a9e18b2a723be2a97136a054c641b3c98dc43c5720fee8efdedc9ba185312af7",
         "origin_url": "https://www.gov.uk/national-minimum-wage-rates"
       }
     ],

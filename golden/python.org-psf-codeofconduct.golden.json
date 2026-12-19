@@ -1,0 +1,60 @@
+{
+  "fmt": "estate.data",
+  "ver": 1,
+  "kind": "policylens.golden",
+  "updated_at": "2026-12-19T23:27:13Z",
+  "data": {
+    "doc": "python.org-psf-codeofconduct",
+    "doc_type": "code_of_conduct",
+    "findings": [
+      {
+        "class": "vague_trigger",
+        "quote": "If a participant engages in behavior that violates this code of conduct, the Python community Code of Conduct team may take any action they deem appropriate, including warning the offender or expulsion from the community and community events with no refund of event tickets.",
+        "anchor": "s7",
+        "severity": "low",
+        "verdict": "unverified",
+        "note": "Enforcement depends on undefined judgment: the phrasing uses the vague qualifier(s) `appropriate`, so no breach is measurable and enforcement becomes discretionary in practice."
+      },
+      {
+        "class": "missing_quadruple",
+        "quote": "Each event is required to provide a Code of Conduct committee that receives, evaluates, and acts on incident reports.",
+        "anchor": "s8",
+        "severity": "low",
+        "verdict": "unverified",
+        "note": "Obligation without consequence: nothing in this section states what happens when the obligation is breached, and no owner, SLA, or audit mechanism is recorded, so nothing operationalizes enforcement."
+      },
+      {
+        "class": "missing_quadruple",
+        "quote": "Each event is required to provide contact information for the committee to attendees.",
+        "anchor": "s8",
+        "severity": "low",
+        "verdict": "unverified",
+        "note": "Obligation without consequence: nothing in this section states what happens when the obligation is breached, and no owner, SLA, or audit mechanism is recorded, so nothing operationalizes enforcement."
+      },
+      {
+        "class": "missing_quadruple",
+        "quote": "The event Code of Conduct committee may (but is not required to) ask for advice from the Python Software Foundation Code of Conduct work group.",
+        "anchor": "s8",
+        "severity": "low",
+        "verdict": "unverified",
+        "note": "Obligation without consequence: nothing in this section states what happens when the obligation is breached, and no owner, SLA, or audit mechanism is recorded, so nothing operationalizes enforcement."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "In cases where the administrators/moderators disagree on the suggested resolution for a report, the Python Software Foundation Code of Conduct work group may choose to notify the Python Software Foundation board.",
+        "anchor": "s9",
+        "severity": "low",
+        "verdict": "unverified",
+        "note": "Possible duty phrased as an option: `may` wording converts an expected action into a permission, so non-performance is not a breach."
+      },
+      {
+        "class": "missing_quadruple",
+        "quote": "This Code of Conduct applies to the following online spaces:\n\nMailing lists, including docs,\ncore-mentorship and all other\nmailing lists hosted on python.org\n\nCore developers' Python Discord server\n\nThe PSF Discord and Slack servers\n\nPython Software Foundation hosted Discourse server discuss.python.org\n\nCode repositories, issue trackers, and pull requests made against any Python Software Foundation-controlled GitHub organization\n\nAny other online space administered by the Python Software Foundation\n\nThis Code of Conduct applies to the following people in official Python Software Foundation online spaces:\n\nPSF Members, including Fellows\n\nadmins of the online space\n\nmaintainers\n\nreviewers\n\ncontributors\n\nall community members\n\nEach online space listed above is required to provide the following information to the Python Software Foundation Code of Conduct work group:\n\ncontact information for any administrators/moderators\n\nEach online space listed above is encouraged to provide the following information to community members:\n\na welcome message with a link to this Code of Conduct and the contact information for making an incident report conduct-wg@python.org\n\nThe Python Software Foundation Code of Conduct work group will receive and evaluate incident reports from the online communities listed above.",
+        "anchor": "s9",
+        "severity": "low",
+        "verdict": "unverified",
+        "note": "Obligation without consequence: nothing in this section states what happens when the obligation is breached, and no owner, SLA, or audit mechanism is recorded, so nothing operationalizes enforcement."
+      }
+    ]
+  }
+}

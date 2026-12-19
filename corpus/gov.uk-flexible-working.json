@@ -2,7 +2,7 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.policydoc",
-  "updated_at": "2026-12-19T23:08:35Z",
+  "updated_at": "2026-12-19T23:21:28Z",
   "data": {
     "source": "public",
     "doc_type": "hr_policy",
@@ -18,8 +18,8 @@
         "origin_url": "https://web.archive.org"
       },
       {
-        "retrieved_at": "2026-12-19T23:08:35Z",
-        "content_hash": "sha256:5554f781442cabb72fe5288cc2e776d78d238bcd32e9ea02dc5436534f9b96b9",
+        "retrieved_at": "2026-12-19T23:21:28Z",
+        "content_hash": "sha256:2cb4df45820aa51ffbb4543642eaacfab83bae10499c87f88958b5a6ec0db02b",
         "origin_url": "https://www.gov.uk/flexible-working"
       }
     ],

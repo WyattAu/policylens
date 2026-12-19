@@ -126,7 +126,33 @@ pub async fn ingest_url(
         crate::extract::extract_pdf(&bytes).map_err(IngestError::Pdf)?
     } else {
         let html = String::from_utf8_lossy(&bytes).into_owned();
-        crate::extract::extract_html(&html, url)
+        let first = crate::extract::extract_html(&html, url);
+        if first.text_len >= 200 {
+            first
+        } else {
+            // ADR-0014 fallback leg: JS-rendered pages trip the floor on
+            // the plain fetch; render in headless chromium and
+            // re-extract. Every fallback failure is a loud,
+            // cause-carrying error, never a silent skip.
+            let floor = |what: &str| IngestError::Unanalyzable {
+                reason: format!(
+                    "plain extraction {} chars from {url}, below the 200-char floor, and {what}",
+                    first.text_len
+                ),
+            };
+            let bin = fetch::resolve_chromium()
+                .ok_or_else(|| floor("no chromium resolved for the render leg"))?;
+            let dom = fetch::render_dom(&bin, url)
+                .map_err(|e| floor(&format!("the chromium render failed: {e}")))?;
+            let rendered = crate::extract::extract_html(&dom, url);
+            if rendered.text_len < 200 {
+                return Err(floor(&format!(
+                    "the rendered extraction ({} chars) is also below the floor",
+                    rendered.text_len
+                )));
+            }
+            rendered
+        }
     };
     if extracted.text_len < 200 {
         return Err(IngestError::Unanalyzable {

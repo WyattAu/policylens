@@ -2,7 +2,7 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.policydoc",
-  "updated_at": "2026-12-19T23:08:35Z",
+  "updated_at": "2026-12-19T23:21:28Z",
   "data": {
     "source": "public",
     "doc_type": "hr_policy",
@@ -18,8 +18,8 @@
         "origin_url": "https://web.archive.org"
       },
       {
-        "retrieved_at": "2026-12-19T23:08:35Z",
-        "content_hash": "sha256:63369fb0d367d961d581584bf091557920c1616376ce04dea0d796cafa465590",
+        "retrieved_at": "2026-12-19T23:21:28Z",
+        "content_hash": "sha256:34e20ec8990c72552013eedb06303ee2428efec7fb28e210b03f08f39c235cb2",
         "origin_url": "https://www.gov.uk/employment-status"
       }
     ],

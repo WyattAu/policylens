@@ -1,0 +1,135 @@
+{
+  "fmt": "estate.data",
+  "ver": 1,
+  "kind": "policylens.policydoc",
+  "updated_at": "2026-12-19T23:27:09Z",
+  "data": {
+    "source": "public",
+    "doc_type": "code_of_conduct",
+    "version_history": [
+      {
+        "retrieved_at": "2013-06-09T03:57:48Z",
+        "content_hash": "wayback:KK7VVJSQPFGFR2R7BVZLVIPRDGF27UZG",
+        "origin_url": "https://web.archive.org"
+      },
+      {
+        "retrieved_at": "2026-10-16T14:22:08Z",
+        "content_hash": "wayback:6A7BQRQYC732MVDMRP4PVDLINV7DBLFA",
+        "origin_url": "https://web.archive.org"
+      },
+      {
+        "retrieved_at": "2026-12-19T23:27:09Z",
+        "content_hash": "sha256:74c7bec87399e8d50e681bdef077da1238e3feec8fa6bd9b4cb9601023a72e96",
+        "origin_url": "https://www.python.org/psf/codeofconduct/"
+      }
+    ],
+    "sections": [
+      {
+        "id": "s1",
+        "heading": "Python Software Foundation Code of Conduct - Python Software Foundation Policies",
+        "text": "Python Software Foundation Code of Conduct - Python Software Foundation Policies",
+        "normative_sentences": []
+      },
+      {
+        "id": "s2",
+        "heading": "Python Software Foundation Code of Conduct",
+        "text": "The Python community is made up of members from around the globe with a diverse set of skills, personalities, and experiences. It is through these differences that our community experiences great successes and continued growth. When you're working with members of the community, this Code of Conduct will help steer your interactions and keep Python a positive, successful, and growing community.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s3",
+        "heading": "Our Community",
+        "text": "Members of the Python community are open, considerate, and respectful. Behaviours that reinforce these values contribute to a positive environment, and include:\n\nBeing open. Members of the community are open to collaboration, whether it's on PEPs, patches, problems, or otherwise.\n\nFocusing on what is best for the community. We're respectful of the processes set forth in the community, and we work within them.\n\nAcknowledging time and effort. We're respectful of the volunteer efforts that permeate the Python community. We're thoughtful when addressing the efforts of others, keeping in mind that often times the labor was completed simply for the good of the community.\n\nBeing respectful of differing viewpoints and experiences. We're receptive to constructive comments and criticism, as the experiences and skill sets of other members contribute to the whole of our efforts.\n\nShowing empathy towards other community members. We're attentive in our communications, whether in person or online, and we're tactful when approaching differing views.\n\nBeing considerate. Members of the community are considerate of their peers -- other Python users.\n\nBeing respectful. We're respectful of others, their positions, their skills, their commitments, and their efforts.\n\nGracefully accepting constructive criticism. When we disagree, we are courteous in raising our issues.\n\nUsing welcoming and inclusive language. We're accepting of all who wish to take part in our activities, fostering an environment where anyone can participate and everyone can make a difference.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s4",
+        "heading": "Our Standards",
+        "text": "Every member of our community has the right to have their identity respected. The Python community is dedicated to providing a positive experience for everyone, regardless of age, gender identity and expression, sexual orientation, disability, physical appearance, body size, ethnicity, nationality, race, or religion (or lack thereof), education, or socio-economic status.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s5",
+        "heading": "Inappropriate Behavior",
+        "text": "Examples of unacceptable behavior by participants include:\n\nHarassment of any participants in any form\n\nDeliberate intimidation, stalking, or following\n\nLogging or taking screenshots of online activity for harassment purposes\n\nPublishing others' private information, such as a physical or electronic address, without explicit permission\n\nViolent threats or language directed against another person\n\nIncitement of violence or harassment towards any individual, including encouraging a person to commit suicide or to engage in self-harm\n\nCreating additional online accounts in order to harass another person or circumvent a ban\n\nSexual language and imagery in online communities or in any conference venue, including talks\n\nInsults, put downs, or jokes that are based upon stereotypes, that are exclusionary, or that hold others up for ridicule\n\nExcessive swearing\n\nUnwelcome sexual attention or advances\n\nUnwelcome physical contact, including simulated physical contact (eg, textual descriptions like \"hug\" or \"backrub\") without consent or after a request to stop\n\nPattern of inappropriate social contact, such as requesting/assuming inappropriate levels of intimacy with others\n\nSustained disruption of online community discussions, in-person presentations, or other in-person events\n\nContinued one-on-one communication after requests to cease\n\nOther conduct that is inappropriate for a professional audience including people of many different backgrounds\n\nCommunity members asked to stop any inappropriate behavior are expected to comply immediately.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s6",
+        "heading": "Weapons Policy",
+        "text": "No weapons are allowed at Python Software Foundation events. Weapons include but are not limited to explosives (including fireworks), guns, and large knives such as those used for hunting or display, as well as any other item used for the purpose of causing injury or harm to others. Anyone seen in possession of one of these items will be asked to leave immediately, and will only be allowed to return without the weapon.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s7",
+        "heading": "Consequences",
+        "text": "If a participant engages in behavior that violates this code of conduct, the Python community Code of Conduct team may take any action they deem appropriate, including warning the offender or expulsion from the community and community events with no refund of event tickets. The full list of consequences for inappropriate behavior is listed in the Enforcement Procedures.\n\nThank you for helping make this a welcoming, friendly community for everyone.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s8",
+        "heading": "PSF Events",
+        "text": "This Code of Conduct applies to the following people at events hosted by the Python Software Foundation, and events hosted by projects under the PSF's fiscal sponsorship:\n\nstaff\n\nPython Software Foundation board members\n\nspeakers\n\npanelists\n\ntutorial or workshop leaders\n\nposter presenters\n\npeople invited to meetings or summits\n\nexhibitors\n\norganizers\n\nvolunteers\n\nall attendees\n\nThe Code of Conduct applies in official venue event spaces, including:\n\nexhibit hall or vendor tabling area\n\npanel and presentation rooms\n\nhackathon or sprint rooms\n\ntutorial or workshop rooms\n\nposter session rooms\n\nsummit or meeting rooms\n\nstaff areas\n\ncon suite\n\nmeal areas\n\nparty suites\n\nwalkways, hallways, elevators, and stairs that connect any of the above spaces\n\nThe Code of Conduct applies to interactions with official event accounts on social media spaces and phone applications, including:\n\ncomments made on official conference phone apps\n\ncomments made on event video hosting services\n\ncomments made on the official event hashtag or panel hashtags\n\nEvent organizers will enforce this code throughout the event. Each event is required to provide a Code of Conduct committee that receives, evaluates, and acts on incident reports. Each event is required to provide contact information for the committee to attendees. The event Code of Conduct committee may (but is not required to) ask for advice from the Python Software Foundation Code of Conduct work group. The Python Software Foundation Code of Conduct work group can be reached by emailing conduct-wg@python.org.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s9",
+        "heading": "PSF Online Spaces",
+        "text": "This Code of Conduct applies to the following online spaces:\n\nMailing lists, including docs,\ncore-mentorship and all other\nmailing lists hosted on python.org\n\nCore developers' Python Discord server\n\nThe PSF Discord and Slack servers\n\nPython Software Foundation hosted Discourse server discuss.python.org\n\nCode repositories, issue trackers, and pull requests made against any Python Software Foundation-controlled GitHub organization\n\nAny other online space administered by the Python Software Foundation\n\nThis Code of Conduct applies to the following people in official Python Software Foundation online spaces:\n\nPSF Members, including Fellows\n\nadmins of the online space\n\nmaintainers\n\nreviewers\n\ncontributors\n\nall community members\n\nEach online space listed above is required to provide the following information to the Python Software Foundation Code of Conduct work group:\n\ncontact information for any administrators/moderators\n\nEach online space listed above is encouraged to provide the following information to community members:\n\na welcome message with a link to this Code of Conduct and the contact information for making an incident report conduct-wg@python.org\n\nThe Python Software Foundation Code of Conduct work group will receive and evaluate incident reports from the online communities listed above. The Python Software Foundation Code of Conduct work group will work with online community administrators/moderators to suggest actions to take in response to a report. In cases where the administrators/moderators disagree on the suggested resolution for a report, the Python Software Foundation Code of Conduct work group may choose to notify the Python Software Foundation board.\n\nContact Information\n\nIf you believe that someone is violating the code of conduct, or have any other concerns, please contact a member of the Python Software Foundation Code of Conduct work group immediately. They can be reached by emailing conduct-wg@python.org",
+        "normative_sentences": []
+      },
+      {
+        "id": "s10",
+        "heading": "Procedure for Handling Incidents",
+        "text": "Python Software Foundation Community Member Procedure For Reporting Code of Conduct Incidents\n\nPython Software Foundation Code of Conduct Working Group Enforcement Procedures",
+        "normative_sentences": []
+      },
+      {
+        "id": "s11",
+        "heading": "License",
+        "text": "This Code of Conduct is licensed under the Creative Commons Attribution-ShareAlike 3.0 Unported License.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s12",
+        "heading": "Transparency Reports",
+        "text": "2024 Transparency Report",
+        "normative_sentences": []
+      },
+      {
+        "id": "s13",
+        "heading": "Attributions",
+        "text": "This Code of Conduct was forked from the example policy from the Geek Feminism wiki, created by the Ada Initiative and other volunteers, which is under a Creative Commons Zero license.\n\nAdditional new language and modifications were created by Sage Sharp of Otter Tech.\n\nLanguage was incorporated from the following Codes of Conduct:\n\nAffect Conf Code of Conduct, licensed under a Creative Commons Attribution-ShareAlike 3.0 Unported License.\n\nCitizen Code of Conduct, licensed under a Creative Commons Attribution-ShareAlike 3.0 Unported License.\n\nContributor Covenant version 1.4, licensed Creative Commons Attribution 4.0 License.\n\nDjango Project Code of Conduct, licensed under a Creative Commons Attribution 3.0 Unported License.\n\nLGBTQ in Tech Slack Code of Conduct, licensed under a Creative Commons Zero License.\n\nPyCon 2018 Code of Conduct, licensed under a Creative Commons Attribution 3.0 Unported License.\n\nRust Code of Conduct",
+        "normative_sentences": []
+      }
+    ],
+    "defined_terms": {},
+    "cross_refs": [],
+    "metadata": {
+      "owner": null,
+      "approved_at": null,
+      "review_cycle": null
+    },
+    "outbound_links": [
+      "https://www.python.org/psf/fiscal-sponsorees/",
+      "https://mail.python.org/mailman/listinfo/docs",
+      "https://mail.python.org/mm3/mailman3/lists/core-mentorship.python.org/",
+      "https://mail.python.org/mailman/listinfo",
+      "https://discuss.python.org/",
+      "https://creativecommons.org/licenses/by-sa/3.0/",
+      "http://creativecommons.org/licenses/by-sa/3.0/",
+      "http://geekfeminism.wikia.com/wiki/Conference_anti-harassment/Policy",
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://otter.technology/code-of-conduct-training/",
+      "https://affectconf.com/coc/",
+      "http://citizencodeofconduct.org/",
+      "https://www.contributor-covenant.org/version/1/4/code-of-conduct",
+      "https://github.com/ContributorCovenant/contributor_covenant/blob/master/LICENSE.md",
+      "https://www.djangoproject.com/conduct/",
+      "http://creativecommons.org/licenses/by/3.0/",
+      "https://lgbtq.technology/coc.html",
+      "https://us.pycon.org/2018/about/code-of-conduct/",
+      "https://rust-lang.org/policies/code-of-conduct/"
+    ]
+  }
+}

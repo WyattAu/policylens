@@ -2,7 +2,7 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.policydoc",
-  "updated_at": "2026-12-19T23:08:35Z",
+  "updated_at": "2026-12-19T23:21:28Z",
   "data": {
     "source": "public",
     "doc_type": "hr_policy",
@@ -18,8 +18,8 @@
         "origin_url": "https://web.archive.org"
       },
       {
-        "retrieved_at": "2026-12-19T23:08:35Z",
-        "content_hash": "sha256:d38916fac52e89f865a935a9cd38244fe8447367a89ca11a6f41f64a64ada9f2",
+        "retrieved_at": "2026-12-19T23:21:28Z",
+        "content_hash": "sha256:60777aac405e9a9173a0ed3a3a096e05f54ddad6af862af8ff15517368f4eeb5",
         "origin_url": "https://www.gov.uk/agency-workers-your-rights"
       }
     ],

@@ -2,7 +2,7 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.policydoc",
-  "updated_at": "2026-12-19T23:08:35Z",
+  "updated_at": "2026-12-19T23:21:28Z",
   "data": {
     "source": "public",
     "doc_type": "hr_policy",
@@ -18,8 +18,8 @@
         "origin_url": "https://web.archive.org"
       },
       {
-        "retrieved_at": "2026-12-19T23:08:35Z",
-        "content_hash": "sha256:588bb1fcc66725efc4a7775571cebfff562ff5b2fb3561a9c8c17c8c5c3033d4",
+        "retrieved_at": "2026-12-19T23:21:28Z",
+        "content_hash": "sha256:dc0a757237170826df760dfb41fee133da66f15016d88e811afde245056b3e44",
         "origin_url": "https://www.gov.uk/maternity-pay-leave"
       }
     ],

@@ -2,7 +2,7 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.policydoc",
-  "updated_at": "2026-12-19T23:08:35Z",
+  "updated_at": "2026-12-19T23:21:28Z",
   "data": {
     "source": "public",
     "doc_type": "hr_policy",
@@ -18,8 +18,8 @@
         "origin_url": "https://web.archive.org"
       },
       {
-        "retrieved_at": "2026-12-19T23:08:35Z",
-        "content_hash": "sha256:25db5d5e77bf5de6ab75486227194cfe5f1a5fe190bedc9d3d031d1a1252f20b",
+        "retrieved_at": "2026-12-19T23:21:28Z",
+        "content_hash": "sha256:328d843268771a66144cb8501b37860316e58849224ebca11bc20c22a406f86b",
         "origin_url": "https://www.gov.uk/statutory-sick-pay"
       }
     ],

@@ -22,3 +22,5 @@ unverified findings do not count toward precision (ADR-0010).
 - `gov.uk-statutory-sick-paygolden.json` - 2 findings to review
 - `gov.uk-time-off-for-dependantsgolden.json` - 1 findings to review
 - `gov.uk-whistleblowinggolden.json` - 2 findings to review
+- `python.org-psf-codeofconductgolden.json` - 6 findings to review
+- `rust-lang.org-policies-code-of-conductgolden.json` - 0 findings to review

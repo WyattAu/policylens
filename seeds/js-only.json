@@ -1,0 +1,10 @@
+[
+  {
+    "url": "https://www.python.org/psf/codeofconduct/",
+    "note": "Python Software Foundation code of conduct (JS-rendered; ADR-0014 leg)"
+  },
+  {
+    "url": "https://www.rust-lang.org/policies/code-of-conduct",
+    "note": "Rust project code of conduct (JS-rendered; ADR-0014 leg)"
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "fmt": "estate.data",
+  "ver": 1,
+  "kind": "policylens.golden",
+  "updated_at": "2026-12-19T23:27:13Z",
+  "data": {
+    "doc": "rust-lang.org-policies-code-of-conduct",
+    "doc_type": "code_of_conduct",
+    "findings": []
+  }
+}

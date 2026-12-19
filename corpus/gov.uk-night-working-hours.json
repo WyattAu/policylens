@@ -2,7 +2,7 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.policydoc",
-  "updated_at": "2026-12-19T23:08:35Z",
+  "updated_at": "2026-12-19T23:21:28Z",
   "data": {
     "source": "public",
     "doc_type": "hr_policy",
@@ -18,8 +18,8 @@
         "origin_url": "https://web.archive.org"
       },
       {
-        "retrieved_at": "2026-12-19T23:08:35Z",
-        "content_hash": "sha256:581b6071e1ea987cffbd2f86f35ad0a50bdd0d493766e595dd6a420daa6b4616",
+        "retrieved_at": "2026-12-19T23:21:28Z",
+        "content_hash": "sha256:219d14d8c4f7436935dc47c188b19b2af18ee65b93240f77525feeeb68be773e",
         "origin_url": "https://www.gov.uk/night-working-hours"
       }
     ],

@@ -30,6 +30,10 @@ pub enum IngestError {
     /// Wayback CDX response was malformed.
     #[error("wayback cdx malformed: {0}")]
     Wayback(String),
+    /// Headless chromium render failed (ADR-0014); loud, with the
+    /// launch or exit cause.
+    #[error("chromium render failed: {0}")]
+    Render(String),
 }
 
 /// A Wayback CDX row: capture timestamp plus the archive digest.
@@ -246,9 +250,124 @@ pub fn stamp_from_row(row: &WaybackRow) -> Option<VersionStamp> {
     })
 }
 
+/// Chromium candidate resolvers for the render leg (ADR-0014), in
+/// priority order: `POLICYLENS_CHROMIUM`, PATH names, then the
+/// playwright cache (newest revision first).
+#[must_use]
+pub fn chromium_candidates() -> Vec<String> {
+    let mut out: Vec<String> = Vec::new();
+    if let Ok(p) = std::env::var("POLICYLENS_CHROMIUM") {
+        if !p.is_empty() {
+            out.push(p);
+        }
+    }
+    for name in [
+        "chromium",
+        "chromium-browser",
+        "google-chrome-stable",
+        "google-chrome",
+    ] {
+        out.push(String::from(name));
+    }
+    if let Ok(home) = std::env::var("HOME") {
+        let cache = format!("{home}/.cache/ms-playwright");
+        if let Ok(entries) = std::fs::read_dir(&cache) {
+            let mut revisions: Vec<String> = entries
+                .flatten()
+                .filter_map(|e| {
+                    let name = e.file_name().to_string_lossy().into_owned();
+                    name.starts_with("chromium-").then_some(name)
+                })
+                .collect();
+            revisions.sort();
+            revisions.reverse();
+            for rev in revisions {
+                for layout in ["chrome-linux64", "chrome-linux"] {
+                    out.push(format!("{cache}/{rev}/{layout}/chrome"));
+                }
+            }
+        }
+    }
+    out
+}
+
+/// Resolve the first usable chromium binary: absolute candidates must
+/// exist; PATH names must answer `--version`.
+#[must_use]
+pub fn resolve_chromium() -> Option<String> {
+    for candidate in chromium_candidates() {
+        if candidate.contains('/') {
+            if std::path::Path::new(&candidate).exists() {
+                return Some(candidate);
+            }
+        } else if std::process::Command::new(&candidate)
+            .arg("--version")
+            .output()
+            .is_ok()
+        {
+            return Some(candidate);
+        }
+    }
+    None
+}
+
+/// Render `url` in headless chromium and return the post-JS DOM
+/// (ADR-0014 fallback leg). Blocking: the corpus runner is sequential,
+/// so the render blocks the calling task deliberately.
+///
+/// # Errors
+///
+/// Returns `IngestError::Render` when no chromium resolves, the launch
+/// fails, the exit status is nonzero, or the DOM is suspiciously small.
+pub fn render_dom(bin: &str, url: &str) -> Result<String, IngestError> {
+    let output = std::process::Command::new(bin)
+        .args([
+            "--headless=new",
+            "--disable-gpu",
+            "--dump-dom",
+            "--timeout=20000",
+            "--virtual-time-budget=5000",
+            url,
+        ])
+        .output()
+        .map_err(|e| IngestError::Render(format!("launch via {bin}: {e}")))?;
+    if !output.status.success() {
+        let stderr = String::from_utf8_lossy(&output.stderr);
+        let snippet: String = stderr.chars().take(120).collect();
+        return Err(IngestError::Render(format!(
+            "exit {}: {snippet}",
+            output.status
+        )));
+    }
+    let dom = String::from_utf8_lossy(&output.stdout).into_owned();
+    if dom.len() < 500 {
+        return Err(IngestError::Render(format!(
+            "rendered DOM only {} bytes",
+            dom.len()
+        )));
+    }
+    Ok(dom)
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn chromium_candidates_carry_names_and_playwright_cache() {
+        let candidates = chromium_candidates();
+        for name in ["chromium", "google-chrome-stable"] {
+            assert!(candidates.contains(&String::from(name)), "missing {name}");
+        }
+        // the playwright cache glob is present on this fleet; the
+        // candidates list should reflect it when HOME is set
+        if std::env::var("HOME").is_ok() {
+            let cache_hit = candidates
+                .iter()
+                .any(|c| c.contains("ms-playwright/chromium-"));
+            assert!(cache_hit, "playwright cache candidates missing");
+        }
+    }
 
     #[test]
     fn timestamp_conversion() {

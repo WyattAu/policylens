@@ -18,3 +18,5 @@ deprecated/superseded lifecycle.
 | [0011](0011-report-first-tool-assisted-labeling.md) | Phase 0 sequencing: report-first with tool-assisted labeling | accepted | 2026-12-19 |
 | [0012](0012-corpus-licensing-split.md) | Corpus licensing split: OGL in-repo, copyrighted overlay local | accepted | 2026-12-19 |
 | [0013](0013-loom-miri-disabled-at-mvp.md) | House extras loom and miri disabled at MVP | accepted | 2026-12-19 |
+| [0014](0014-headless-chromium-fallback-leg.md) | JS-rendered pages via headless chromium fallback leg | accepted | 2026-12-19 |
+| [0015](0015-llm-kit-wait-for-publish-trigger.md) | llm-kit wait-for-publish with January 15 trigger | accepted | 2026-12-19 |
