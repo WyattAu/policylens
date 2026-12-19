@@ -1,14 +1,17 @@
 //! Grounded LLM passes (ADR-0004, pass family 2): exception-clause
-//! classification, loophole hypotheses with counter-scenarios,
-//! cross-document contradiction detection, and severity ranking.
+//! classification, loophole hypotheses with counter-scenarios, and
+//! cross-document contradiction detection.
 //!
-//! All model calls go through `llm-kit`, the estate's single LLM seam
-//! (ADR-0010); `FakeTransport` drives offline tests. Every LLM finding
-//! passes the quote-or-reject gate before ranking (ADR-0003).
-//!
-//! Build order step 2 per ARCHITECTURE.md. `llm-kit` is 0.1.0-dev with
-//! its streaming adapter landing in the January MVP; this crate holds
-//! schemas only until that lands. Not implemented yet.
+//! This crate holds the pass contracts: structured-output schemas and
+//! the prompt texts that encode the grounding contract. All model calls
+//! go through `llm-kit`, the estate's single LLM seam (ADR-0010);
+//! `FakeTransport` drives offline tests when the January streaming
+//! adapter lands. Every LLM finding passes the quote-or-reject gate
+//! before ranking (ADR-0003) and is measured against the golden set by
+//! [`policylens_core::eval_precision_at_topn`] (ADR-0010).
 
-// No public items yet: the crate exists to hold the module map in place
-// (ADR-0009) and to keep CI green from scaffold day one.
+pub mod prompts;
+pub mod schemas;
+
+pub use prompts::{CONTRADICTION_PROMPT, EXCEPTION_PROMPT, LOOPHOLE_PROMPT};
+pub use schemas::{ContradictionPair, ExceptionJudgment, PassBatch};

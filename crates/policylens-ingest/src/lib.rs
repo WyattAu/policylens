@@ -231,6 +231,8 @@ impl VersionStamp {
 
 #[cfg(test)]
 mod tests {
+    #![allow(clippy::unwrap_used, clippy::expect_used, clippy::panic)]
+
     use super::*;
 
     #[test]
@@ -259,5 +261,47 @@ mod tests {
         assert_eq!(d.len(), 71); // "sha256:" + 64 hex
         assert!(d.starts_with("sha256:"));
         assert!(d.chars().skip(7).all(|c| c.is_ascii_hexdigit()));
+    }
+
+    #[test]
+    fn parse_policydoc_json_strict_boundary() {
+        let valid = r#"{
+            "source": "internal",
+            "doc_type": "hr_policy",
+            "version_history": [],
+            "sections": [{"id": "s1", "heading": "H", "text": "T.", "normative_sentences": []}],
+            "defined_terms": {},
+            "cross_refs": [],
+            "metadata": {"owner": "hr", "approved_at": null, "review_cycle": null}
+        }"#;
+        let doc = parse_policydoc_json(valid).expect("valid export must parse");
+        assert_eq!(doc.metadata.owner.as_deref(), Some("hr"));
+        assert!(
+            parse_policydoc_json("nope").is_err(),
+            "junk must fail loudly"
+        );
+    }
+
+    #[test]
+    fn quality_signal_measures_documents() {
+        let doc = PolicyDoc {
+            source: policylens_core::Source::Public,
+            doc_type: policylens_core::DocType::HrPolicy,
+            version_history: Vec::new(),
+            sections: vec![policylens_core::Section {
+                id: String::from("s1"),
+                heading: String::from("H"),
+                text: String::from("One sentence here. Another sentence follows it promptly."),
+                normative_sentences: Vec::new(),
+            }],
+            defined_terms: std::collections::BTreeMap::new(),
+            cross_refs: Vec::new(),
+            metadata: policylens_core::PolicyMetadata::default(),
+        };
+        let q = quality_signal(&doc);
+        let expected_len = doc.sections.first().map_or(0, |s| s.text.len());
+        assert_eq!(q.sections, 1);
+        assert_eq!(q.text_len, expected_len);
+        assert!(q.avg_sentence_chars > 0);
     }
 }

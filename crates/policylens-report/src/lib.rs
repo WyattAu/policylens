@@ -286,4 +286,26 @@ mod tests {
         assert!(md.contains("gov.uk-dismissal"));
         assert!(md.contains("1 findings across 1 documents."));
     }
+
+    #[test]
+    fn diff_report_leads_with_weakening_signals() {
+        use policylens_core::{diff_versions, VersionDiff};
+        let old = doc();
+        let mut new = doc();
+        if let Some(first) = new.sections.first_mut() {
+            first.text = String::from("Applies to all employees.");
+        }
+        let diff: VersionDiff = diff_versions(&old, &new);
+        assert_eq!(
+            diff.weakening.len(),
+            1,
+            "the obligation removal must signal"
+        );
+        let md = render_diff("test-doc", &diff);
+        assert!(md.contains("Weakening signals"));
+        assert!(
+            md.contains("must be handled promptly"),
+            "removed sentence quoted"
+        );
+    }
 }

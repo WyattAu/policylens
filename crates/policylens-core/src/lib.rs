@@ -18,6 +18,7 @@
 
 extern crate alloc;
 
+pub mod eval;
 pub mod finding;
 pub mod golden;
 pub mod passes;
@@ -25,6 +26,7 @@ pub mod policydoc;
 pub mod taxonomy;
 pub mod versiondiff;
 
+pub use eval::{eval_precision_at_topn, ClassPrecision, EvalReport};
 pub use finding::{
     gate, normalize_ws, verify_quote, Finding, GateReport, GroundingError, RejectedFinding,
     Severity,
