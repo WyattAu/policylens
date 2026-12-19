@@ -41,7 +41,8 @@ fn main() {
     let mut total_confirmed: usize = 0;
     let mut total_reviewed: usize = 0;
     let mut measured_docs: usize = 0;
-    let mut unreviewed_docs: usize = 0;
+    let mut no_findings_docs: usize = 0;
+    let mut unreviewed_pending: usize = 0;
     for gfile in &golden_files {
         let Ok(raw) = std::fs::read_to_string(gfile) else {
             continue;
@@ -69,11 +70,16 @@ fn main() {
         let doc_confirmed: usize = eval.classes.iter().map(|c| c.confirmed).sum();
         let doc_reviewed: usize = eval.classes.iter().map(|c| c.reviewed).sum();
         if doc_reviewed == 0 {
-            unreviewed_docs += 1;
-            println!(
-                "{name}: {} findings, 0 verdicts cast (review in golden/{name}.golden.json)",
-                report.accepted.len()
-            );
+            if report.accepted.is_empty() {
+                no_findings_docs += 1;
+                println!("{name}: no findings (nothing to review)");
+            } else {
+                unreviewed_pending += 1;
+                println!(
+                    "{name}: {} findings, 0 verdicts cast (review in golden/{name}.golden.json)",
+                    report.accepted.len()
+                );
+            }
             continue;
         }
         measured_docs += 1;
@@ -97,11 +103,11 @@ fn main() {
         let p = f64::from(u32::try_from(total_confirmed).unwrap_or(0))
             / f64::from(u32::try_from(total_reviewed).unwrap_or(1));
         println!(
-            "corpus precision: {total_confirmed}/{total_reviewed} = {p:.2} across {measured_docs} measured docs ({unreviewed_docs} unreviewed)"
+            "corpus precision: {total_confirmed}/{total_reviewed} = {p:.2} across {measured_docs} measured docs ({no_findings_docs} without findings)"
         );
     } else {
         println!(
-            "no verdicts cast yet across {unreviewed_docs} docs; run apply_suggestions --confirm after review"
+            "no verdicts cast yet across {unreviewed_pending} docs; run apply_suggestions --confirm after review"
         );
     }
 }

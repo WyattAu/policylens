@@ -2,7 +2,7 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.golden",
-  "updated_at": "2026-12-19T23:27:13Z",
+  "updated_at": "2026-12-19T23:39:45Z",
   "data": {
     "doc": "gov.uk-employment-status",
     "doc_type": "hr_policy",
@@ -12,8 +12,8 @@
         "quote": "Acas helpline\n\nTelephone: 0300 123 1100\n\nTextphone: 18001 0300 123 1100\n\nMonday to Friday, 8am to 6pm\n\nFind out about call charges\n\nCourts and tribunals can make final decisions on employment status.",
         "anchor": "s2",
         "severity": "low",
-        "verdict": "unverified",
-        "note": "Boundary-condition exposure: a numeric threshold invites sitting exactly on the boundary, and calendar-dependent wording (business days, written notice) depends on an unstated timezone, holiday calendar, or medium."
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-19T23:39:45Z] Contact-block extraction artifact (phone numbers and opening hours matched the digits-plus-hours pattern); extraction noise, not policy text."
       }
     ]
   }

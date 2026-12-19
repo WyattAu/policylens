@@ -2,7 +2,7 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.golden",
-  "updated_at": "2026-12-19T23:27:13Z",
+  "updated_at": "2026-12-19T23:39:45Z",
   "data": {
     "doc": "gov.uk-paternity-pay-leave",
     "doc_type": "hr_policy",
@@ -12,16 +12,16 @@
         "quote": "When you take time off because your partner’s having a baby, adopting a child or having a baby through a surrogacy arrangement, you might be eligible for:\n\n2 weeks’ Paternity Leave\n\nPaternity Pay\n\nShared Parental Leave and Pay\n\nUnpaid Parental Leave\n\nThis guide is also available in Welsh (Cymraeg).",
         "anchor": "s2",
         "severity": "low",
-        "verdict": "unverified",
-        "note": "Boundary-condition exposure: a numeric threshold invites sitting exactly on the boundary, and calendar-dependent wording (business days, written notice) depends on an unstated timezone, holiday calendar, or medium."
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-19T23:39:45Z] Statutory entitlement description."
       },
       {
         "class": "threshold_gaming",
         "quote": "This includes your right to:\n\npay rises\n\nbuild up (accrue) holiday\n\nreturn to work\n\nYou can get time off to accompany your partner (or the surrogate mother) to 2 antenatal appointments.",
         "anchor": "s3",
         "severity": "low",
-        "verdict": "unverified",
-        "note": "Boundary-condition exposure: a numeric threshold invites sitting exactly on the boundary, and calendar-dependent wording (business days, written notice) depends on an unstated timezone, holiday calendar, or medium."
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-19T23:39:45Z] Statutory rights list (pay rises, holiday accrual, return to work)."
       }
     ]
   }

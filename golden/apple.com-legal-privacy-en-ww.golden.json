@@ -2,7 +2,7 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.golden",
-  "updated_at": "2026-12-19T23:27:13Z",
+  "updated_at": "2026-12-19T23:39:45Z",
   "data": {
     "doc": "apple.com-legal-privacy-en-ww",
     "doc_type": "privacy_notice",
@@ -12,224 +12,224 @@
         "quote": "To help protect the security of your personal data, you must sign in to your account and your identity will be verified.",
         "anchor": "s4",
         "severity": "low",
-        "verdict": "unverified",
-        "note": "Obligation without consequence: nothing in this section states what happens when the obligation is breached, and no owner, SLA, or audit mechanism is recorded, so nothing operationalizes enforcement."
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-19T23:39:45Z] Privacy-notice genre: user-side duty; obligations are enforced by the ICO under UK GDPR, not by consequences in this notice."
       },
       {
         "class": "missing_quadruple",
         "quote": "There may be situations where we cannot grant your request — for example, if you ask us to delete your transaction data and Apple is legally obligated to keep a record of that transaction to comply with law.",
         "anchor": "s4",
         "severity": "low",
-        "verdict": "unverified",
-        "note": "Obligation without consequence: nothing in this section states what happens when the obligation is breached, and no owner, SLA, or audit mechanism is recorded, so nothing operationalizes enforcement."
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-19T23:39:45Z] Descriptive limitation, not an obligation."
       },
       {
         "class": "discretionary_obligation",
         "quote": "When you create an Apple Account, apply for commercial credit, purchase and/or activate a product or device, download a software update, register for a class at an Apple Store, connect to our services, contact us (including by social media), participate in an online survey, or otherwise interact with Apple, we may collect a variety of information, including:\n\nAccount Information.",
         "anchor": "s5",
         "severity": "low",
-        "verdict": "unverified",
-        "note": "Possible duty phrased as an option: `may` wording converts an expected action into a permission, so non-performance is not a breach."
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-19T23:39:45Z] `may` grants Apple a permission; the intended reading is permission, not a duty phrased as an option."
       },
       {
         "class": "discretionary_obligation",
         "quote": "However, if you choose not to do so, in many cases we will not be able to provide you with our products or services or respond to requests you may have.",
         "anchor": "s5",
         "severity": "low",
-        "verdict": "unverified",
-        "note": "Possible duty phrased as an option: `may` wording converts an expected action into a permission, so non-performance is not a breach."
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-19T23:39:45Z] Consequence statement, not a duty-as-option."
       },
       {
         "class": "missing_quadruple",
         "quote": "In certain jurisdictions, we may ask for a government-issued ID in limited circumstances, including when setting up a wireless account and activating your device, for the purpose of extending commercial credit, managing reservations, or as required by law\n\nOther Information You Provide to Us.",
         "anchor": "s5",
         "severity": "low",
-        "verdict": "unverified",
-        "note": "Obligation without consequence: nothing in this section states what happens when the obligation is breached, and no owner, SLA, or audit mechanism is recorded, so nothing operationalizes enforcement."
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-19T23:39:45Z] Genre: process description; enforcement lives with the ICO."
       },
       {
         "class": "missing_quadruple",
         "quote": "Details such as the content of your communications with Apple, including interactions with customer support and contacts through social media channels\n\nYou are not required to provide the personal data that we have requested.",
         "anchor": "s5",
         "severity": "low",
-        "verdict": "unverified",
-        "note": "Obligation without consequence: nothing in this section states what happens when the obligation is breached, and no owner, SLA, or audit mechanism is recorded, so nothing operationalizes enforcement."
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-19T23:39:45Z] Genre: descriptive of collected categories."
       },
       {
         "class": "discretionary_obligation",
         "quote": "Apple may receive personal data about you from other individuals, from businesses or third parties acting at your direction, from our partners who work with us to provide our products and services and assist us in security and fraud prevention, and from other lawful sources.",
         "anchor": "s6",
         "severity": "low",
-        "verdict": "unverified",
-        "note": "Possible duty phrased as an option: `may` wording converts an expected action into a permission, so non-performance is not a breach."
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-19T23:39:45Z] Permission (`may receive`), intended as permission."
       },
       {
         "class": "discretionary_obligation",
         "quote": "We may also validate the information you provide — for example, when creating an Apple Account, with a third party for security, and for fraud-prevention purposes.",
         "anchor": "s6",
         "severity": "low",
-        "verdict": "unverified",
-        "note": "Possible duty phrased as an option: `may` wording converts an expected action into a permission, so non-performance is not a breach."
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-19T23:39:45Z] Permission (`may validate`), intended as permission."
       },
       {
         "class": "vague_trigger",
         "quote": "From time to time, we may use your personal data to send important notices, such as communications about purchases and changes to our terms, conditions, and policies.",
         "anchor": "s7",
         "severity": "low",
-        "verdict": "unverified",
-        "note": "Enforcement depends on undefined judgment: the phrasing uses the vague qualifier(s) `from time to time`, so no breach is measurable and enforcement becomes discretionary in practice."
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-19T23:39:45Z] Vague qualifier attaches to Apple's permission, not to an enforcement duty."
       },
       {
         "class": "missing_quadruple",
         "quote": "To process transactions, Apple must collect data such as your name, purchase, and payment information.",
         "anchor": "s7",
         "severity": "low",
-        "verdict": "unverified",
-        "note": "Obligation without consequence: nothing in this section states what happens when the obligation is breached, and no owner, SLA, or audit mechanism is recorded, so nothing operationalizes enforcement."
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-19T23:39:45Z] Genre: processing-purpose description; no consequence mechanism belongs in a privacy notice."
       },
       {
         "class": "missing_quadruple",
         "quote": "Apple retains personal data only for so long as necessary to fulfill the purposes for which it was collected, including as described in this Privacy Policy or in our service-specific privacy notices, or as required by law.",
         "anchor": "s7",
         "severity": "low",
-        "verdict": "unverified",
-        "note": "Obligation without consequence: nothing in this section states what happens when the obligation is breached, and no owner, SLA, or audit mechanism is recorded, so nothing operationalizes enforcement."
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-19T23:39:45Z] Genre: storage-limitation duty enforced by the ICO; no actionable gap in this document."
       },
       {
         "class": "missing_quadruple",
         "quote": "When assessing retention periods, we first carefully examine whether it is necessary to retain the personal data collected and, if retention is required, work to retain the personal data for the shortest possible period permissible under law.",
         "anchor": "s7",
         "severity": "low",
-        "verdict": "unverified",
-        "note": "Obligation without consequence: nothing in this section states what happens when the obligation is breached, and no owner, SLA, or audit mechanism is recorded, so nothing operationalizes enforcement."
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-19T23:39:45Z] Genre: process description."
       },
       {
         "class": "vague_trigger",
         "quote": "We may also disclose information about you if we determine that for purposes of national security, law enforcement, or other issues of public importance, disclosure is necessary or appropriate.",
         "anchor": "s8",
         "severity": "low",
-        "verdict": "unverified",
-        "note": "Enforcement depends on undefined judgment: the phrasing uses the vague qualifier(s) `appropriate`, so no breach is measurable and enforcement becomes discretionary in practice."
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-19T23:39:45Z] Legal gateway described; vagueness belongs to the statute, not to this document."
       },
       {
         "class": "threshold_gaming",
         "quote": "If you cancel all of your subscriptions from a particular developer or publisher, the Subscriber ID will reset after 180 days if you do not resubscribe.",
         "anchor": "s8",
         "severity": "low",
-        "verdict": "unverified",
-        "note": "Boundary-condition exposure: a numeric threshold invites sitting exactly on the boundary, and calendar-dependent wording (business days, written notice) depends on an unstated timezone, holiday calendar, or medium."
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-19T23:39:45Z] Precise reset rule, not a gamed threshold."
       },
       {
         "class": "discretionary_obligation",
         "quote": "At times, Apple may partner with third parties to provide services or other offerings.",
         "anchor": "s8",
         "severity": "low",
-        "verdict": "unverified",
-        "note": "Possible duty phrased as an option: `may` wording converts an expected action into a permission, so non-performance is not a breach."
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-19T23:39:45Z] Permission (`may partner`)."
       },
       {
         "class": "discretionary_obligation",
         "quote": "The Subscriber ID may be used to provide reports to the developer or publisher, which include information about the subscription you purchased and your country of residence.",
         "anchor": "s8",
         "severity": "low",
-        "verdict": "unverified",
-        "note": "Possible duty phrased as an option: `may` wording converts an expected action into a permission, so non-performance is not a breach."
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-19T23:39:45Z] Permission (`may be used`)."
       },
       {
         "class": "missing_quadruple",
         "quote": "Apple service providers are obligated to handle personal data consistent with this Privacy Policy and according to our instructions.",
         "anchor": "s8",
         "severity": "low",
-        "verdict": "unverified",
-        "note": "Obligation without consequence: nothing in this section states what happens when the obligation is breached, and no owner, SLA, or audit mechanism is recorded, so nothing operationalizes enforcement."
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-19T23:39:45Z] Service-provider obligations are enforced via the data-processing agreement, an external instrument."
       },
       {
         "class": "missing_quadruple",
         "quote": "They cannot use the personal data we share for their own purposes and must delete or return the personal data once they’ve fulfilled our request.",
         "anchor": "s8",
         "severity": "low",
-        "verdict": "unverified",
-        "note": "Obligation without consequence: nothing in this section states what happens when the obligation is breached, and no owner, SLA, or audit mechanism is recorded, so nothing operationalizes enforcement."
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-19T23:39:45Z] Same DPA enforcement argument."
       },
       {
         "class": "vague_trigger",
         "quote": "If we learn that a child’s personal data was collected without appropriate authorization, it will be deleted as soon as possible.",
         "anchor": "s10",
         "severity": "low",
-        "verdict": "unverified",
-        "note": "Enforcement depends on undefined judgment: the phrasing uses the vague qualifier(s) `appropriate`, so no breach is measurable and enforcement becomes discretionary in practice."
+        "verdict": "confirmed",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-19T23:39:45Z] Vague timing trigger (`as soon as`) on a deletion duty for children's data - a genuine soft commitment even by privacy-notice standards; ICO guidance expects prompt deletion."
       },
       {
         "class": "missing_quadruple",
         "quote": "To access certain Apple services, a child must have a child Apple Account.",
         "anchor": "s10",
         "severity": "low",
-        "verdict": "unverified",
-        "note": "Obligation without consequence: nothing in this section states what happens when the obligation is breached, and no owner, SLA, or audit mechanism is recorded, so nothing operationalizes enforcement."
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-19T23:39:45Z] Genre: process description."
       },
       {
         "class": "missing_quadruple",
         "quote": "To create a child account, parents must review the Family Privacy Disclosure for Children, which describes how Apple handles children’s personal data.",
         "anchor": "s10",
         "severity": "low",
-        "verdict": "unverified",
-        "note": "Obligation without consequence: nothing in this section states what happens when the obligation is breached, and no owner, SLA, or audit mechanism is recorded, so nothing operationalizes enforcement."
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-19T23:39:45Z] Genre: process description."
       },
       {
         "class": "missing_quadruple",
         "quote": "If they agree, the parent must provide Apple with a verifiable parental consent.",
         "anchor": "s10",
         "severity": "low",
-        "verdict": "unverified",
-        "note": "Obligation without consequence: nothing in this section states what happens when the obligation is breached, and no owner, SLA, or audit mechanism is recorded, so nothing operationalizes enforcement."
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-19T23:39:45Z] Genre: process description; consent mechanics enforced by the ICO."
       },
       {
         "class": "missing_quadruple",
         "quote": "Educational institutions that participate in the Apple School Manager Program may also create Apple IDs for students, called “Managed Apple IDs.” These schools are required to agree to the Managed Apple IDs for Students Disclosure which is included as Exhibit A to the Apple School Manager Agreement.",
         "anchor": "s10",
         "severity": "low",
-        "verdict": "unverified",
-        "note": "Obligation without consequence: nothing in this section states what happens when the obligation is breached, and no owner, SLA, or audit mechanism is recorded, so nothing operationalizes enforcement."
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-19T23:39:45Z] Genre: institutional process description."
       },
       {
         "class": "discretionary_obligation",
         "quote": "Apple also uses these cookies to remember choices you make while browsing, so we can provide you with a customized experience.",
         "anchor": "s11",
         "severity": "low",
-        "verdict": "unverified",
-        "note": "Possible duty phrased as an option: `may` wording converts an expected action into a permission, so non-performance is not a breach."
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-19T23:39:45Z] Permission (`may remember`)."
       },
       {
         "class": "missing_quadruple",
         "quote": "These cookies are set as required to provide a specific feature or service that you have accessed or requested.",
         "anchor": "s11",
         "severity": "low",
-        "verdict": "unverified",
-        "note": "Obligation without consequence: nothing in this section states what happens when the obligation is breached, and no owner, SLA, or audit mechanism is recorded, so nothing operationalizes enforcement."
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-19T23:39:45Z] Genre: descriptive."
       },
       {
         "class": "discretionary_obligation",
         "quote": "Apple complies with laws on the transfer of personal data between countries to help ensure your data is protected, wherever it may be.",
         "anchor": "s12",
         "severity": "low",
-        "verdict": "unverified",
-        "note": "Possible duty phrased as an option: `may` wording converts an expected action into a permission, so non-performance is not a breach."
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-19T23:39:45Z] Compliance commitment enforced by external law; the notice states it, the law enforces it."
       },
       {
         "class": "vague_trigger",
         "quote": "Where your complaint indicates an improvement could be made in our handling of privacy issues, we will take steps to make such an update at the next reasonable opportunity.",
         "anchor": "s14",
         "severity": "low",
-        "verdict": "unverified",
-        "note": "Enforcement depends on undefined judgment: the phrasing uses the vague qualifier(s) `reasonable`, so no breach is measurable and enforcement becomes discretionary in practice."
+        "verdict": "confirmed",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-19T23:39:45Z] `will take steps` on the complaint-handling duty: soft commitment with no measurable action, the closest thing to an enforcement commitment in the notice."
       },
       {
         "class": "discretionary_obligation",
         "quote": "If you ask us, we will endeavor to provide you with information about relevant complaint avenues which may be applicable to your circumstances.",
         "anchor": "s14",
         "severity": "low",
-        "verdict": "unverified",
-        "note": "Possible duty phrased as an option: `may` wording converts an expected action into a permission, so non-performance is not a breach."
+        "verdict": "confirmed",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-19T23:39:45Z] `will endeavor` on the information-provision duty: soft-commitment language on a duty."
       }
     ]
   }

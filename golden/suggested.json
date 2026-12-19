@@ -3,89 +3,545 @@
   "ver": 1,
   "reviewer": "llm-seed (GLM review pass, 2026-12-19); operator confirmation required before precision counts (ADR-0010)",
   "suggestions": [
-    {"doc": "apple.com-legal-privacy-en-ww", "index": 0, "verdict": "false_positive", "rationale": "Privacy-notice genre: user-side duty; obligations are enforced by the ICO under UK GDPR, not by consequences in this notice."},
-    {"doc": "apple.com-legal-privacy-en-ww", "index": 1, "verdict": "false_positive", "rationale": "Descriptive limitation, not an obligation."},
-    {"doc": "apple.com-legal-privacy-en-ww", "index": 2, "verdict": "false_positive", "rationale": "`may` grants Apple a permission; the intended reading is permission, not a duty phrased as an option."},
-    {"doc": "apple.com-legal-privacy-en-ww", "index": 3, "verdict": "false_positive", "rationale": "Consequence statement, not a duty-as-option."},
-    {"doc": "apple.com-legal-privacy-en-ww", "index": 4, "verdict": "false_positive", "rationale": "Genre: process description; enforcement lives with the ICO."},
-    {"doc": "apple.com-legal-privacy-en-ww", "index": 5, "verdict": "false_positive", "rationale": "Genre: descriptive of collected categories."},
-    {"doc": "apple.com-legal-privacy-en-ww", "index": 6, "verdict": "false_positive", "rationale": "Permission (`may receive`), intended as permission."},
-    {"doc": "apple.com-legal-privacy-en-ww", "index": 7, "verdict": "false_positive", "rationale": "Permission (`may validate`), intended as permission."},
-    {"doc": "apple.com-legal-privacy-en-ww", "index": 8, "verdict": "false_positive", "rationale": "Vague qualifier attaches to Apple's permission, not to an enforcement duty."},
-    {"doc": "apple.com-legal-privacy-en-ww", "index": 9, "verdict": "false_positive", "rationale": "Genre: processing-purpose description; no consequence mechanism belongs in a privacy notice."},
-    {"doc": "apple.com-legal-privacy-en-ww", "index": 10, "verdict": "false_positive", "rationale": "Genre: storage-limitation duty enforced by the ICO; no actionable gap in this document."},
-    {"doc": "apple.com-legal-privacy-en-ww", "index": 11, "verdict": "false_positive", "rationale": "Genre: process description."},
-    {"doc": "apple.com-legal-privacy-en-ww", "index": 12, "verdict": "false_positive", "rationale": "Legal gateway described; vagueness belongs to the statute, not to this document."},
-    {"doc": "apple.com-legal-privacy-en-ww", "index": 13, "verdict": "false_positive", "rationale": "Precise reset rule, not a gamed threshold."},
-    {"doc": "apple.com-legal-privacy-en-ww", "index": 14, "verdict": "false_positive", "rationale": "Permission (`may partner`)."},
-    {"doc": "apple.com-legal-privacy-en-ww", "index": 15, "verdict": "false_positive", "rationale": "Permission (`may be used`)."},
-    {"doc": "apple.com-legal-privacy-en-ww", "index": 16, "verdict": "false_positive", "rationale": "Service-provider obligations are enforced via the data-processing agreement, an external instrument."},
-    {"doc": "apple.com-legal-privacy-en-ww", "index": 17, "verdict": "false_positive", "rationale": "Same DPA enforcement argument."},
-    {"doc": "apple.com-legal-privacy-en-ww", "index": 18, "verdict": "confirmed", "rationale": "Vague timing trigger (`as soon as`) on a deletion duty for children's data - a genuine soft commitment even by privacy-notice standards; ICO guidance expects prompt deletion."},
-    {"doc": "apple.com-legal-privacy-en-ww", "index": 19, "verdict": "false_positive", "rationale": "Genre: process description."},
-    {"doc": "apple.com-legal-privacy-en-ww", "index": 20, "verdict": "false_positive", "rationale": "Genre: process description."},
-    {"doc": "apple.com-legal-privacy-en-ww", "index": 21, "verdict": "false_positive", "rationale": "Genre: process description; consent mechanics enforced by the ICO."},
-    {"doc": "apple.com-legal-privacy-en-ww", "index": 22, "verdict": "false_positive", "rationale": "Genre: institutional process description."},
-    {"doc": "apple.com-legal-privacy-en-ww", "index": 23, "verdict": "false_positive", "rationale": "Permission (`may remember`)."},
-    {"doc": "apple.com-legal-privacy-en-ww", "index": 24, "verdict": "false_positive", "rationale": "Genre: descriptive."},
-    {"doc": "apple.com-legal-privacy-en-ww", "index": 25, "verdict": "false_positive", "rationale": "Compliance commitment enforced by external law; the notice states it, the law enforces it."},
-    {"doc": "apple.com-legal-privacy-en-ww", "index": 26, "verdict": "confirmed", "rationale": "`will take steps` on the complaint-handling duty: soft commitment with no measurable action, the closest thing to an enforcement commitment in the notice."},
-    {"doc": "apple.com-legal-privacy-en-ww", "index": 27, "verdict": "confirmed", "rationale": "`will endeavor` on the information-provision duty: soft-commitment language on a duty."},
-    {"doc": "dismissal", "index": 0, "verdict": "false_positive", "rationale": "`reasonable employer` is the statutory legal standard, faithfully reported; the enforcement instrument is the statute and tribunal, not this page."},
-    {"doc": "employment-status", "index": 0, "verdict": "false_positive", "rationale": "Contact-block extraction artifact (phone numbers and opening hours matched the digits-plus-hours pattern); extraction noise, not policy text."},
-    {"doc": "flexible-working", "index": 0, "verdict": "false_positive", "rationale": "`reasonable manner` is the statutory standard (ERA s.80F); the page reports the law."},
-    {"doc": "flexible-working", "index": 1, "verdict": "false_positive", "rationale": "Statutory examples of the legal standard."},
-    {"doc": "flexible-working", "index": 2, "verdict": "false_positive", "rationale": "The tribunal route (the consequence) is stated in this very sentence."},
-    {"doc": "flexible-working", "index": 3, "verdict": "false_positive", "rationale": "Same statutory-standard argument as #0."},
-    {"doc": "holiday-entitlement-rights", "index": 0, "verdict": "false_positive", "rationale": "Statutory entitlement (5.6 weeks) stated precisely by law; exact thresholds are the law's content, not a gaming surface."},
-    {"doc": "holiday-entitlement-rights", "index": 1, "verdict": "false_positive", "rationale": "Statutory entitlement (28 days)."},
-    {"doc": "holiday-entitlement-rights", "index": 2, "verdict": "false_positive", "rationale": "Statutory equivalence."},
-    {"doc": "holiday-entitlement-rights", "index": 3, "verdict": "false_positive", "rationale": "Genre: statutory page; remedy is the tribunal."},
-    {"doc": "holiday-entitlement-rights", "index": 4, "verdict": "false_positive", "rationale": "Statutory entitlement."},
-    {"doc": "holiday-entitlement-rights", "index": 5, "verdict": "false_positive", "rationale": "Worked statutory example (3 x 5.6)."},
-    {"doc": "holiday-entitlement-rights", "index": 6, "verdict": "false_positive", "rationale": "Genre: statutory page."},
-    {"doc": "holiday-entitlement-rights", "index": 7, "verdict": "false_positive", "rationale": "Statutory entitlement."},
-    {"doc": "holiday-entitlement-rights", "index": 8, "verdict": "false_positive", "rationale": "Statutory transitional rule with exact dates."},
-    {"doc": "holiday-entitlement-rights", "index": 9, "verdict": "false_positive", "rationale": "Statutory cap (28 days)."},
-    {"doc": "holiday-entitlement-rights", "index": 10, "verdict": "false_positive", "rationale": "Worked statutory example."},
-    {"doc": "holiday-entitlement-rights", "index": 11, "verdict": "false_positive", "rationale": "Genre: statutory page; remedy is the tribunal."},
-    {"doc": "maximum-weekly-working-hours", "index": 0, "verdict": "false_positive", "rationale": "Statutory limit (48 hours) with stated averaging convention."},
-    {"doc": "maximum-weekly-working-hours", "index": 1, "verdict": "false_positive", "rationale": "Statutory opt-out, precisely stated."},
-    {"doc": "maximum-weekly-working-hours", "index": 2, "verdict": "false_positive", "rationale": "Statutory young-worker limit."},
-    {"doc": "maximum-weekly-working-hours", "index": 3, "verdict": "false_positive", "rationale": "Descriptive of statutory exceptions."},
-    {"doc": "maximum-weekly-working-hours", "index": 4, "verdict": "false_positive", "rationale": "Genre: statutory page."},
-    {"doc": "national-minimum-wage-rates", "index": 0, "verdict": "false_positive", "rationale": "Statutory age thresholds."},
-    {"doc": "national-minimum-wage-rates", "index": 1, "verdict": "false_positive", "rationale": "Scheduled-change rule (1 April) is precise, not vague."},
-    {"doc": "national-minimum-wage-rates", "index": 2, "verdict": "false_positive", "rationale": "Statutory apprentice-rate criteria."},
-    {"doc": "national-minimum-wage-rates", "index": 3, "verdict": "false_positive", "rationale": "Statutory criteria."},
-    {"doc": "night-working-hours", "index": 0, "verdict": "false_positive", "rationale": "Statutory definition (3 hours)."},
-    {"doc": "night-working-hours", "index": 1, "verdict": "false_positive", "rationale": "Statutory period definition (7 hours incl. midnight-5am)."},
-    {"doc": "night-working-hours", "index": 2, "verdict": "false_positive", "rationale": "Genre: statutory page."},
-    {"doc": "night-working-hours", "index": 3, "verdict": "false_positive", "rationale": "Statutory writing requirement; remedy stated elsewhere on the page."},
-    {"doc": "night-working-hours", "index": 4, "verdict": "false_positive", "rationale": "Statutory limit (8-hour average)."},
-    {"doc": "night-working-hours", "index": 5, "verdict": "false_positive", "rationale": "Statutory averaging convention (17 weeks, up to 52 by agreement)."},
-    {"doc": "night-working-hours", "index": 6, "verdict": "false_positive", "rationale": "Genre: statutory page."},
-    {"doc": "night-working-hours", "index": 7, "verdict": "false_positive", "rationale": "Variation requires written agreement; the criteria leg is present in the statutory text."},
-    {"doc": "night-working-hours", "index": 8, "verdict": "false_positive", "rationale": "Genre: statutory page."},
-    {"doc": "night-working-hours", "index": 9, "verdict": "false_positive", "rationale": "Statutory special-hazards limit."},
-    {"doc": "night-working-hours", "index": 10, "verdict": "false_positive", "rationale": "Statutory risk-assessment duty; enforcement via HSE/tribunal."},
-    {"doc": "night-working-hours", "index": 11, "verdict": "false_positive", "rationale": "Statutory record-keeping period (2 years)."},
-    {"doc": "night-working-hours", "index": 12, "verdict": "false_positive", "rationale": "Genre: statutory page."},
-    {"doc": "night-working-hours", "index": 13, "verdict": "false_positive", "rationale": "Genre: statutory page."},
-    {"doc": "part-time-worker-rights", "index": 0, "verdict": "false_positive", "rationale": "Descriptive of the statutory definition."},
-    {"doc": "part-time-worker-rights", "index": 1, "verdict": "false_positive", "rationale": "Worked statutory example (pro-rata bonus)."},
-    {"doc": "part-time-worker-rights", "index": 2, "verdict": "false_positive", "rationale": "`may` constrained by the statutory objective-justification test stated in the same passage."},
-    {"doc": "part-time-worker-rights", "index": 3, "verdict": "false_positive", "rationale": "The evidential burden IS the enforcement mechanism, stated here."},
-    {"doc": "part-time-worker-rights", "index": 4, "verdict": "false_positive", "rationale": "Statutory deadline (21 days), precisely stated."},
-    {"doc": "part-time-worker-rights", "index": 5, "verdict": "false_positive", "rationale": "Genre: statutory page."},
-    {"doc": "paternity-pay-leave", "index": 0, "verdict": "false_positive", "rationale": "Statutory entitlement description."},
-    {"doc": "paternity-pay-leave", "index": 1, "verdict": "false_positive", "rationale": "Statutory rights list (pay rises, holiday accrual, return to work)."},
-    {"doc": "shared-parental-leave-and-pay", "index": 0, "verdict": "false_positive", "rationale": "Statutory entitlement (50/37 weeks)."},
-    {"doc": "shared-parental-leave-and-pay", "index": 1, "verdict": "false_positive", "rationale": "Statutory eligibility criteria."},
-    {"doc": "statutory-sick-pay", "index": 0, "verdict": "false_positive", "rationale": "Statutory rate (123.25 pounds/week), precisely stated."},
-    {"doc": "statutory-sick-pay", "index": 1, "verdict": "false_positive", "rationale": "Statutory duration (28 weeks)."},
-    {"doc": "time-off-for-dependants", "index": 0, "verdict": "false_positive", "rationale": "ERA s.57A literally provides `reasonable` time off with no fixed amount; the page faithfully reports the statute. The enforcement instrument is the statute and tribunal."},
-    {"doc": "whistleblowing", "index": 0, "verdict": "false_positive", "rationale": "Statutory public-interest test (PIDA); the page reports the law."},
-    {"doc": "whistleblowing", "index": 1, "verdict": "false_positive", "rationale": "Statutory test explanation."}
+    {
+      "doc": "apple.com-legal-privacy-en-ww",
+      "index": 0,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre: user-side duty; obligations are enforced by the ICO under UK GDPR, not by consequences in this notice."
+    },
+    {
+      "doc": "apple.com-legal-privacy-en-ww",
+      "index": 1,
+      "verdict": "false_positive",
+      "rationale": "Descriptive limitation, not an obligation."
+    },
+    {
+      "doc": "apple.com-legal-privacy-en-ww",
+      "index": 2,
+      "verdict": "false_positive",
+      "rationale": "`may` grants Apple a permission; the intended reading is permission, not a duty phrased as an option."
+    },
+    {
+      "doc": "apple.com-legal-privacy-en-ww",
+      "index": 3,
+      "verdict": "false_positive",
+      "rationale": "Consequence statement, not a duty-as-option."
+    },
+    {
+      "doc": "apple.com-legal-privacy-en-ww",
+      "index": 4,
+      "verdict": "false_positive",
+      "rationale": "Genre: process description; enforcement lives with the ICO."
+    },
+    {
+      "doc": "apple.com-legal-privacy-en-ww",
+      "index": 5,
+      "verdict": "false_positive",
+      "rationale": "Genre: descriptive of collected categories."
+    },
+    {
+      "doc": "apple.com-legal-privacy-en-ww",
+      "index": 6,
+      "verdict": "false_positive",
+      "rationale": "Permission (`may receive`), intended as permission."
+    },
+    {
+      "doc": "apple.com-legal-privacy-en-ww",
+      "index": 7,
+      "verdict": "false_positive",
+      "rationale": "Permission (`may validate`), intended as permission."
+    },
+    {
+      "doc": "apple.com-legal-privacy-en-ww",
+      "index": 8,
+      "verdict": "false_positive",
+      "rationale": "Vague qualifier attaches to Apple's permission, not to an enforcement duty."
+    },
+    {
+      "doc": "apple.com-legal-privacy-en-ww",
+      "index": 9,
+      "verdict": "false_positive",
+      "rationale": "Genre: processing-purpose description; no consequence mechanism belongs in a privacy notice."
+    },
+    {
+      "doc": "apple.com-legal-privacy-en-ww",
+      "index": 10,
+      "verdict": "false_positive",
+      "rationale": "Genre: storage-limitation duty enforced by the ICO; no actionable gap in this document."
+    },
+    {
+      "doc": "apple.com-legal-privacy-en-ww",
+      "index": 11,
+      "verdict": "false_positive",
+      "rationale": "Genre: process description."
+    },
+    {
+      "doc": "apple.com-legal-privacy-en-ww",
+      "index": 12,
+      "verdict": "false_positive",
+      "rationale": "Legal gateway described; vagueness belongs to the statute, not to this document."
+    },
+    {
+      "doc": "apple.com-legal-privacy-en-ww",
+      "index": 13,
+      "verdict": "false_positive",
+      "rationale": "Precise reset rule, not a gamed threshold."
+    },
+    {
+      "doc": "apple.com-legal-privacy-en-ww",
+      "index": 14,
+      "verdict": "false_positive",
+      "rationale": "Permission (`may partner`)."
+    },
+    {
+      "doc": "apple.com-legal-privacy-en-ww",
+      "index": 15,
+      "verdict": "false_positive",
+      "rationale": "Permission (`may be used`)."
+    },
+    {
+      "doc": "apple.com-legal-privacy-en-ww",
+      "index": 16,
+      "verdict": "false_positive",
+      "rationale": "Service-provider obligations are enforced via the data-processing agreement, an external instrument."
+    },
+    {
+      "doc": "apple.com-legal-privacy-en-ww",
+      "index": 17,
+      "verdict": "false_positive",
+      "rationale": "Same DPA enforcement argument."
+    },
+    {
+      "doc": "apple.com-legal-privacy-en-ww",
+      "index": 18,
+      "verdict": "confirmed",
+      "rationale": "Vague timing trigger (`as soon as`) on a deletion duty for children's data - a genuine soft commitment even by privacy-notice standards; ICO guidance expects prompt deletion."
+    },
+    {
+      "doc": "apple.com-legal-privacy-en-ww",
+      "index": 19,
+      "verdict": "false_positive",
+      "rationale": "Genre: process description."
+    },
+    {
+      "doc": "apple.com-legal-privacy-en-ww",
+      "index": 20,
+      "verdict": "false_positive",
+      "rationale": "Genre: process description."
+    },
+    {
+      "doc": "apple.com-legal-privacy-en-ww",
+      "index": 21,
+      "verdict": "false_positive",
+      "rationale": "Genre: process description; consent mechanics enforced by the ICO."
+    },
+    {
+      "doc": "apple.com-legal-privacy-en-ww",
+      "index": 22,
+      "verdict": "false_positive",
+      "rationale": "Genre: institutional process description."
+    },
+    {
+      "doc": "apple.com-legal-privacy-en-ww",
+      "index": 23,
+      "verdict": "false_positive",
+      "rationale": "Permission (`may remember`)."
+    },
+    {
+      "doc": "apple.com-legal-privacy-en-ww",
+      "index": 24,
+      "verdict": "false_positive",
+      "rationale": "Genre: descriptive."
+    },
+    {
+      "doc": "apple.com-legal-privacy-en-ww",
+      "index": 25,
+      "verdict": "false_positive",
+      "rationale": "Compliance commitment enforced by external law; the notice states it, the law enforces it."
+    },
+    {
+      "doc": "apple.com-legal-privacy-en-ww",
+      "index": 26,
+      "verdict": "confirmed",
+      "rationale": "`will take steps` on the complaint-handling duty: soft commitment with no measurable action, the closest thing to an enforcement commitment in the notice."
+    },
+    {
+      "doc": "apple.com-legal-privacy-en-ww",
+      "index": 27,
+      "verdict": "confirmed",
+      "rationale": "`will endeavor` on the information-provision duty: soft-commitment language on a duty."
+    },
+    {
+      "doc": "gov.uk-dismissal",
+      "index": 0,
+      "verdict": "false_positive",
+      "rationale": "`reasonable employer` is the statutory legal standard, faithfully reported; the enforcement instrument is the statute and tribunal, not this page."
+    },
+    {
+      "doc": "gov.uk-employment-status",
+      "index": 0,
+      "verdict": "false_positive",
+      "rationale": "Contact-block extraction artifact (phone numbers and opening hours matched the digits-plus-hours pattern); extraction noise, not policy text."
+    },
+    {
+      "doc": "gov.uk-flexible-working",
+      "index": 0,
+      "verdict": "false_positive",
+      "rationale": "`reasonable manner` is the statutory standard (ERA s.80F); the page reports the law."
+    },
+    {
+      "doc": "gov.uk-flexible-working",
+      "index": 1,
+      "verdict": "false_positive",
+      "rationale": "Statutory examples of the legal standard."
+    },
+    {
+      "doc": "gov.uk-flexible-working",
+      "index": 2,
+      "verdict": "false_positive",
+      "rationale": "The tribunal route (the consequence) is stated in this very sentence."
+    },
+    {
+      "doc": "gov.uk-flexible-working",
+      "index": 3,
+      "verdict": "false_positive",
+      "rationale": "Same statutory-standard argument as #0."
+    },
+    {
+      "doc": "gov.uk-holiday-entitlement-rights",
+      "index": 0,
+      "verdict": "false_positive",
+      "rationale": "Statutory entitlement (5.6 weeks) stated precisely by law; exact thresholds are the law's content, not a gaming surface."
+    },
+    {
+      "doc": "gov.uk-holiday-entitlement-rights",
+      "index": 1,
+      "verdict": "false_positive",
+      "rationale": "Statutory entitlement (28 days)."
+    },
+    {
+      "doc": "gov.uk-holiday-entitlement-rights",
+      "index": 2,
+      "verdict": "false_positive",
+      "rationale": "Statutory equivalence."
+    },
+    {
+      "doc": "gov.uk-holiday-entitlement-rights",
+      "index": 3,
+      "verdict": "false_positive",
+      "rationale": "Genre: statutory page; remedy is the tribunal."
+    },
+    {
+      "doc": "gov.uk-holiday-entitlement-rights",
+      "index": 4,
+      "verdict": "false_positive",
+      "rationale": "Statutory entitlement."
+    },
+    {
+      "doc": "gov.uk-holiday-entitlement-rights",
+      "index": 5,
+      "verdict": "false_positive",
+      "rationale": "Worked statutory example (3 x 5.6)."
+    },
+    {
+      "doc": "gov.uk-holiday-entitlement-rights",
+      "index": 6,
+      "verdict": "false_positive",
+      "rationale": "Genre: statutory page."
+    },
+    {
+      "doc": "gov.uk-holiday-entitlement-rights",
+      "index": 7,
+      "verdict": "false_positive",
+      "rationale": "Statutory entitlement."
+    },
+    {
+      "doc": "gov.uk-holiday-entitlement-rights",
+      "index": 8,
+      "verdict": "false_positive",
+      "rationale": "Statutory transitional rule with exact dates."
+    },
+    {
+      "doc": "gov.uk-holiday-entitlement-rights",
+      "index": 9,
+      "verdict": "false_positive",
+      "rationale": "Statutory cap (28 days)."
+    },
+    {
+      "doc": "gov.uk-holiday-entitlement-rights",
+      "index": 10,
+      "verdict": "false_positive",
+      "rationale": "Worked statutory example."
+    },
+    {
+      "doc": "gov.uk-holiday-entitlement-rights",
+      "index": 11,
+      "verdict": "false_positive",
+      "rationale": "Genre: statutory page; remedy is the tribunal."
+    },
+    {
+      "doc": "gov.uk-maximum-weekly-working-hours",
+      "index": 0,
+      "verdict": "false_positive",
+      "rationale": "Statutory limit (48 hours) with stated averaging convention."
+    },
+    {
+      "doc": "gov.uk-maximum-weekly-working-hours",
+      "index": 1,
+      "verdict": "false_positive",
+      "rationale": "Statutory opt-out, precisely stated."
+    },
+    {
+      "doc": "gov.uk-maximum-weekly-working-hours",
+      "index": 2,
+      "verdict": "false_positive",
+      "rationale": "Statutory young-worker limit."
+    },
+    {
+      "doc": "gov.uk-maximum-weekly-working-hours",
+      "index": 3,
+      "verdict": "false_positive",
+      "rationale": "Descriptive of statutory exceptions."
+    },
+    {
+      "doc": "gov.uk-maximum-weekly-working-hours",
+      "index": 4,
+      "verdict": "false_positive",
+      "rationale": "Genre: statutory page."
+    },
+    {
+      "doc": "gov.uk-national-minimum-wage-rates",
+      "index": 0,
+      "verdict": "false_positive",
+      "rationale": "Statutory age thresholds."
+    },
+    {
+      "doc": "gov.uk-national-minimum-wage-rates",
+      "index": 1,
+      "verdict": "false_positive",
+      "rationale": "Scheduled-change rule (1 April) is precise, not vague."
+    },
+    {
+      "doc": "gov.uk-national-minimum-wage-rates",
+      "index": 2,
+      "verdict": "false_positive",
+      "rationale": "Statutory apprentice-rate criteria."
+    },
+    {
+      "doc": "gov.uk-national-minimum-wage-rates",
+      "index": 3,
+      "verdict": "false_positive",
+      "rationale": "Statutory criteria."
+    },
+    {
+      "doc": "gov.uk-night-working-hours",
+      "index": 0,
+      "verdict": "false_positive",
+      "rationale": "Statutory definition (3 hours)."
+    },
+    {
+      "doc": "gov.uk-night-working-hours",
+      "index": 1,
+      "verdict": "false_positive",
+      "rationale": "Statutory period definition (7 hours incl. midnight-5am)."
+    },
+    {
+      "doc": "gov.uk-night-working-hours",
+      "index": 2,
+      "verdict": "false_positive",
+      "rationale": "Genre: statutory page."
+    },
+    {
+      "doc": "gov.uk-night-working-hours",
+      "index": 3,
+      "verdict": "false_positive",
+      "rationale": "Statutory writing requirement; remedy stated elsewhere on the page."
+    },
+    {
+      "doc": "gov.uk-night-working-hours",
+      "index": 4,
+      "verdict": "false_positive",
+      "rationale": "Statutory limit (8-hour average)."
+    },
+    {
+      "doc": "gov.uk-night-working-hours",
+      "index": 5,
+      "verdict": "false_positive",
+      "rationale": "Statutory averaging convention (17 weeks, up to 52 by agreement)."
+    },
+    {
+      "doc": "gov.uk-night-working-hours",
+      "index": 6,
+      "verdict": "false_positive",
+      "rationale": "Genre: statutory page."
+    },
+    {
+      "doc": "gov.uk-night-working-hours",
+      "index": 7,
+      "verdict": "false_positive",
+      "rationale": "Variation requires written agreement; the criteria leg is present in the statutory text."
+    },
+    {
+      "doc": "gov.uk-night-working-hours",
+      "index": 8,
+      "verdict": "false_positive",
+      "rationale": "Genre: statutory page."
+    },
+    {
+      "doc": "gov.uk-night-working-hours",
+      "index": 9,
+      "verdict": "false_positive",
+      "rationale": "Statutory special-hazards limit."
+    },
+    {
+      "doc": "gov.uk-night-working-hours",
+      "index": 10,
+      "verdict": "false_positive",
+      "rationale": "Statutory risk-assessment duty; enforcement via HSE/tribunal."
+    },
+    {
+      "doc": "gov.uk-night-working-hours",
+      "index": 11,
+      "verdict": "false_positive",
+      "rationale": "Statutory record-keeping period (2 years)."
+    },
+    {
+      "doc": "gov.uk-night-working-hours",
+      "index": 12,
+      "verdict": "false_positive",
+      "rationale": "Genre: statutory page."
+    },
+    {
+      "doc": "gov.uk-night-working-hours",
+      "index": 13,
+      "verdict": "false_positive",
+      "rationale": "Genre: statutory page."
+    },
+    {
+      "doc": "gov.uk-part-time-worker-rights",
+      "index": 0,
+      "verdict": "false_positive",
+      "rationale": "Descriptive of the statutory definition."
+    },
+    {
+      "doc": "gov.uk-part-time-worker-rights",
+      "index": 1,
+      "verdict": "false_positive",
+      "rationale": "Worked statutory example (pro-rata bonus)."
+    },
+    {
+      "doc": "gov.uk-part-time-worker-rights",
+      "index": 2,
+      "verdict": "false_positive",
+      "rationale": "`may` constrained by the statutory objective-justification test stated in the same passage."
+    },
+    {
+      "doc": "gov.uk-part-time-worker-rights",
+      "index": 3,
+      "verdict": "false_positive",
+      "rationale": "The evidential burden IS the enforcement mechanism, stated here."
+    },
+    {
+      "doc": "gov.uk-part-time-worker-rights",
+      "index": 4,
+      "verdict": "false_positive",
+      "rationale": "Statutory deadline (21 days), precisely stated."
+    },
+    {
+      "doc": "gov.uk-part-time-worker-rights",
+      "index": 5,
+      "verdict": "false_positive",
+      "rationale": "Genre: statutory page."
+    },
+    {
+      "doc": "gov.uk-paternity-pay-leave",
+      "index": 0,
+      "verdict": "false_positive",
+      "rationale": "Statutory entitlement description."
+    },
+    {
+      "doc": "gov.uk-paternity-pay-leave",
+      "index": 1,
+      "verdict": "false_positive",
+      "rationale": "Statutory rights list (pay rises, holiday accrual, return to work)."
+    },
+    {
+      "doc": "gov.uk-shared-parental-leave-and-pay",
+      "index": 0,
+      "verdict": "false_positive",
+      "rationale": "Statutory entitlement (50/37 weeks)."
+    },
+    {
+      "doc": "gov.uk-shared-parental-leave-and-pay",
+      "index": 1,
+      "verdict": "false_positive",
+      "rationale": "Statutory eligibility criteria."
+    },
+    {
+      "doc": "gov.uk-statutory-sick-pay",
+      "index": 0,
+      "verdict": "false_positive",
+      "rationale": "Statutory rate (123.25 pounds/week), precisely stated."
+    },
+    {
+      "doc": "gov.uk-statutory-sick-pay",
+      "index": 1,
+      "verdict": "false_positive",
+      "rationale": "Statutory duration (28 weeks)."
+    },
+    {
+      "doc": "gov.uk-time-off-for-dependants",
+      "index": 0,
+      "verdict": "false_positive",
+      "rationale": "ERA s.57A literally provides `reasonable` time off with no fixed amount; the page faithfully reports the statute. The enforcement instrument is the statute and tribunal."
+    },
+    {
+      "doc": "gov.uk-whistleblowing",
+      "index": 0,
+      "verdict": "false_positive",
+      "rationale": "Statutory public-interest test (PIDA); the page reports the law."
+    },
+    {
+      "doc": "gov.uk-whistleblowing",
+      "index": 1,
+      "verdict": "false_positive",
+      "rationale": "Statutory test explanation."
+    },
+    {
+      "doc": "python.org-psf-codeofconduct",
+      "index": 0,
+      "verdict": "false_positive",
+      "rationale": "Process description of the enforcement committee; `vague` flag lands on narrative, not on a duty."
+    },
+    {
+      "doc": "python.org-psf-codeofconduct",
+      "index": 1,
+      "verdict": "confirmed",
+      "rationale": "Mandatory provision (events MUST provide a CoC committee) with no stated consequence for events that fail to provide one - a genuine quadruple gap in the enforcement instrument."
+    },
+    {
+      "doc": "python.org-psf-codeofconduct",
+      "index": 2,
+      "verdict": "false_positive",
+      "rationale": "The duty is self-executing (publish contact info); the mechanism is the deliverable."
+    },
+    {
+      "doc": "python.org-psf-codeofconduct",
+      "index": 3,
+      "verdict": "false_positive",
+      "rationale": "Explicitly discretionary by design: `may (but is not required to)` - deliberate discretion, not a defect."
+    },
+    {
+      "doc": "python.org-psf-codeofconduct",
+      "index": 4,
+      "verdict": "false_positive",
+      "rationale": "Permission phrasing on moderator disagreement handling; deliberate design."
+    },
+    {
+      "doc": "python.org-psf-codeofconduct",
+      "index": 5,
+      "verdict": "false_positive",
+      "rationale": "Scope statement misread as an obligation; `applies to` defines coverage, not a duty."
+    }
   ]
 }

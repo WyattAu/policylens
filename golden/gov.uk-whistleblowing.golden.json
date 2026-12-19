@@ -2,7 +2,7 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.golden",
-  "updated_at": "2026-12-19T23:27:13Z",
+  "updated_at": "2026-12-19T23:39:45Z",
   "data": {
     "doc": "gov.uk-whistleblowing",
     "doc_type": "hr_policy",
@@ -12,16 +12,16 @@
         "quote": "The wrongdoing you disclose must be in the public interest.",
         "anchor": "s2",
         "severity": "low",
-        "verdict": "unverified",
-        "note": "Obligation without consequence: nothing in this section states what happens when the obligation is breached, and no owner, SLA, or audit mechanism is recorded, so nothing operationalizes enforcement."
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-19T23:39:45Z] Statutory public-interest test (PIDA); the page reports the law."
       },
       {
         "class": "missing_quadruple",
         "quote": "This means it must affect others, for example the general public.",
         "anchor": "s2",
         "severity": "low",
-        "verdict": "unverified",
-        "note": "Obligation without consequence: nothing in this section states what happens when the obligation is breached, and no owner, SLA, or audit mechanism is recorded, so nothing operationalizes enforcement."
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-19T23:39:45Z] Statutory test explanation."
       }
     ]
   }

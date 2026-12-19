@@ -2,7 +2,7 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.golden",
-  "updated_at": "2026-12-19T23:27:13Z",
+  "updated_at": "2026-12-19T23:39:45Z",
   "data": {
     "doc": "gov.uk-national-minimum-wage-rates",
     "doc_type": "hr_policy",
@@ -12,32 +12,32 @@
         "quote": "You must be at least:\n\nschool leaving age to get the National Minimum Wage\n\naged 21 to get the National Living Wage - the minimum wage will still apply for workers aged 20 and under",
         "anchor": "s2",
         "severity": "low",
-        "verdict": "unverified",
-        "note": "Obligation without consequence: nothing in this section states what happens when the obligation is breached, and no owner, SLA, or audit mechanism is recorded, so nothing operationalizes enforcement."
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-19T23:39:45Z] Statutory age thresholds."
       },
       {
         "class": "threshold_gaming",
         "quote": "The rates change on 1 April every year.",
         "anchor": "s3",
         "severity": "low",
-        "verdict": "unverified",
-        "note": "Boundary-condition exposure: a numeric threshold invites sitting exactly on the boundary, and calendar-dependent wording (business days, written notice) depends on an unstated timezone, holiday calendar, or medium."
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-19T23:39:45Z] Scheduled-change rule (1 April) is precise, not vague."
       },
       {
         "class": "threshold_gaming",
         "quote": "Apprentices are entitled to the apprentice rate if they’re either:\n\naged under 19\n\naged 19 or over and in the first year of their apprenticeship\n\nExample\n\nAn apprentice aged 21 in the first year of their apprenticeship is entitled to a minimum hourly rate of £8.",
         "anchor": "s4",
         "severity": "low",
-        "verdict": "unverified",
-        "note": "Boundary-condition exposure: a numeric threshold invites sitting exactly on the boundary, and calendar-dependent wording (business days, written notice) depends on an unstated timezone, holiday calendar, or medium."
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-19T23:39:45Z] Statutory apprentice-rate criteria."
       },
       {
         "class": "threshold_gaming",
         "quote": "Apprentices are entitled to the minimum wage for their age if they both:\n\nare aged 19 or over\n\nhave completed the first year of their apprenticeship\n\nExample\n\nAn apprentice aged 21 who has completed the first year of their apprenticeship is entitled to a minimum hourly rate of £12.71.",
         "anchor": "s4",
         "severity": "low",
-        "verdict": "unverified",
-        "note": "Boundary-condition exposure: a numeric threshold invites sitting exactly on the boundary, and calendar-dependent wording (business days, written notice) depends on an unstated timezone, holiday calendar, or medium."
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-19T23:39:45Z] Statutory criteria."
       }
     ]
   }

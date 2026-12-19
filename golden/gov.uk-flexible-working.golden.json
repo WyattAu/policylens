@@ -2,7 +2,7 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.golden",
-  "updated_at": "2026-12-19T23:27:13Z",
+  "updated_at": "2026-12-19T23:39:45Z",
   "data": {
     "doc": "gov.uk-flexible-working",
     "doc_type": "hr_policy",
@@ -12,32 +12,32 @@
         "quote": "Employers must deal with requests in a ‘reasonable manner’.",
         "anchor": "s3",
         "severity": "low",
-        "verdict": "unverified",
-        "note": "Enforcement depends on undefined judgment: the phrasing uses the vague qualifier(s) `reasonable`, so no breach is measurable and enforcement becomes discretionary in practice."
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-19T23:39:45Z] `reasonable manner` is the statutory standard (ERA s.80F); the page reports the law."
       },
       {
         "class": "vague_trigger",
         "quote": "Examples of handling requests in a reasonable manner include:\n\nassessing the advantages and disadvantages of the application\n\ndiscussing possible alternatives to the request\n\noffering an appeal process\n\nRead the Advisory, Conciliation and Arbitration Service (Acas) code of practice on flexible working requests.",
         "anchor": "s3",
         "severity": "low",
-        "verdict": "unverified",
-        "note": "Enforcement depends on undefined judgment: the phrasing uses the vague qualifier(s) `reasonable`, so no breach is measurable and enforcement becomes discretionary in practice."
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-19T23:39:45Z] Statutory examples of the legal standard."
       },
       {
         "class": "vague_trigger",
         "quote": "If an employer does not handle a request in a reasonable manner, the employee can take them to an employment tribunal.",
         "anchor": "s3",
         "severity": "low",
-        "verdict": "unverified",
-        "note": "Enforcement depends on undefined judgment: the phrasing uses the vague qualifier(s) `reasonable`, so no breach is measurable and enforcement becomes discretionary in practice."
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-19T23:39:45Z] The tribunal route (the consequence) is stated in this very sentence."
       },
       {
         "class": "missing_quadruple",
         "quote": "Employers must deal with requests in a ‘reasonable manner’.",
         "anchor": "s3",
         "severity": "low",
-        "verdict": "unverified",
-        "note": "Obligation without consequence: nothing in this section states what happens when the obligation is breached, and no owner, SLA, or audit mechanism is recorded, so nothing operationalizes enforcement."
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-19T23:39:45Z] Same statutory-standard argument as #0."
       }
     ]
   }

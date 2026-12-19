@@ -2,7 +2,7 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.golden",
-  "updated_at": "2026-12-19T23:27:13Z",
+  "updated_at": "2026-12-19T23:39:45Z",
   "data": {
     "doc": "gov.uk-time-off-for-dependants",
     "doc_type": "hr_policy",
@@ -12,8 +12,8 @@
         "quote": "You’re allowed a reasonable amount of time off to deal with the emergency, but there’s no set amount of time as it depends on the situation.",
         "anchor": "s3",
         "severity": "low",
-        "verdict": "unverified",
-        "note": "Enforcement depends on undefined judgment: the phrasing uses the vague qualifier(s) `reasonable`, so no breach is measurable and enforcement becomes discretionary in practice."
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-19T23:39:45Z] ERA s.57A literally provides `reasonable` time off with no fixed amount; the page faithfully reports the statute. The enforcement instrument is the statute and tribunal."
       }
     ]
   }

@@ -2,7 +2,7 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.golden",
-  "updated_at": "2026-12-19T23:27:13Z",
+  "updated_at": "2026-12-19T23:39:45Z",
   "data": {
     "doc": "gov.uk-dismissal",
     "doc_type": "hr_policy",
@@ -12,8 +12,8 @@
         "quote": "Their decision to dismiss you must also be one that a reasonable employer could make in the same circumstances.",
         "anchor": "s2",
         "severity": "low",
-        "verdict": "unverified",
-        "note": "Enforcement depends on undefined judgment: the phrasing uses the vague qualifier(s) `reasonable`, so no breach is measurable and enforcement becomes discretionary in practice."
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-19T23:39:45Z] `reasonable employer` is the statutory legal standard, faithfully reported; the enforcement instrument is the statute and tribunal, not this page."
       }
     ]
   }
