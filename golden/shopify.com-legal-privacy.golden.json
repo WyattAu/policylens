@@ -1,0 +1,140 @@
+{
+  "fmt": "estate.data",
+  "ver": 1,
+  "kind": "policylens.golden",
+  "updated_at": "2026-12-20T04:07:30Z",
+  "data": {
+    "doc": "shopify.com-legal-privacy",
+    "doc_type": "privacy_notice",
+    "findings": [
+      {
+        "class": "vague_trigger",
+        "quote": "If any changes are significant, we will let you know (for example, through the Shopify admin or by email).",
+        "anchor": "s2",
+        "severity": "low",
+        "verdict": "confirmed",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Change-materiality criterion undefined - the measured quiet-change pattern."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "If we change our privacy practices, we may update this Privacy Policy.",
+        "anchor": "s2",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Shopify): duties carry stated mechanisms (advance notice, refusal to share); enforcement is external. Permission or descriptive phrasing - intended."
+      },
+      {
+        "class": "missing_quadruple",
+        "quote": "Capitalized terms used but not defined in this Privacy Policy shall have the same meaning given to them in the applicable terms of service.",
+        "anchor": "s2",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Shopify): duties carry stated mechanisms (advance notice, refusal to share); enforcement is external. Consequence mechanism lives elsewhere in the document or in the governing law."
+      },
+      {
+        "class": "missing_quadruple",
+        "quote": "If a third party requests your Personal Data, we will refuse to share it unless you give us permission or we are legally required.",
+        "anchor": "s5",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Shopify): duties carry stated mechanisms (advance notice, refusal to share); enforcement is external. Consequence mechanism lives elsewhere in the document or in the governing law."
+      },
+      {
+        "class": "missing_quadruple",
+        "quote": "When we are legally required to share your Personal Data, we will tell you in advance, unless we are legally forbidden.",
+        "anchor": "s5",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Shopify): duties carry stated mechanisms (advance notice, refusal to share); enforcement is external. Consequence mechanism lives elsewhere in the document or in the governing law."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "For example, we rely on:\n\nperformance of a contract to use your name and contact information to provide you with our services including to set up your account and contact you about issues with the platform\n\nlegitimate interest to use information about how you access Shopify websites to prevent fraud, provide reporting and analytics, and improve our services\n\ncompliance with a legal obligation to use copies of government-issued identification that you provide us to comply with different laws such as \"know your customer\", anti-money laundering or anti-terrorism laws\n\nconsent to use your name and email address to send you marketing messages (where no other legal basis is available or appropriate)",
+        "anchor": "s7",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Shopify): duties carry stated mechanisms (advance notice, refusal to share); enforcement is external. Qualifier attaches to a permission or description, not to an enforcement duty."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "We may require you to provide additional documentation to verify your identity and may use third parties to assist us with this process.",
+        "anchor": "s8",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Shopify): duties carry stated mechanisms (advance notice, refusal to share); enforcement is external. Permission or descriptive phrasing - intended."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "Where Shopify transfers your Personal Data to any third parties (for example, when we send this information to our Subprocessors), such transfers are protected by contractual commitments in the form of Standard Contractual Clauses where appropriate.",
+        "anchor": "s9",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Shopify): duties carry stated mechanisms (advance notice, refusal to share); enforcement is external. Qualifier attaches to a permission or description, not to an enforcement duty."
+      },
+      {
+        "class": "missing_quadruple",
+        "quote": "Finally, while we do what we can to protect your information, we may at times be legally required to disclose your Personal Data (for example, if we receive a valid court order).",
+        "anchor": "s9",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Shopify): duties carry stated mechanisms (advance notice, refusal to share); enforcement is external. Consequence mechanism lives elsewhere in the document or in the governing law."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "To determine the appropriate retention period, we consider the amount, nature and sensitivity of your Personal Data, the potential risk of harm from unauthorized use or disclosure of your Personal Data, the purposes for which we process your Personal Data and whether we can achieve those purposes through other means and the applicable legal requirements.",
+        "anchor": "s10",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Shopify): duties carry stated mechanisms (advance notice, refusal to share); enforcement is external. Qualifier attaches to a permission or description, not to an enforcement duty."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "When we use machine learning, we either: (1) still have a human being involved in the process (and so are not fully automated); or (2) use machine learning in ways that don't have legal or similarly significant effects (for example, reordering how apps might appear when you visit the app store).",
+        "anchor": "s11",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Shopify): duties carry stated mechanisms (advance notice, refusal to share); enforcement is external. Qualifier attaches to a permission or description, not to an enforcement duty."
+      },
+      {
+        "class": "threshold_gaming",
+        "quote": "Here is a summary of the categories of Personal Data we may have collected about you over the past 12 months and with whom we may have disclosed that information to, depending on how you use Shopify.",
+        "anchor": "s16",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Shopify): duties carry stated mechanisms (advance notice, refusal to share); enforcement is external. Precise figure stated by design."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "Categories of Personal Data collected\nRecipients of Personal Data\n\nIdentifiers, including name, email address, mailing address, phone number;\n\nPersonal Data categories listed in the California Customer Records statute, including name, mailing and billing address, phone number, credit or debit card information;\n\nCommercial information, including products you purchase, place in your shopping cart, favorite or review (if you are a consumer) and information you provide us about you and your business (if you are a merchant);\n\nPhotos and videos, which may include face imagery, if you choose to provide them.",
+        "anchor": "s16",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Shopify): duties carry stated mechanisms (advance notice, refusal to share); enforcement is external. Permission or descriptive phrasing - intended."
+      },
+      {
+        "class": "missing_quadruple",
+        "quote": "To provide our apps and services to you, we must process information about you, including Personal Data.",
+        "anchor": "s16",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Shopify): duties carry stated mechanisms (advance notice, refusal to share); enforcement is external. Consequence mechanism lives elsewhere in the document or in the governing law."
+      },
+      {
+        "class": "missing_quadruple",
+        "quote": "Internet or other electronic network activity information, including information regarding the device and browser you use, network connection, IP address, and how you browse through our apps and sites;\n\nGeolocation data, including your mailing and billing address;\n\nInferences, or information derived from other Personal Data about you, which could include your preferences, interests, and other information used to personalize your experience;\n\nOther information you provide; and\n\nSensitive Personal Data, which may include:\n\nGovernment-issued identifiers, including social security, driver's license, state identification card, or passport number;\n\nYour account access credentials (such as account log-in, financial account, debit or credit card number in combination with any required security access code, password, or credentials allowing access to an account);\n\nYour device's precise location (if you are a Shop user, but only when you allow Shop to access this information);\n\nInformation you voluntarily disclose that may reveal certain characteristics about you such as your racial or ethnic origin or sexual orientation\n\nThe contents of email messages in the email inboxes that you connect to your Shop account, and information from email messages you transfer to the app to be included in your order history (if you use Shop).",
+        "anchor": "s16",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Shopify): duties carry stated mechanisms (advance notice, refusal to share); enforcement is external. Consequence mechanism lives elsewhere in the document or in the governing law."
+      },
+      {
+        "class": "missing_quadruple",
+        "quote": "For categories of sensitive Personal Data that we collect, we only use or disclose such information either with your specific consent when required, or as otherwise permitted by law.",
+        "anchor": "s17",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Shopify): duties carry stated mechanisms (advance notice, refusal to share); enforcement is external. Consequence mechanism lives elsewhere in the document or in the governing law."
+      }
+    ]
+  }
+}

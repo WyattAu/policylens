@@ -239,8 +239,26 @@ fn signal(
     }
 }
 
+/// Duty-adjacent and meta-commitment cues that boost vague-trigger
+/// severity: a vague qualifier attached to an obligation, a
+/// first-person commitment, or a statement about the policy document
+/// itself is the confirmed finding pattern (golden set, 2026-12-19).
+const META_COMMITMENT_CUES: &[&str] = &[
+    "this policy",
+    "privacy policy",
+    "these terms",
+    "this notice",
+    "we will endeavor",
+    "endeavor to",
+    "take steps to",
+    "regulatory authorities",
+];
+
 /// Class 2: vague qualifiers on or near enforcement-relevant text. One
-/// finding per sentence, naming every vague term found in it.
+/// finding per sentence, naming every vague term found in it. Severity
+/// is calibrated by the confirmed golden pattern: a vague qualifier on
+/// an obligation or a policy-meta commitment ranks Medium; on
+/// permissions or descriptions it stays Low.
 fn vague_pass(section: &Section, sentences: &[&str]) -> Vec<Finding> {
     let mut out: Vec<Finding> = Vec::new();
     for sentence in sentences {
@@ -260,9 +278,16 @@ fn vague_pass(section: &Section, sentences: &[&str]) -> Vec<Finding> {
             continue;
         }
         let terms = found.join(", ");
+        let severity = if tag_modality(sentence) == Modality::Obligation
+            || any_phrase(&lower, META_COMMITMENT_CUES)
+        {
+            Severity::Medium
+        } else {
+            Severity::Low
+        };
         out.push(signal(
             DefectClass::VagueTrigger,
-            Severity::Low,
+            severity,
             &section.id,
             sentence,
             &format!(

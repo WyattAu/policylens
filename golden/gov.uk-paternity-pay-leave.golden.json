@@ -2,7 +2,7 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.golden",
-  "updated_at": "2026-12-20T02:04:43Z",
+  "updated_at": "2026-12-20T04:07:30Z",
   "data": {
     "doc": "gov.uk-paternity-pay-leave",
     "doc_type": "reference_material",
@@ -13,7 +13,7 @@
         "anchor": "s2",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Statutory entitlement description."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Statutory entitlement description."
       },
       {
         "class": "threshold_gaming",
@@ -21,7 +21,7 @@
         "anchor": "s3",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Statutory rights list (pay rises, holiday accrual, return to work)."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Statutory rights list (pay rises, holiday accrual, return to work)."
       }
     ]
   }

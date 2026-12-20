@@ -2,7 +2,7 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.golden",
-  "updated_at": "2026-12-20T02:04:43Z",
+  "updated_at": "2026-12-20T04:07:30Z",
   "data": {
     "doc": "gov.uk-employment-status",
     "doc_type": "reference_material",
@@ -13,7 +13,7 @@
         "anchor": "s2",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Contact-block extraction artifact (phone numbers and opening hours matched the digits-plus-hours pattern); extraction noise, not policy text."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Contact-block extraction artifact (phone numbers and opening hours matched the digits-plus-hours pattern); extraction noise, not policy text."
       }
     ]
   }

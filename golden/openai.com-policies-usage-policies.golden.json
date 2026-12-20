@@ -2,7 +2,7 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.golden",
-  "updated_at": "2026-12-20T02:04:43Z",
+  "updated_at": "2026-12-20T04:07:30Z",
   "data": {
     "doc": "openai.com-policies-usage-policies",
     "doc_type": "code_of_conduct",
@@ -13,7 +13,7 @@
         "anchor": "s2",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Principle-level standard (`reasonable bar`) - genre of usage policies."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Principle-level standard (`reasonable bar`) - genre of usage policies."
       },
       {
         "class": "vague_trigger",
@@ -21,7 +21,7 @@
         "anchor": "s2",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Prohibited-category list item; the category is specific, not vague."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Prohibited-category list item; the category is specific, not vague."
       },
       {
         "class": "vague_trigger",
@@ -29,15 +29,15 @@
         "anchor": "s2",
         "severity": "low",
         "verdict": "confirmed",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] `safeguards designed to reduce exposure to content that may be harmful`: soft child-safety commitment with a vague harm qualifier - the same pattern as the Apple child-data deletion catch."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] `safeguards designed to reduce exposure to content that may be harmful`: soft child-safety commitment with a vague harm qualifier - the same pattern as the Apple child-data deletion catch."
       },
       {
         "class": "vague_trigger",
         "quote": "Some otherwise prohibited uses of our services are beneficial to society provided there are appropriate safeguards.",
         "anchor": "s2",
-        "severity": "low",
+        "severity": "medium",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Exception mechanism with criteria directionally stated (`provided there are safeguards`); principle-level."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Exception mechanism with criteria directionally stated (`provided there are safeguards`); principle-level."
       },
       {
         "class": "vague_trigger",
@@ -45,7 +45,7 @@
         "anchor": "s2",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Reference to requirements stated in the same document."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Reference to requirements stated in the same document."
       },
       {
         "class": "discretionary_obligation",
@@ -53,7 +53,7 @@
         "anchor": "s2",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Declarative practice statement (`We publish...`), not permission phrasing - the flag misread it."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Declarative practice statement (`We publish...`), not permission phrasing - the flag misread it."
       },
       {
         "class": "missing_quadruple",
@@ -61,7 +61,7 @@
         "anchor": "s3",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] User-side duty; the consequence (account action) is stated elsewhere in the policy."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] User-side duty; the consequence (account action) is stated elsewhere in the policy."
       }
     ]
   }

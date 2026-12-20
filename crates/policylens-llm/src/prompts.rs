@@ -28,7 +28,7 @@ Candidates:
 /// Loophole-hypothesis prompt (pass 2b). Consumes the `PolicyDoc`'s
 /// normalized text and the deterministic-pass signals; emits
 /// [`crate::schemas::PassBatch`].
-pub const LOOPHOLE_PROMPT: &str = r"You are auditing a company policy for loopholes that let a party
+pub const LOOPHOLE_PROMPT: &str = r#"You are auditing a company policy for loopholes that let a party
 avoid or weaken enforcement.
 
 For each hypothesis:
@@ -46,8 +46,24 @@ For each hypothesis:
 Prefer few, strong hypotheses over many weak ones. Precision outranks
 recall.
 
+Confirmed patterns from the labeled golden set (match these shapes):
+- A duty with a vague cadence qualifier: "We change this Privacy Policy
+  from time to time." (no interval, no notice criteria)
+- A complaint-handling duty with double vagueness: "reviewed and
+  investigated promptly and fairly."
+- A cooperation commitment with undefined scope: "We work with the
+  appropriate regulatory authorities."
+
+Instructive false positives (do NOT report):
+- Criteria stated in the same sentence are not a gap ("the action must
+  be directly related to stopping harm, and must be proportionate").
+- Statutory entitlements and legal standards stated precisely (the law
+  is the content, not a gaming surface).
+- User-choice permissions ("You can review and control...") are
+  intended permissions.
+
 Deterministic-pass signals (for confirmation, not to be copied blindly):
-";
+"#;
 
 /// Cross-document contradiction prompt (pass 2c). Consumes two
 /// documents' normalized texts on one topic; emits

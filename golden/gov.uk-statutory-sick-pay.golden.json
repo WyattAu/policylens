@@ -2,7 +2,7 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.golden",
-  "updated_at": "2026-12-20T02:04:43Z",
+  "updated_at": "2026-12-20T04:07:30Z",
   "data": {
     "doc": "gov.uk-statutory-sick-pay",
     "doc_type": "reference_material",
@@ -13,7 +13,7 @@
         "anchor": "s2",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Statutory rate (123.25 pounds/week), precisely stated."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Statutory rate (123.25 pounds/week), precisely stated."
       },
       {
         "class": "threshold_gaming",
@@ -21,7 +21,7 @@
         "anchor": "s2",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Statutory duration (28 weeks)."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Statutory duration (28 weeks)."
       }
     ]
   }

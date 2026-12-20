@@ -2,7 +2,7 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.golden",
-  "updated_at": "2026-12-20T02:04:43Z",
+  "updated_at": "2026-12-20T04:07:30Z",
   "data": {
     "doc": "apple.com-legal-privacy-en-ww",
     "doc_type": "privacy_notice",
@@ -13,7 +13,7 @@
         "anchor": "s4",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Privacy-notice genre: user-side duty; obligations are enforced by the ICO under UK GDPR, not by consequences in this notice."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre: user-side duty; obligations are enforced by the ICO under UK GDPR, not by consequences in this notice."
       },
       {
         "class": "missing_quadruple",
@@ -21,7 +21,7 @@
         "anchor": "s4",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Descriptive limitation, not an obligation."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Descriptive limitation, not an obligation."
       },
       {
         "class": "discretionary_obligation",
@@ -29,7 +29,7 @@
         "anchor": "s5",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] `may` grants Apple a permission; the intended reading is permission, not a duty phrased as an option."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] `may` grants Apple a permission; the intended reading is permission, not a duty phrased as an option."
       },
       {
         "class": "discretionary_obligation",
@@ -37,7 +37,7 @@
         "anchor": "s5",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Consequence statement, not a duty-as-option."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Consequence statement, not a duty-as-option."
       },
       {
         "class": "missing_quadruple",
@@ -45,7 +45,7 @@
         "anchor": "s5",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Genre: process description; enforcement lives with the ICO."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Genre: process description; enforcement lives with the ICO."
       },
       {
         "class": "missing_quadruple",
@@ -53,7 +53,7 @@
         "anchor": "s5",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Genre: descriptive of collected categories."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Genre: descriptive of collected categories."
       },
       {
         "class": "discretionary_obligation",
@@ -61,7 +61,7 @@
         "anchor": "s6",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Permission (`may receive`), intended as permission."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Permission (`may receive`), intended as permission."
       },
       {
         "class": "discretionary_obligation",
@@ -69,7 +69,7 @@
         "anchor": "s6",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Permission (`may validate`), intended as permission."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Permission (`may validate`), intended as permission."
       },
       {
         "class": "vague_trigger",
@@ -77,7 +77,7 @@
         "anchor": "s7",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Vague qualifier attaches to Apple's permission, not to an enforcement duty."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Vague qualifier attaches to Apple's permission, not to an enforcement duty."
       },
       {
         "class": "missing_quadruple",
@@ -85,7 +85,7 @@
         "anchor": "s7",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Genre: processing-purpose description; no consequence mechanism belongs in a privacy notice."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Genre: processing-purpose description; no consequence mechanism belongs in a privacy notice."
       },
       {
         "class": "missing_quadruple",
@@ -93,7 +93,7 @@
         "anchor": "s7",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Genre: storage-limitation duty enforced by the ICO; no actionable gap in this document."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Genre: storage-limitation duty enforced by the ICO; no actionable gap in this document."
       },
       {
         "class": "missing_quadruple",
@@ -101,7 +101,7 @@
         "anchor": "s7",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Genre: process description."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Genre: process description."
       },
       {
         "class": "vague_trigger",
@@ -109,7 +109,7 @@
         "anchor": "s8",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Legal gateway described; vagueness belongs to the statute, not to this document."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Legal gateway described; vagueness belongs to the statute, not to this document."
       },
       {
         "class": "threshold_gaming",
@@ -117,7 +117,7 @@
         "anchor": "s8",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Precise reset rule, not a gamed threshold."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Precise reset rule, not a gamed threshold."
       },
       {
         "class": "discretionary_obligation",
@@ -125,7 +125,7 @@
         "anchor": "s8",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Permission (`may partner`)."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Permission (`may partner`)."
       },
       {
         "class": "discretionary_obligation",
@@ -133,7 +133,7 @@
         "anchor": "s8",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Permission (`may be used`)."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Permission (`may be used`)."
       },
       {
         "class": "missing_quadruple",
@@ -141,7 +141,7 @@
         "anchor": "s8",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Service-provider obligations are enforced via the data-processing agreement, an external instrument."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Service-provider obligations are enforced via the data-processing agreement, an external instrument."
       },
       {
         "class": "missing_quadruple",
@@ -149,7 +149,7 @@
         "anchor": "s8",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Same DPA enforcement argument."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Same DPA enforcement argument."
       },
       {
         "class": "vague_trigger",
@@ -157,7 +157,7 @@
         "anchor": "s10",
         "severity": "low",
         "verdict": "confirmed",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Vague timing trigger (`as soon as`) on a deletion duty for children's data - a genuine soft commitment even by privacy-notice standards; ICO guidance expects prompt deletion."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Vague timing trigger (`as soon as`) on a deletion duty for children's data - a genuine soft commitment even by privacy-notice standards; ICO guidance expects prompt deletion."
       },
       {
         "class": "missing_quadruple",
@@ -165,7 +165,7 @@
         "anchor": "s10",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Genre: process description."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Genre: process description."
       },
       {
         "class": "missing_quadruple",
@@ -173,7 +173,7 @@
         "anchor": "s10",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Genre: process description."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Genre: process description."
       },
       {
         "class": "missing_quadruple",
@@ -181,7 +181,7 @@
         "anchor": "s10",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Genre: process description; consent mechanics enforced by the ICO."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Genre: process description; consent mechanics enforced by the ICO."
       },
       {
         "class": "missing_quadruple",
@@ -189,7 +189,7 @@
         "anchor": "s10",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Genre: institutional process description."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Genre: institutional process description."
       },
       {
         "class": "discretionary_obligation",
@@ -197,7 +197,7 @@
         "anchor": "s11",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Permission (`may remember`)."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Permission (`may remember`)."
       },
       {
         "class": "missing_quadruple",
@@ -205,7 +205,7 @@
         "anchor": "s11",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Genre: descriptive."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Genre: descriptive."
       },
       {
         "class": "discretionary_obligation",
@@ -213,15 +213,15 @@
         "anchor": "s12",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Compliance commitment enforced by external law; the notice states it, the law enforces it."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Compliance commitment enforced by external law; the notice states it, the law enforces it."
       },
       {
         "class": "vague_trigger",
         "quote": "Where your complaint indicates an improvement could be made in our handling of privacy issues, we will take steps to make such an update at the next reasonable opportunity.",
         "anchor": "s14",
-        "severity": "low",
+        "severity": "medium",
         "verdict": "confirmed",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] `will take steps` on the complaint-handling duty: soft commitment with no measurable action, the closest thing to an enforcement commitment in the notice."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] `will take steps` on the complaint-handling duty: soft commitment with no measurable action, the closest thing to an enforcement commitment in the notice."
       },
       {
         "class": "discretionary_obligation",
@@ -229,7 +229,7 @@
         "anchor": "s14",
         "severity": "low",
         "verdict": "confirmed",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] `will endeavor` on the information-provision duty: soft-commitment language on a duty."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] `will endeavor` on the information-provision duty: soft-commitment language on a duty."
       }
     ]
   }

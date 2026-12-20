@@ -2,7 +2,7 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.golden",
-  "updated_at": "2026-12-20T02:04:43Z",
+  "updated_at": "2026-12-20T04:07:30Z",
   "data": {
     "doc": "llvm.org-docs-codeofconduct.html",
     "doc_type": "code_of_conduct",
@@ -13,7 +13,7 @@
         "anchor": "s3",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] LLVM CoC handles the flagged vagueness in the adjacent sentence (agency guidance) or states governance minimums precisely; reporting rights are intended permissions."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] LLVM CoC handles the flagged vagueness in the adjacent sentence (agency guidance) or states governance minimums precisely; reporting rights are intended permissions."
       },
       {
         "class": "vague_trigger",
@@ -21,7 +21,7 @@
         "anchor": "s3",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] LLVM CoC handles the flagged vagueness in the adjacent sentence (agency guidance) or states governance minimums precisely; reporting rights are intended permissions."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] LLVM CoC handles the flagged vagueness in the adjacent sentence (agency guidance) or states governance minimums precisely; reporting rights are intended permissions."
       },
       {
         "class": "discretionary_obligation",
@@ -29,7 +29,7 @@
         "anchor": "s3",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] LLVM CoC handles the flagged vagueness in the adjacent sentence (agency guidance) or states governance minimums precisely; reporting rights are intended permissions."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] LLVM CoC handles the flagged vagueness in the adjacent sentence (agency guidance) or states governance minimums precisely; reporting rights are intended permissions."
       },
       {
         "class": "threshold_gaming",
@@ -37,7 +37,7 @@
         "anchor": "s5",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] LLVM CoC handles the flagged vagueness in the adjacent sentence (agency guidance) or states governance minimums precisely; reporting rights are intended permissions."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] LLVM CoC handles the flagged vagueness in the adjacent sentence (agency guidance) or states governance minimums precisely; reporting rights are intended permissions."
       }
     ]
   }

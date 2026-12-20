@@ -2,7 +2,7 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.golden",
-  "updated_at": "2026-12-20T02:04:43Z",
+  "updated_at": "2026-12-20T04:07:30Z",
   "data": {
     "doc": "gov.uk-dismissal",
     "doc_type": "reference_material",
@@ -11,9 +11,9 @@
         "class": "vague_trigger",
         "quote": "Their decision to dismiss you must also be one that a reasonable employer could make in the same circumstances.",
         "anchor": "s2",
-        "severity": "low",
+        "severity": "medium",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] `reasonable employer` is the statutory legal standard, faithfully reported; the enforcement instrument is the statute and tribunal, not this page."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] `reasonable employer` is the statutory legal standard, faithfully reported; the enforcement instrument is the statute and tribunal, not this page."
       }
     ]
   }

@@ -1028,6 +1028,1122 @@
       "index": 45,
       "verdict": "false_positive",
       "rationale": "Descriptive of ad measurement."
+    },
+    {
+      "doc": "cloudflare.com-privacypolicy",
+      "index": 0,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Cloudflare): permissions and process descriptions are intended; enforcement is external. Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "cloudflare.com-privacypolicy",
+      "index": 1,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Cloudflare): permissions and process descriptions are intended; enforcement is external. Consequence mechanism lives elsewhere in the document or in the governing law."
+    },
+    {
+      "doc": "cloudflare.com-privacypolicy",
+      "index": 2,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Cloudflare): permissions and process descriptions are intended; enforcement is external. Precise figure stated by design."
+    },
+    {
+      "doc": "cloudflare.com-privacypolicy",
+      "index": 3,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Cloudflare): permissions and process descriptions are intended; enforcement is external. Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "cloudflare.com-privacypolicy",
+      "index": 4,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Cloudflare): permissions and process descriptions are intended; enforcement is external. Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "cloudflare.com-privacypolicy",
+      "index": 5,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Cloudflare): permissions and process descriptions are intended; enforcement is external. Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "cloudflare.com-privacypolicy",
+      "index": 6,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Cloudflare): permissions and process descriptions are intended; enforcement is external. Consequence mechanism lives elsewhere in the document or in the governing law."
+    },
+    {
+      "doc": "cloudflare.com-privacypolicy",
+      "index": 7,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Cloudflare): permissions and process descriptions are intended; enforcement is external. Consequence mechanism lives elsewhere in the document or in the governing law."
+    },
+    {
+      "doc": "cloudflare.com-privacypolicy",
+      "index": 8,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Cloudflare): permissions and process descriptions are intended; enforcement is external. Consequence mechanism lives elsewhere in the document or in the governing law."
+    },
+    {
+      "doc": "cloudflare.com-privacypolicy",
+      "index": 9,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Cloudflare): permissions and process descriptions are intended; enforcement is external. Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "cloudflare.com-privacypolicy",
+      "index": 10,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Cloudflare): permissions and process descriptions are intended; enforcement is external. Consequence mechanism lives elsewhere in the document or in the governing law."
+    },
+    {
+      "doc": "cloudflare.com-privacypolicy",
+      "index": 11,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Cloudflare): permissions and process descriptions are intended; enforcement is external. Qualifier attaches to a permission or description, not to an enforcement duty."
+    },
+    {
+      "doc": "cloudflare.com-privacypolicy",
+      "index": 12,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Cloudflare): permissions and process descriptions are intended; enforcement is external. Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "cloudflare.com-privacypolicy",
+      "index": 13,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Cloudflare): permissions and process descriptions are intended; enforcement is external. Qualifier attaches to a permission or description, not to an enforcement duty."
+    },
+    {
+      "doc": "cloudflare.com-privacypolicy",
+      "index": 14,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Cloudflare): permissions and process descriptions are intended; enforcement is external. Qualifier attaches to a permission or description, not to an enforcement duty."
+    },
+    {
+      "doc": "cloudflare.com-privacypolicy",
+      "index": 15,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Cloudflare): permissions and process descriptions are intended; enforcement is external. Qualifier attaches to a permission or description, not to an enforcement duty."
+    },
+    {
+      "doc": "cloudflare.com-privacypolicy",
+      "index": 16,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Cloudflare): permissions and process descriptions are intended; enforcement is external. Precise figure stated by design."
+    },
+    {
+      "doc": "cloudflare.com-privacypolicy",
+      "index": 17,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Cloudflare): permissions and process descriptions are intended; enforcement is external. Consequence mechanism lives elsewhere in the document or in the governing law."
+    },
+    {
+      "doc": "cloudflare.com-privacypolicy",
+      "index": 18,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Cloudflare): permissions and process descriptions are intended; enforcement is external. Consequence mechanism lives elsewhere in the document or in the governing law."
+    },
+    {
+      "doc": "cloudflare.com-privacypolicy",
+      "index": 19,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Cloudflare): permissions and process descriptions are intended; enforcement is external. Consequence mechanism lives elsewhere in the document or in the governing law."
+    },
+    {
+      "doc": "cloudflare.com-privacypolicy",
+      "index": 20,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Cloudflare): permissions and process descriptions are intended; enforcement is external. Precise figure stated by design."
+    },
+    {
+      "doc": "cloudflare.com-privacypolicy",
+      "index": 21,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Cloudflare): permissions and process descriptions are intended; enforcement is external. Precise figure stated by design."
+    },
+    {
+      "doc": "cloudflare.com-privacypolicy",
+      "index": 22,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Cloudflare): permissions and process descriptions are intended; enforcement is external. Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "cloudflare.com-privacypolicy",
+      "index": 23,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Cloudflare): permissions and process descriptions are intended; enforcement is external. Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "cloudflare.com-privacypolicy",
+      "index": 24,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Cloudflare): permissions and process descriptions are intended; enforcement is external. Consequence mechanism lives elsewhere in the document or in the governing law."
+    },
+    {
+      "doc": "cloudflare.com-privacypolicy",
+      "index": 25,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Cloudflare): permissions and process descriptions are intended; enforcement is external. Consequence mechanism lives elsewhere in the document or in the governing law."
+    },
+    {
+      "doc": "cloudflare.com-privacypolicy",
+      "index": 26,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Cloudflare): permissions and process descriptions are intended; enforcement is external. Consequence mechanism lives elsewhere in the document or in the governing law."
+    },
+    {
+      "doc": "cloudflare.com-privacypolicy",
+      "index": 27,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Cloudflare): permissions and process descriptions are intended; enforcement is external. Qualifier attaches to a permission or description, not to an enforcement duty."
+    },
+    {
+      "doc": "cloudflare.com-privacypolicy",
+      "index": 28,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Cloudflare): permissions and process descriptions are intended; enforcement is external. Qualifier attaches to a permission or description, not to an enforcement duty."
+    },
+    {
+      "doc": "cloudflare.com-privacypolicy",
+      "index": 29,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Cloudflare): permissions and process descriptions are intended; enforcement is external. Qualifier attaches to a permission or description, not to an enforcement duty."
+    },
+    {
+      "doc": "cloudflare.com-privacypolicy",
+      "index": 30,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Cloudflare): permissions and process descriptions are intended; enforcement is external. Qualifier attaches to a permission or description, not to an enforcement duty."
+    },
+    {
+      "doc": "cloudflare.com-privacypolicy",
+      "index": 31,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Cloudflare): permissions and process descriptions are intended; enforcement is external. Qualifier attaches to a permission or description, not to an enforcement duty."
+    },
+    {
+      "doc": "cloudflare.com-privacypolicy",
+      "index": 32,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Cloudflare): permissions and process descriptions are intended; enforcement is external. Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "cloudflare.com-privacypolicy",
+      "index": 33,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Cloudflare): permissions and process descriptions are intended; enforcement is external. Qualifier attaches to a permission or description, not to an enforcement duty."
+    },
+    {
+      "doc": "cloudflare.com-privacypolicy",
+      "index": 34,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Cloudflare): permissions and process descriptions are intended; enforcement is external. Qualifier attaches to a permission or description, not to an enforcement duty."
+    },
+    {
+      "doc": "cloudflare.com-privacypolicy",
+      "index": 35,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Cloudflare): permissions and process descriptions are intended; enforcement is external. Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "cloudflare.com-privacypolicy",
+      "index": 36,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Cloudflare): permissions and process descriptions are intended; enforcement is external. Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "cloudflare.com-privacypolicy",
+      "index": 37,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Cloudflare): permissions and process descriptions are intended; enforcement is external. "
+    },
+    {
+      "doc": "openai.com-policies-terms-of-use",
+      "index": 0,
+      "verdict": "false_positive",
+      "rationale": "Binding terms of use: age gates and eligibility criteria are precise; account consequences are stated in the enforcement section. Precise figure stated by design."
+    },
+    {
+      "doc": "openai.com-policies-terms-of-use",
+      "index": 1,
+      "verdict": "false_positive",
+      "rationale": "Binding terms of use: age gates and eligibility criteria are precise; account consequences are stated in the enforcement section. Consequence mechanism lives elsewhere in the document or in the governing law."
+    },
+    {
+      "doc": "openai.com-policies-terms-of-use",
+      "index": 2,
+      "verdict": "false_positive",
+      "rationale": "Binding terms of use: age gates and eligibility criteria are precise; account consequences are stated in the enforcement section. Consequence mechanism lives elsewhere in the document or in the governing law."
+    },
+    {
+      "doc": "openai.com-policies-terms-of-use",
+      "index": 3,
+      "verdict": "false_positive",
+      "rationale": "Binding terms of use: age gates and eligibility criteria are precise; account consequences are stated in the enforcement section. Consequence mechanism lives elsewhere in the document or in the governing law."
+    },
+    {
+      "doc": "openai.com-policies-terms-of-use",
+      "index": 4,
+      "verdict": "false_positive",
+      "rationale": "Binding terms of use: age gates and eligibility criteria are precise; account consequences are stated in the enforcement section. Consequence mechanism lives elsewhere in the document or in the governing law."
+    },
+    {
+      "doc": "openai.com-policies-terms-of-use",
+      "index": 5,
+      "verdict": "false_positive",
+      "rationale": "Binding terms of use: age gates and eligibility criteria are precise; account consequences are stated in the enforcement section. Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "openai.com-policies-terms-of-use",
+      "index": 6,
+      "verdict": "false_positive",
+      "rationale": "Binding terms of use: age gates and eligibility criteria are precise; account consequences are stated in the enforcement section. Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "openai.com-policies-terms-of-use",
+      "index": 7,
+      "verdict": "false_positive",
+      "rationale": "Binding terms of use: age gates and eligibility criteria are precise; account consequences are stated in the enforcement section. Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "openai.com-policies-terms-of-use",
+      "index": 8,
+      "verdict": "false_positive",
+      "rationale": "Binding terms of use: age gates and eligibility criteria are precise; account consequences are stated in the enforcement section. Consequence mechanism lives elsewhere in the document or in the governing law."
+    },
+    {
+      "doc": "openai.com-policies-terms-of-use",
+      "index": 9,
+      "verdict": "false_positive",
+      "rationale": "Binding terms of use: age gates and eligibility criteria are precise; account consequences are stated in the enforcement section. Consequence mechanism lives elsewhere in the document or in the governing law."
+    },
+    {
+      "doc": "openai.com-policies-terms-of-use",
+      "index": 10,
+      "verdict": "false_positive",
+      "rationale": "Binding terms of use: age gates and eligibility criteria are precise; account consequences are stated in the enforcement section. Consequence mechanism lives elsewhere in the document or in the governing law."
+    },
+    {
+      "doc": "openai.com-policies-terms-of-use",
+      "index": 11,
+      "verdict": "false_positive",
+      "rationale": "Binding terms of use: age gates and eligibility criteria are precise; account consequences are stated in the enforcement section. Qualifier attaches to a permission or description, not to an enforcement duty."
+    },
+    {
+      "doc": "openai.com-policies-terms-of-use",
+      "index": 12,
+      "verdict": "false_positive",
+      "rationale": "Binding terms of use: age gates and eligibility criteria are precise; account consequences are stated in the enforcement section. Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "openai.com-policies-terms-of-use",
+      "index": 13,
+      "verdict": "false_positive",
+      "rationale": "Binding terms of use: age gates and eligibility criteria are precise; account consequences are stated in the enforcement section. Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "openai.com-policies-terms-of-use",
+      "index": 14,
+      "verdict": "false_positive",
+      "rationale": "Binding terms of use: age gates and eligibility criteria are precise; account consequences are stated in the enforcement section. Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "openai.com-policies-terms-of-use",
+      "index": 15,
+      "verdict": "false_positive",
+      "rationale": "Binding terms of use: age gates and eligibility criteria are precise; account consequences are stated in the enforcement section. Qualifier attaches to a permission or description, not to an enforcement duty."
+    },
+    {
+      "doc": "openai.com-policies-terms-of-use",
+      "index": 16,
+      "verdict": "false_positive",
+      "rationale": "Binding terms of use: age gates and eligibility criteria are precise; account consequences are stated in the enforcement section. Precise figure stated by design."
+    },
+    {
+      "doc": "openai.com-policies-terms-of-use",
+      "index": 17,
+      "verdict": "false_positive",
+      "rationale": "Binding terms of use: age gates and eligibility criteria are precise; account consequences are stated in the enforcement section. Precise figure stated by design."
+    },
+    {
+      "doc": "openai.com-policies-terms-of-use",
+      "index": 18,
+      "verdict": "false_positive",
+      "rationale": "Binding terms of use: age gates and eligibility criteria are precise; account consequences are stated in the enforcement section. Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "openai.com-policies-terms-of-use",
+      "index": 19,
+      "verdict": "false_positive",
+      "rationale": "Binding terms of use: age gates and eligibility criteria are precise; account consequences are stated in the enforcement section. Qualifier attaches to a permission or description, not to an enforcement duty."
+    },
+    {
+      "doc": "openai.com-policies-terms-of-use",
+      "index": 20,
+      "verdict": "false_positive",
+      "rationale": "Binding terms of use: age gates and eligibility criteria are precise; account consequences are stated in the enforcement section. Precise figure stated by design."
+    },
+    {
+      "doc": "openai.com-policies-terms-of-use",
+      "index": 21,
+      "verdict": "false_positive",
+      "rationale": "Binding terms of use: age gates and eligibility criteria are precise; account consequences are stated in the enforcement section. Qualifier attaches to a permission or description, not to an enforcement duty."
+    },
+    {
+      "doc": "openai.com-policies-terms-of-use",
+      "index": 22,
+      "verdict": "false_positive",
+      "rationale": "Binding terms of use: age gates and eligibility criteria are precise; account consequences are stated in the enforcement section. Qualifier attaches to a permission or description, not to an enforcement duty."
+    },
+    {
+      "doc": "openai.com-policies-terms-of-use",
+      "index": 23,
+      "verdict": "false_positive",
+      "rationale": "Binding terms of use: age gates and eligibility criteria are precise; account consequences are stated in the enforcement section. Qualifier attaches to a permission or description, not to an enforcement duty."
+    },
+    {
+      "doc": "openai.com-policies-terms-of-use",
+      "index": 24,
+      "verdict": "false_positive",
+      "rationale": "Binding terms of use: age gates and eligibility criteria are precise; account consequences are stated in the enforcement section. Qualifier attaches to a permission or description, not to an enforcement duty."
+    },
+    {
+      "doc": "openai.com-policies-terms-of-use",
+      "index": 25,
+      "verdict": "false_positive",
+      "rationale": "Binding terms of use: age gates and eligibility criteria are precise; account consequences are stated in the enforcement section. Precise figure stated by design."
+    },
+    {
+      "doc": "openai.com-policies-terms-of-use",
+      "index": 26,
+      "verdict": "false_positive",
+      "rationale": "Binding terms of use: age gates and eligibility criteria are precise; account consequences are stated in the enforcement section. Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "openai.com-policies-terms-of-use",
+      "index": 27,
+      "verdict": "false_positive",
+      "rationale": "Binding terms of use: age gates and eligibility criteria are precise; account consequences are stated in the enforcement section. Precise figure stated by design."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 0,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Qualifier attaches to a permission or description, not to an enforcement duty."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 1,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 2,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 3,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Consequence mechanism lives elsewhere in the document or in the governing law."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 4,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Consequence mechanism lives elsewhere in the document or in the governing law."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 5,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Qualifier attaches to a permission or description, not to an enforcement duty."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 6,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Qualifier attaches to a permission or description, not to an enforcement duty."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 7,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Qualifier attaches to a permission or description, not to an enforcement duty."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 8,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Qualifier attaches to a permission or description, not to an enforcement duty."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 9,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Qualifier attaches to a permission or description, not to an enforcement duty."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 10,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Qualifier attaches to a permission or description, not to an enforcement duty."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 11,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 12,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 13,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 14,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 15,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 16,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 17,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Consequence mechanism lives elsewhere in the document or in the governing law."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 18,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Qualifier attaches to a permission or description, not to an enforcement duty."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 19,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Qualifier attaches to a permission or description, not to an enforcement duty."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 20,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 21,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Consequence mechanism lives elsewhere in the document or in the governing law."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 22,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Consequence mechanism lives elsewhere in the document or in the governing law."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 23,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 24,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 25,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 26,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 27,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Consequence mechanism lives elsewhere in the document or in the governing law."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 28,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Consequence mechanism lives elsewhere in the document or in the governing law."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 29,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Consequence mechanism lives elsewhere in the document or in the governing law."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 30,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Consequence mechanism lives elsewhere in the document or in the governing law."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 31,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Consequence mechanism lives elsewhere in the document or in the governing law."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 32,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Consequence mechanism lives elsewhere in the document or in the governing law."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 33,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Consequence mechanism lives elsewhere in the document or in the governing law."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 34,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Consequence mechanism lives elsewhere in the document or in the governing law."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 35,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Consequence mechanism lives elsewhere in the document or in the governing law."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 36,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Consequence mechanism lives elsewhere in the document or in the governing law."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 37,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Consequence mechanism lives elsewhere in the document or in the governing law."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 38,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Consequence mechanism lives elsewhere in the document or in the governing law."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 39,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Consequence mechanism lives elsewhere in the document or in the governing law."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 40,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Qualifier attaches to a permission or description, not to an enforcement duty."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 41,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Consequence mechanism lives elsewhere in the document or in the governing law."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 42,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Qualifier attaches to a permission or description, not to an enforcement duty."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 43,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Precise figure stated by design."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 44,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Precise figure stated by design."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 45,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Precise figure stated by design."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 46,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Precise figure stated by design."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 47,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Qualifier attaches to a permission or description, not to an enforcement duty."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 48,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Qualifier attaches to a permission or description, not to an enforcement duty."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 49,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Consequence mechanism lives elsewhere in the document or in the governing law."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 50,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Precise figure stated by design."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 51,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 52,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 53,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Consequence mechanism lives elsewhere in the document or in the governing law."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 54,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Qualifier attaches to a permission or description, not to an enforcement duty."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 55,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Precise figure stated by design."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 56,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 57,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 58,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Consequence mechanism lives elsewhere in the document or in the governing law."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 59,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Consequence mechanism lives elsewhere in the document or in the governing law."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 60,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Consequence mechanism lives elsewhere in the document or in the governing law."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 61,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Consequence mechanism lives elsewhere in the document or in the governing law."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 62,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 63,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Consequence mechanism lives elsewhere in the document or in the governing law."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 64,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Qualifier attaches to a permission or description, not to an enforcement duty."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 65,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Qualifier attaches to a permission or description, not to an enforcement duty."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 66,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 67,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Qualifier attaches to a permission or description, not to an enforcement duty."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 68,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Qualifier attaches to a permission or description, not to an enforcement duty."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 69,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Qualifier attaches to a permission or description, not to an enforcement duty."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 70,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Precise figure stated by design."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 71,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Precise figure stated by design."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 72,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 73,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 74,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 75,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 76,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Precise figure stated by design."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 77,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 78,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Qualifier attaches to a permission or description, not to an enforcement duty."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 79,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Qualifier attaches to a permission or description, not to an enforcement duty."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 80,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Qualifier attaches to a permission or description, not to an enforcement duty."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 81,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Qualifier attaches to a permission or description, not to an enforcement duty."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 82,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Qualifier attaches to a permission or description, not to an enforcement duty."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 83,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Qualifier attaches to a permission or description, not to an enforcement duty."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 84,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 85,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 86,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 87,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 88,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 89,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 90,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 91,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 92,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 93,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 94,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 95,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 96,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 97,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Precise figure stated by design."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 98,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 99,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 100,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 101,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 102,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "privacy.microsoft.com-privacystatement",
+      "index": 103,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "shopify.com-legal-privacy",
+      "index": 0,
+      "verdict": "confirmed",
+      "rationale": "Change-materiality criterion undefined - the measured quiet-change pattern."
+    },
+    {
+      "doc": "shopify.com-legal-privacy",
+      "index": 1,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Shopify): duties carry stated mechanisms (advance notice, refusal to share); enforcement is external. Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "shopify.com-legal-privacy",
+      "index": 2,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Shopify): duties carry stated mechanisms (advance notice, refusal to share); enforcement is external. Consequence mechanism lives elsewhere in the document or in the governing law."
+    },
+    {
+      "doc": "shopify.com-legal-privacy",
+      "index": 3,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Shopify): duties carry stated mechanisms (advance notice, refusal to share); enforcement is external. Consequence mechanism lives elsewhere in the document or in the governing law."
+    },
+    {
+      "doc": "shopify.com-legal-privacy",
+      "index": 4,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Shopify): duties carry stated mechanisms (advance notice, refusal to share); enforcement is external. Consequence mechanism lives elsewhere in the document or in the governing law."
+    },
+    {
+      "doc": "shopify.com-legal-privacy",
+      "index": 5,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Shopify): duties carry stated mechanisms (advance notice, refusal to share); enforcement is external. Qualifier attaches to a permission or description, not to an enforcement duty."
+    },
+    {
+      "doc": "shopify.com-legal-privacy",
+      "index": 6,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Shopify): duties carry stated mechanisms (advance notice, refusal to share); enforcement is external. Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "shopify.com-legal-privacy",
+      "index": 7,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Shopify): duties carry stated mechanisms (advance notice, refusal to share); enforcement is external. Qualifier attaches to a permission or description, not to an enforcement duty."
+    },
+    {
+      "doc": "shopify.com-legal-privacy",
+      "index": 8,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Shopify): duties carry stated mechanisms (advance notice, refusal to share); enforcement is external. Consequence mechanism lives elsewhere in the document or in the governing law."
+    },
+    {
+      "doc": "shopify.com-legal-privacy",
+      "index": 9,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Shopify): duties carry stated mechanisms (advance notice, refusal to share); enforcement is external. Qualifier attaches to a permission or description, not to an enforcement duty."
+    },
+    {
+      "doc": "shopify.com-legal-privacy",
+      "index": 10,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Shopify): duties carry stated mechanisms (advance notice, refusal to share); enforcement is external. Qualifier attaches to a permission or description, not to an enforcement duty."
+    },
+    {
+      "doc": "shopify.com-legal-privacy",
+      "index": 11,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Shopify): duties carry stated mechanisms (advance notice, refusal to share); enforcement is external. Precise figure stated by design."
+    },
+    {
+      "doc": "shopify.com-legal-privacy",
+      "index": 12,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Shopify): duties carry stated mechanisms (advance notice, refusal to share); enforcement is external. Permission or descriptive phrasing - intended."
+    },
+    {
+      "doc": "shopify.com-legal-privacy",
+      "index": 13,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Shopify): duties carry stated mechanisms (advance notice, refusal to share); enforcement is external. Consequence mechanism lives elsewhere in the document or in the governing law."
+    },
+    {
+      "doc": "shopify.com-legal-privacy",
+      "index": 14,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Shopify): duties carry stated mechanisms (advance notice, refusal to share); enforcement is external. Consequence mechanism lives elsewhere in the document or in the governing law."
+    },
+    {
+      "doc": "shopify.com-legal-privacy",
+      "index": 15,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre (Shopify): duties carry stated mechanisms (advance notice, refusal to share); enforcement is external. Consequence mechanism lives elsewhere in the document or in the governing law."
     }
   ]
 }

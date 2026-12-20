@@ -2,7 +2,7 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.golden",
-  "updated_at": "2026-12-20T02:04:43Z",
+  "updated_at": "2026-12-20T04:07:30Z",
   "data": {
     "doc": "policies.google.com-privacy",
     "doc_type": "privacy_notice",
@@ -13,7 +13,7 @@
         "anchor": "s2",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Descriptive purpose statement."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Descriptive purpose statement."
       },
       {
         "class": "discretionary_obligation",
@@ -21,7 +21,7 @@
         "anchor": "s2",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Legal-scope statement (EU/UK law applicability)."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Legal-scope statement (EU/UK law applicability)."
       },
       {
         "class": "discretionary_obligation",
@@ -29,7 +29,7 @@
         "anchor": "s4",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Descriptive of collection purposes."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Descriptive of collection purposes."
       },
       {
         "class": "discretionary_obligation",
@@ -37,7 +37,7 @@
         "anchor": "s5",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] User-choice description (`might choose to provide`)."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] User-choice description (`might choose to provide`)."
       },
       {
         "class": "vague_trigger",
@@ -45,7 +45,7 @@
         "anchor": "s6",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Descriptive of device behavior, not a duty."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Descriptive of device behavior, not a duty."
       },
       {
         "class": "vague_trigger",
@@ -53,7 +53,7 @@
         "anchor": "s8",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Permission qualifier (`may also receive`) - intended permission."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Permission qualifier (`may also receive`) - intended permission."
       },
       {
         "class": "discretionary_obligation",
@@ -61,7 +61,7 @@
         "anchor": "s8",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Permission (`may also collect`) - intended permission."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Permission (`may also collect`) - intended permission."
       },
       {
         "class": "discretionary_obligation",
@@ -69,7 +69,7 @@
         "anchor": "s8",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Permission (`may also receive`)."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Permission (`may also receive`)."
       },
       {
         "class": "discretionary_obligation",
@@ -77,7 +77,7 @@
         "anchor": "s13",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] User-choice permission (`You may choose to allow`)."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] User-choice permission (`You may choose to allow`)."
       },
       {
         "class": "discretionary_obligation",
@@ -85,7 +85,7 @@
         "anchor": "s17",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] User-control permission (`You can also visit`)."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] User-control permission (`You can also visit`)."
       },
       {
         "class": "discretionary_obligation",
@@ -93,7 +93,7 @@
         "anchor": "s18",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] User-control permission (`you can always review`)."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] User-control permission (`you can always review`)."
       },
       {
         "class": "discretionary_obligation",
@@ -101,15 +101,15 @@
         "anchor": "s19",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Feature description (`can provide results`)."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Feature description (`can provide results`)."
       },
       {
         "class": "vague_trigger",
         "quote": "We provide personal information to our affiliates and other trusted businesses or persons to process it for us, based on our instructions and in compliance with our Privacy Policy and any other appropriate confidentiality and security measures.",
         "anchor": "s32",
-        "severity": "low",
+        "severity": "medium",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Privacy-notice genre: `trusted businesses` qualifier on a data-sharing permission; enforcement is external (ICO/DPAs)."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre: `trusted businesses` qualifier on a data-sharing permission; enforcement is external (ICO/DPAs)."
       },
       {
         "class": "vague_trigger",
@@ -117,15 +117,15 @@
         "anchor": "s33",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] GDPR-art.6(1)(f)-style safety gateway permission."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] GDPR-art.6(1)(f)-style safety gateway permission."
       },
       {
         "class": "vague_trigger",
         "quote": "We work with the appropriate regulatory authorities, including local data protection authorities, to resolve any complaints regarding the transfer of your data that we cannot resolve with you directly.",
         "anchor": "s38",
-        "severity": "low",
+        "severity": "medium",
         "verdict": "confirmed",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] `We work with the appropriate regulatory authorities`: cooperation commitment with undefined `appropriate` - soft-commitment pattern, same as the Apple complaint-handling catch."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] `We work with the appropriate regulatory authorities`: cooperation commitment with undefined `appropriate` - soft-commitment pattern, same as the Apple complaint-handling catch."
       },
       {
         "class": "discretionary_obligation",
@@ -133,7 +133,7 @@
         "anchor": "s38",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Descriptive of server locations."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Descriptive of server locations."
       },
       {
         "class": "discretionary_obligation",
@@ -141,7 +141,7 @@
         "anchor": "s39",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Legal-scope statement."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Legal-scope statement."
       },
       {
         "class": "vague_trigger",
@@ -149,7 +149,7 @@
         "anchor": "s41",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] `legitimate interests` is a defined GDPR legal basis, not vague."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] `legitimate interests` is a defined GDPR legal basis, not vague."
       },
       {
         "class": "vague_trigger",
@@ -157,7 +157,7 @@
         "anchor": "s41",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Illustrative example."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Illustrative example."
       },
       {
         "class": "vague_trigger",
@@ -165,7 +165,7 @@
         "anchor": "s41",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Illustrative example of law-enforcement disclosure."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Illustrative example of law-enforcement disclosure."
       },
       {
         "class": "vague_trigger",
@@ -173,7 +173,7 @@
         "anchor": "s41",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Illustrative example (CSAM detection)."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Illustrative example (CSAM detection)."
       },
       {
         "class": "discretionary_obligation",
@@ -181,7 +181,7 @@
         "anchor": "s41",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] User-control permission."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] User-control permission."
       },
       {
         "class": "discretionary_obligation",
@@ -189,7 +189,7 @@
         "anchor": "s41",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Illustrative example."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Illustrative example."
       },
       {
         "class": "discretionary_obligation",
@@ -197,7 +197,7 @@
         "anchor": "s41",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] User-control permission (duplicate sentence)."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] User-control permission (duplicate sentence)."
       },
       {
         "class": "discretionary_obligation",
@@ -205,7 +205,7 @@
         "anchor": "s41",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] User-control permission (duplicate)."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] User-control permission (duplicate)."
       },
       {
         "class": "discretionary_obligation",
@@ -213,7 +213,7 @@
         "anchor": "s41",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Feature description."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Feature description."
       },
       {
         "class": "discretionary_obligation",
@@ -221,7 +221,7 @@
         "anchor": "s41",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Feature description."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Feature description."
       },
       {
         "class": "discretionary_obligation",
@@ -229,7 +229,7 @@
         "anchor": "s41",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] User-control permission (duplicate)."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] User-control permission (duplicate)."
       },
       {
         "class": "discretionary_obligation",
@@ -237,7 +237,7 @@
         "anchor": "s41",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] User-control permission (duplicate)."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] User-control permission (duplicate)."
       },
       {
         "class": "discretionary_obligation",
@@ -245,7 +245,7 @@
         "anchor": "s41",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Feature description (`may notify`)."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Feature description (`may notify`)."
       },
       {
         "class": "discretionary_obligation",
@@ -253,7 +253,7 @@
         "anchor": "s41",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] User-control permission (duplicate)."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] User-control permission (duplicate)."
       },
       {
         "class": "discretionary_obligation",
@@ -261,23 +261,23 @@
         "anchor": "s41",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] User-control permission (duplicate)."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] User-control permission (duplicate)."
       },
       {
         "class": "vague_trigger",
         "quote": "We change this Privacy Policy from time to time.",
         "anchor": "s44",
-        "severity": "low",
+        "severity": "medium",
         "verdict": "confirmed",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] `We change this Privacy Policy from time to time`: the canonical quiet-change clause - a noticing duty with no defined cadence or notice criteria."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] `We change this Privacy Policy from time to time`: the canonical quiet-change clause - a noticing duty with no defined cadence or notice criteria."
       },
       {
         "class": "vague_trigger",
         "quote": "If changes are significant, we’ll provide a more prominent notice (including, for certain services, email notification of Privacy Policy changes).",
         "anchor": "s44",
-        "severity": "low",
+        "severity": "medium",
         "verdict": "confirmed",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] `If changes are significant`: the materiality criterion for enhanced notice is undefined - pairs with the cadence gap."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] `If changes are significant`: the materiality criterion for enhanced notice is undefined - pairs with the cadence gap."
       },
       {
         "class": "discretionary_obligation",
@@ -285,7 +285,7 @@
         "anchor": "s56",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Definition section."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Definition section."
       },
       {
         "class": "discretionary_obligation",
@@ -293,7 +293,7 @@
         "anchor": "s61",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Illustrative example."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Illustrative example."
       },
       {
         "class": "discretionary_obligation",
@@ -301,7 +301,7 @@
         "anchor": "s67",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Illustrative example (anonymization)."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Illustrative example (anonymization)."
       },
       {
         "class": "discretionary_obligation",
@@ -309,7 +309,7 @@
         "anchor": "s71",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Feature description."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Feature description."
       },
       {
         "class": "vague_trigger",
@@ -317,7 +317,7 @@
         "anchor": "s72",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Platform-enforcement description."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Platform-enforcement description."
       },
       {
         "class": "vague_trigger",
@@ -325,7 +325,7 @@
         "anchor": "s72",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Enforcement permission (`may also report`) - intended discretion."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Enforcement permission (`may also report`) - intended discretion."
       },
       {
         "class": "discretionary_obligation",
@@ -333,7 +333,7 @@
         "anchor": "s72",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Enforcement permission (duplicate)."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Enforcement permission (duplicate)."
       },
       {
         "class": "discretionary_obligation",
@@ -341,7 +341,7 @@
         "anchor": "s78",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Illustrative example."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Illustrative example."
       },
       {
         "class": "discretionary_obligation",
@@ -349,7 +349,7 @@
         "anchor": "s89",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Feature description."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Feature description."
       },
       {
         "class": "discretionary_obligation",
@@ -357,7 +357,7 @@
         "anchor": "s90",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Illustrative example (`may collect`)."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Illustrative example (`may collect`)."
       },
       {
         "class": "discretionary_obligation",
@@ -365,7 +365,7 @@
         "anchor": "s99",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Descriptive of search trends."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Descriptive of search trends."
       },
       {
         "class": "discretionary_obligation",
@@ -373,7 +373,7 @@
         "anchor": "s108",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Descriptive of ad measurement."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Descriptive of ad measurement."
       }
     ]
   }

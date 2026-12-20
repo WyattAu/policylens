@@ -2,7 +2,7 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.golden",
-  "updated_at": "2026-12-20T02:04:43Z",
+  "updated_at": "2026-12-20T04:07:30Z",
   "data": {
     "doc": "gov.uk-holiday-entitlement-rights",
     "doc_type": "reference_material",
@@ -13,7 +13,7 @@
         "anchor": "s2",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Statutory entitlement (5.6 weeks) stated precisely by law; exact thresholds are the law's content, not a gaming surface."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Statutory entitlement (5.6 weeks) stated precisely by law; exact thresholds are the law's content, not a gaming surface."
       },
       {
         "class": "threshold_gaming",
@@ -21,7 +21,7 @@
         "anchor": "s3",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Statutory entitlement (28 days)."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Statutory entitlement (28 days)."
       },
       {
         "class": "threshold_gaming",
@@ -29,7 +29,7 @@
         "anchor": "s3",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Statutory equivalence."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Statutory equivalence."
       },
       {
         "class": "missing_quadruple",
@@ -37,7 +37,7 @@
         "anchor": "s3",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Genre: statutory page; remedy is the tribunal."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Genre: statutory page; remedy is the tribunal."
       },
       {
         "class": "threshold_gaming",
@@ -45,7 +45,7 @@
         "anchor": "s4",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Statutory entitlement."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Statutory entitlement."
       },
       {
         "class": "threshold_gaming",
@@ -53,7 +53,7 @@
         "anchor": "s4",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Worked statutory example (3 x 5.6)."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Worked statutory example (3 x 5.6)."
       },
       {
         "class": "missing_quadruple",
@@ -61,7 +61,7 @@
         "anchor": "s4",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Genre: statutory page."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Genre: statutory page."
       },
       {
         "class": "threshold_gaming",
@@ -69,7 +69,7 @@
         "anchor": "s5",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Statutory entitlement."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Statutory entitlement."
       },
       {
         "class": "threshold_gaming",
@@ -77,7 +77,7 @@
         "anchor": "s5",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Statutory transitional rule with exact dates."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Statutory transitional rule with exact dates."
       },
       {
         "class": "threshold_gaming",
@@ -85,7 +85,7 @@
         "anchor": "s6",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Statutory cap (28 days)."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Statutory cap (28 days)."
       },
       {
         "class": "threshold_gaming",
@@ -93,7 +93,7 @@
         "anchor": "s6",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Worked statutory example."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Worked statutory example."
       },
       {
         "class": "missing_quadruple",
@@ -101,7 +101,7 @@
         "anchor": "s10",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Genre: statutory page; remedy is the tribunal."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Genre: statutory page; remedy is the tribunal."
       }
     ]
   }

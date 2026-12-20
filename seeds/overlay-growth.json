@@ -1,0 +1,22 @@
+[
+  {
+    "url": "https://privacy.microsoft.com/privacystatement",
+    "note": "Microsoft Privacy Statement (JS-heavy corporate; overlay growth)"
+  },
+  {
+    "url": "https://www.cloudflare.com/privacypolicy/",
+    "note": "Cloudflare privacy policy (retry with ADR-0014 leg)"
+  },
+  {
+    "url": "https://openai.com/policies/terms-of-use/",
+    "note": "OpenAI terms of use (companion doc)"
+  },
+  {
+    "url": "https://www.shopify.com/legal/privacy",
+    "note": "Shopify privacy policy"
+  },
+  {
+    "url": "https://www.tesla.com/legal/privacy",
+    "note": "Tesla privacy policy"
+  }
+]

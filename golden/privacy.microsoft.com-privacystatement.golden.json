@@ -1,0 +1,844 @@
+{
+  "fmt": "estate.data",
+  "ver": 1,
+  "kind": "policylens.golden",
+  "updated_at": "2026-12-20T04:07:30Z",
+  "data": {
+    "doc": "privacy.microsoft.com-privacystatement",
+    "doc_type": "privacy_notice",
+    "findings": [
+      {
+        "class": "vague_trigger",
+        "quote": "The types and amount of data we collect depend on how you interact with Microsoft, your choices, privacy settings, and the features you use, as well as applicable law.",
+        "anchor": "s3",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Qualifier attaches to a permission or description, not to an enforcement duty."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "When we ask you to provide personal data, you can decline.",
+        "anchor": "s3",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "When you are asked to provide personal data, you can decline.",
+        "anchor": "s3",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+      },
+      {
+        "class": "missing_quadruple",
+        "quote": "If you choose not to provide or allow us to collect required data, you cannot use the related product or feature.",
+        "anchor": "s3",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Consequence mechanism lives elsewhere in the document or in the governing law."
+      },
+      {
+        "class": "missing_quadruple",
+        "quote": "If you choose not to provide or allow us to collect required data, you cannot use the related product or feature.",
+        "anchor": "s3",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Consequence mechanism lives elsewhere in the document or in the governing law."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "Providing Age Appropriate Experiences.",
+        "anchor": "s4",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Qualifier attaches to a permission or description, not to an enforcement duty."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "We use information associated with your Microsoft account to provide more age-appropriate experiences across our services.",
+        "anchor": "s4",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Qualifier attaches to a permission or description, not to an enforcement duty."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "We use this information to help us apply age-appropriate protections, settings, and experiences.",
+        "anchor": "s4",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Qualifier attaches to a permission or description, not to an enforcement duty."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "We may share age group information with Microsoft apps and services, as well as third-party apps, so that they can apply appropriate safeguards, tailor experiences, and comply with applicable laws and regulations.",
+        "anchor": "s4",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Qualifier attaches to a permission or description, not to an enforcement duty."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "In services you can use without logging in, we may use device-based information to help us apply age-appropriate protections.",
+        "anchor": "s4",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Qualifier attaches to a permission or description, not to an enforcement duty."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "With appropriate safeguards for individuals’ rights and freedoms, we use data for research, including AI and machine learning, for public interest and scientific purposes.",
+        "anchor": "s4",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Qualifier attaches to a permission or description, not to an enforcement duty."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "As part of our efforts to improve and develop our products, we may use your data to develop and train our AI models.",
+        "anchor": "s4",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "We use data to operate and deliver our products, such as processing files you upload to OneDrive so you can access, edit, and manage them.",
+        "anchor": "s4",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "This may include information you provide, such as your date of birth or settings you choose in your account, information from your use of Microsoft services, such as how you interact with features, content, and products, or information from partners or verification services, such as age range signals received from app stores.",
+        "anchor": "s4",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "For example, we use data, often de-identified, to better understand our customers’ computing and productivity needs, and to train and fine-tune AI models, which can shape the development of new products.",
+        "anchor": "s4",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "As part of our efforts to improve and develop our products, we may use your data to develop, train, and fine-tune our AI models, including large language models (LLMs).",
+        "anchor": "s4",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "For example, if you enter into a prize promotion, we may use your data to select a winner and provide the prize to you if you win.",
+        "anchor": "s4",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+      },
+      {
+        "class": "missing_quadruple",
+        "quote": "Conversely, we’ll remove unlawful content where required by law.",
+        "anchor": "s4",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Consequence mechanism lives elsewhere in the document or in the governing law."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "Microsoft discloses your personal data with your consent, to complete any transaction or provide any product you have requested or authorised, or as needed to carry out any other purpose described in the How we use personal data section.",
+        "anchor": "s5",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Qualifier attaches to a permission or description, not to an enforcement duty."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "We disclose your personal data with your consent, as necessary to complete any transaction or provide any product you have requested or authorised, or as needed to carry out any other purpose described in How we use personal data section.",
+        "anchor": "s5",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Qualifier attaches to a permission or description, not to an enforcement duty."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "When you permit push notifications for Microsoft products or applications on a non-Windows device, we may send data to an external notification provider to deliver push notifications.",
+        "anchor": "s5",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+      },
+      {
+        "class": "missing_quadruple",
+        "quote": "We also disclose personal data when required by law or to respond to legal process, and to protect customers, safety, security, and Microsoft and its customers’ rights and property.",
+        "anchor": "s5",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Consequence mechanism lives elsewhere in the document or in the governing law."
+      },
+      {
+        "class": "missing_quadruple",
+        "quote": "These companies must comply with our data privacy and security standards and may not use your data for other purposes.",
+        "anchor": "s5",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Consequence mechanism lives elsewhere in the document or in the governing law."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "You can control your personal data that Microsoft has obtained and exercise your data protection rights by contacting Microsoft or using various tools we provide, such as the Microsoft privacy dashboard.",
+        "anchor": "s6",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "If you want to exercise your data protection rights for your personal data processed by Microsoft that is not available via the tools we provide or directly through the Microsoft products you use, you can always contact Microsoft as described in the How to contact us section or by visiting our privacy support and requests page.",
+        "anchor": "s6",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "You can control your personal data that Microsoft has obtained, and exercise your data protection rights, by contacting Microsoft or using various tools we provide (described below).",
+        "anchor": "s6",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "The following is a general list of tools we provide to help you control your personal data; specific products may provide additional controls.",
+        "anchor": "s6",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+      },
+      {
+        "class": "missing_quadruple",
+        "quote": "In some cases, your ability to access or control your personal data will be limited, as required or permitted by applicable law.",
+        "anchor": "s6",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Consequence mechanism lives elsewhere in the document or in the governing law."
+      },
+      {
+        "class": "missing_quadruple",
+        "quote": "These choices do not apply to mandatory service communications or other informational messages with their own unsubscribe method.",
+        "anchor": "s6",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Consequence mechanism lives elsewhere in the document or in the governing law."
+      },
+      {
+        "class": "missing_quadruple",
+        "quote": "If you are not signed in and choose to opt out, your preference is stored in a browser-specific cookie on your device, valid for five years; if you delete cookies, you must opt out again.",
+        "anchor": "s6",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Consequence mechanism lives elsewhere in the document or in the governing law."
+      },
+      {
+        "class": "missing_quadruple",
+        "quote": "Data used for personalised advertising is also used for other required purposes, such as product delivery, analytics, and fraud detection.",
+        "anchor": "s6",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Consequence mechanism lives elsewhere in the document or in the governing law."
+      },
+      {
+        "class": "missing_quadruple",
+        "quote": "Third party cookies may be used for required purposes to provide the website or service, to show you ads and content based on your social media profiles and activities on our websites, to better understand how you and others use our websites so that we can make them better and so the third parties can improve their own products and services, and to show you ads that are relevant to you.",
+        "anchor": "s7",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Consequence mechanism lives elsewhere in the document or in the governing law."
+      },
+      {
+        "class": "missing_quadruple",
+        "quote": "Where required, we obtain your consent prior to placing or using optional cookies that are not (i) strictly necessary to provide the website or service; or (ii) for the purpose of facilitating a communication.",
+        "anchor": "s7",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Consequence mechanism lives elsewhere in the document or in the governing law."
+      },
+      {
+        "class": "missing_quadruple",
+        "quote": "Where consent is required, you may withdraw consent to optional cookies by clicking “Manage cookies” in the footer of the website.",
+        "anchor": "s7",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Consequence mechanism lives elsewhere in the document or in the governing law."
+      },
+      {
+        "class": "missing_quadruple",
+        "quote": "Where required, we obtain your consent prior to placing or using optional cookies.",
+        "anchor": "s7",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Consequence mechanism lives elsewhere in the document or in the governing law."
+      },
+      {
+        "class": "missing_quadruple",
+        "quote": "Where required, we place this cookie by default and remove it when you consent to personalised advertising.",
+        "anchor": "s7",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Consequence mechanism lives elsewhere in the document or in the governing law."
+      },
+      {
+        "class": "missing_quadruple",
+        "quote": "Required cookies.",
+        "anchor": "s7",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Consequence mechanism lives elsewhere in the document or in the governing law."
+      },
+      {
+        "class": "missing_quadruple",
+        "quote": "Required cookies enable core website functions, such as login, preferences, shopping carts, performance, and security.",
+        "anchor": "s7",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Consequence mechanism lives elsewhere in the document or in the governing law."
+      },
+      {
+        "class": "missing_quadruple",
+        "quote": "Where required, we obtain your consent before placing or using optional cookies that are not (i) strictly necessary to provide the website; or (ii) for the purpose of facilitating a communication.",
+        "anchor": "s7",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Consequence mechanism lives elsewhere in the document or in the governing law."
+      },
+      {
+        "class": "missing_quadruple",
+        "quote": "Where consent is required, you can adjust your choices by clicking “Manage cookies” in the footer of the website or through the settings made available on the website.",
+        "anchor": "s7",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Consequence mechanism lives elsewhere in the document or in the governing law."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "If you sign in to a third-party product or make payments to third-party merchants using your Microsoft account, Microsoft shares data with the third party as needed, including your account version number and whether your account has been deactivated.",
+        "anchor": "s8",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Qualifier attaches to a permission or description, not to an enforcement duty."
+      },
+      {
+        "class": "missing_quadruple",
+        "quote": "For some products, like those involving payments, a real name is required, but many products can be used without it.",
+        "anchor": "s8",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Consequence mechanism lives elsewhere in the document or in the governing law."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "See the How we use personal data section for more information about how we provide age appropriate experiences.",
+        "anchor": "s9",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Qualifier attaches to a permission or description, not to an enforcement duty."
+      },
+      {
+        "class": "threshold_gaming",
+        "quote": "As mentioned in the Advertising section, we do not deliver personalised advertising to children whose birthdate in their Microsoft account identifies them as under 18 years of age.",
+        "anchor": "s9",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Precise figure stated by design."
+      },
+      {
+        "class": "threshold_gaming",
+        "quote": "We process authenticated deletion requests within 30 days of receipt.",
+        "anchor": "s9",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Precise figure stated by design."
+      },
+      {
+        "class": "threshold_gaming",
+        "quote": "After requesting account closure, the account is marked for deletion, but we will wait 60 days before permanently deleting the account in case you change your mind or need to access information.",
+        "anchor": "s9",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Precise figure stated by design."
+      },
+      {
+        "class": "threshold_gaming",
+        "quote": "After 60 days, the account will be permanently deleted.",
+        "anchor": "s9",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Precise figure stated by design."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "When we transfer personal data internationally, we implement appropriate legal safeguards – to help protect your rights and ensure your data remains protected.",
+        "anchor": "s10",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Qualifier attaches to a permission or description, not to an enforcement duty."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "The EU has also determined that certain non-EU countries have an “adequate” level of personal data protection, similar to EU law.",
+        "anchor": "s10",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Qualifier attaches to a permission or description, not to an enforcement duty."
+      },
+      {
+        "class": "missing_quadruple",
+        "quote": "DPF Principles, the Principles shall govern.",
+        "anchor": "s10",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Consequence mechanism lives elsewhere in the document or in the governing law."
+      },
+      {
+        "class": "threshold_gaming",
+        "quote": "We do not deliver personalised advertising to children whose birthdate in their Microsoft account identifies them as under 18 years of age.",
+        "anchor": "s11",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Precise figure stated by design."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "In Windows, if the advertising ID is enabled in your Windows privacy settings, third parties can access and use it to deliver ads in apps.",
+        "anchor": "s11",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "We may provide collected data to internal and external partners, including Xandr, other subsidiaries and affiliates, Yahoo, Facebook, or Trade Desk to help make sure the ads you see in our products and theirs, or on other sites, are more relevant to you.",
+        "anchor": "s11",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+      },
+      {
+        "class": "missing_quadruple",
+        "quote": "If you are not signed in and choose to opt out, your preference is stored in a browser-specific cookie on your device, valid for five years; if you delete cookies, you must opt out again.",
+        "anchor": "s11",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Consequence mechanism lives elsewhere in the document or in the governing law."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "We encourage you to periodically review this privacy statement for updates.",
+        "anchor": "s12",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Qualifier attaches to a permission or description, not to an enforcement duty."
+      },
+      {
+        "class": "threshold_gaming",
+        "quote": "We will respond to questions or concerns within a period of no longer than 30 days or where otherwise required by law.",
+        "anchor": "s12",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Precise figure stated by design."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "As a result, previews can automatically collect additional data, provide fewer controls, and otherwise employ different privacy and security measures than those typically present in our products.",
+        "anchor": "s12",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "You can do so by contacting Microsoft at our privacy support and requests page or the information above, or by using the various tools we provide.",
+        "anchor": "s12",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+      },
+      {
+        "class": "missing_quadruple",
+        "quote": "There are two levels of diagnostic data: required diagnostic data and optional diagnostic data.",
+        "anchor": "s12",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Consequence mechanism lives elsewhere in the document or in the governing law."
+      },
+      {
+        "class": "missing_quadruple",
+        "quote": "Products that collect diagnostic data will always collect required diagnostic data, but you can control whether to send us optional diagnostic data.",
+        "anchor": "s12",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Consequence mechanism lives elsewhere in the document or in the governing law."
+      },
+      {
+        "class": "missing_quadruple",
+        "quote": "Required diagnostic data.",
+        "anchor": "s12",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Consequence mechanism lives elsewhere in the document or in the governing law."
+      },
+      {
+        "class": "missing_quadruple",
+        "quote": "We will respond to questions or concerns within a period of no longer than 30 days or where otherwise required by law.",
+        "anchor": "s12",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Consequence mechanism lives elsewhere in the document or in the governing law."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "Copilot Health can use that data, along with your prompts and chat history, to provide you with personalised information and recommendations.",
+        "anchor": "s13",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+      },
+      {
+        "class": "missing_quadruple",
+        "quote": "Similar to connected experiences, required service data is collected during your use of Microsoft Copilot which includes information related to its operation that is needed to keep the underlying service secure, up to date, and performing as expected.",
+        "anchor": "s13",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Consequence mechanism lives elsewhere in the document or in the governing law."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "When you use a Microsoft product provided by your organisation, Microsoft processes your personal data as described in the contract with your organisation and as needed to provide the product and Microsoft’s related business operations.",
+        "anchor": "s14",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Qualifier attaches to a permission or description, not to an enforcement duty."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "For Microsoft products provided by your K-12 school, including Microsoft 365 Education, Microsoft will:\n\nnot collect or use student personal data beyond that needed for authorised educational or school purposes;\n\nnot sell or rent student personal data;\n\nnot use or share student personal data for advertising or similar commercial purposes, such as providing personalised advertising to students;\n\nnot build a personal profile of a student, other than for supporting authorised educational or school purposes or as authorised by the parent, guardian, or student of appropriate age; and\n\nrequire that our vendors who receive student personal data in order to provide our educational services to implement these same commitments for student personal data.",
+        "anchor": "s14",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Qualifier attaches to a permission or description, not to an enforcement duty."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "Optional error reports sent to Microsoft to help diagnose problems and deliver support.",
+        "anchor": "s14",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "With your permission, Teams will sync your device and Outlook contacts periodically and check for other Teams users that match contacts in your device or Outlook address books.",
+        "anchor": "s15",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Qualifier attaches to a permission or description, not to an enforcement duty."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "As long as the Teams user continues to be active on Teams on their device and continues to enable contact syncing with the applicable device or service, your information will be stored on our servers, and we will periodically process your information as a part of the Teams user’s contact syncing experience to check whether you have subsequently joined Teams.",
+        "anchor": "s15",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Qualifier attaches to a permission or description, not to an enforcement duty."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "If you enable location sharing for emergency calling, your location will be periodically collected to enable Microsoft to share your location with emergency calling service providers if you dial 911.",
+        "anchor": "s15",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Qualifier attaches to a permission or description, not to an enforcement duty."
+      },
+      {
+        "class": "threshold_gaming",
+        "quote": "When you delete an email or item from a mailbox in Outlook.com, the item generally goes into your Deleted Items folder where it remains for approximately 7 days unless you move it back to your inbox, you empty the folder, or the service empties the folder automatically, whichever comes first.",
+        "anchor": "s15",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Precise figure stated by design."
+      },
+      {
+        "class": "threshold_gaming",
+        "quote": "When the Deleted Items folder is emptied, those items remain in our system for up to 30 days before final deletion, unless we are legally required to retain the data for longer.",
+        "anchor": "s15",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Precise figure stated by design."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "You can receive up-to-date local weather information when you allow Launcher to access your location or provide your postcode.",
+        "anchor": "s15",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "To tell you who is calling, for example, or to give you the first few words of the new chat, Teams has to tell the notification service so that they can provide the notification to you.",
+        "anchor": "s15",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "We also collect device information so we can deliver personalised experiences, like enabling you to sync content across devices.",
+        "anchor": "s15",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "Outlook may also use your device location information to provide you with weather information for your current location as well as provide the ability to search for nearby locations.",
+        "anchor": "s15",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+      },
+      {
+        "class": "threshold_gaming",
+        "quote": "We delete the information collected through the Bing Experience Improvement Programme after 18 months.",
+        "anchor": "s16",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Precise figure stated by design."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "When using Copilot features in Microsoft Edge, you can choose to allow Microsoft Copilot in Edge to access your browsing activity, including screenshots of webpages you visit, open tabs, and browsing history to provide better answers and enable advanced Copilot features.",
+        "anchor": "s16",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "This data is periodically collected from your device and stored with unique identifiers to help Microsoft recognise individual users on a device and identify issues and usage patterns.",
+        "anchor": "s17",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Qualifier attaches to a permission or description, not to an enforcement duty."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "The specific data collected through Windows diagnostics may change as needed to address new issues or support recently released devices.",
+        "anchor": "s17",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Qualifier attaches to a permission or description, not to an enforcement duty."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "Contextual data from your device and some basic account data are used to show you appropriate messaging in Windows regardless of whether the Personalised offers setting in Windows or the settings to use data from other Microsoft products to personalise offers are turned off.",
+        "anchor": "s17",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Qualifier attaches to a permission or description, not to an enforcement duty."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "For example, this data is used to make sure content is in the correct language and appropriate for your age group.",
+        "anchor": "s17",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Qualifier attaches to a permission or description, not to an enforcement duty."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "You can also trim, adjust volume levels, or apply other modifications as needed, and playback your recordings.",
+        "anchor": "s17",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Qualifier attaches to a permission or description, not to an enforcement duty."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "After a significant period of Windows Hello inactivity, you will be prompted to confirm that you want to continue to store your biometric verification data.",
+        "anchor": "s17",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Qualifier attaches to a permission or description, not to an enforcement duty."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "We also provide you with optional features like personalised tips, ads, and recommendations.",
+        "anchor": "s17",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "Back to top\n\nAdvertising ID\n\nWindows generates an advertising ID for each user on a device, which Microsoft, third-party apps, and advertising networks can use to provide relevant ads and personalised experiences on apps and across the web, similar to how websites use cookies.",
+        "anchor": "s17",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "Third-party products accessed through or installed on Windows may also deliver other forms of personalised advertising subject to their own privacy policies.",
+        "anchor": "s17",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "Whether a device is ready for and can receive an update based on factors like low battery, limited disk space, or connectivity through a paid network.",
+        "anchor": "s17",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "For example, Microsoft may collect new types of data to troubleshoot performance problems or update devices.",
+        "anchor": "s17",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "We may also use information about your interactions with tips, recommendations and promotions to provide and improve the personalised offers and similar messages in other Microsoft products.",
+        "anchor": "s17",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "If you have not installed the latest Windows Update, you may still see Tailored experiences on your device.",
+        "anchor": "s17",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "Additional personal data may be collected based on the type of feedback you provide to better troubleshoot specific issues – for example, location data when providing feedback about location services.",
+        "anchor": "s17",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "Some content may be temporarily stored on a linked Windows PC to provide an enabled feature.",
+        "anchor": "s17",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "Because many Windows PCs do not include built-in GPS hardware, location information from your mobile device can help provide location-based experiences on your PC.",
+        "anchor": "s17",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "If a report may contain personal data, you'll be asked for permission before it’s sent.",
+        "anchor": "s17",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "The feedback feature in PC Manager may also process personal data if you include it in the feedback you provide to Microsoft.",
+        "anchor": "s17",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "To provide additional media details, Windows Media Player Legacy may send a request to Microsoft that includes standard computer information, a media content identifier, and your library’s existing media information (including any edits or entries you’ve made) so Microsoft can recognise the track and return other available information.",
+        "anchor": "s17",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+      },
+      {
+        "class": "threshold_gaming",
+        "quote": "Children under 13 years old or as otherwise specified in your jurisdiction need parental or guardian consent to create an XBOX profile and use the XBOX network.",
+        "anchor": "s18",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Precise figure stated by design."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "This data may also be used to provide a safe gaming environment and enforce the Community Standards for XBOX as well as the other purposes described in this statement.",
+        "anchor": "s18",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "In order to help make the XBOX network a safe gaming environment and enforce the Community Standards for XBOX, we may collect and review voice, text, images, videos and in-game content (such as game clips you upload, conversations you have, and things you post in clubs and games).",
+        "anchor": "s18",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "Your Microsoft account is linked to your ratings and reviews, and the name and/or picture associated with your Microsoft account may be shown with any review you post.",
+        "anchor": "s18",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "For example, a photo editing app might access your device's camera to let you take or access photos or videos stored on your device, and a restaurant guide might use your location to provide nearby recommendations.",
+        "anchor": "s18",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "You can review the hardware and software features an app uses by viewing its product description page in Microsoft Store.",
+        "anchor": "s18",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "We also use the data we collect to provide you with advertisements that may be of interest to you.",
+        "anchor": "s18",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Privacy-notice genre (Microsoft): permissions and descriptions are intended; enforcement is external (regulators/DPAs). Permission or descriptive phrasing - intended."
+      }
+    ]
+  }
+}

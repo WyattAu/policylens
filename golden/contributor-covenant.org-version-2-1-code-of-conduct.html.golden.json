@@ -2,7 +2,7 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.golden",
-  "updated_at": "2026-12-20T02:04:43Z",
+  "updated_at": "2026-12-20T04:07:30Z",
   "data": {
     "doc": "contributor-covenant.org-version-2-1-code-of-conduct.html",
     "doc_type": "code_of_conduct",
@@ -13,7 +13,7 @@
         "anchor": "s4",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Responsibility explicitly assigned (`responsible for clarifying and enforcing`); acceptable behavior is defined by the covenant's own standards section."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Responsibility explicitly assigned (`responsible for clarifying and enforcing`); acceptable behavior is defined by the covenant's own standards section."
       },
       {
         "class": "vague_trigger",
@@ -21,7 +21,7 @@
         "anchor": "s4",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Explicit right-and-responsibility grant; the grant IS the enforcement mechanism."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Explicit right-and-responsibility grant; the grant IS the enforcement mechanism."
       },
       {
         "class": "vague_trigger",
@@ -29,7 +29,7 @@
         "anchor": "s6",
         "severity": "low",
         "verdict": "confirmed",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Double vague qualifier (`promptly and fairly`) on the complaint-handling duty with no timeframe and no fairness criteria - the classic, well-documented CoC weakness."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Double vague qualifier (`promptly and fairly`) on the complaint-handling duty with no timeframe and no fairness criteria - the classic, well-documented CoC weakness."
       },
       {
         "class": "missing_quadruple",
@@ -37,7 +37,7 @@
         "anchor": "s6",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Reporter-privacy duty's consequence lives in the covenant's own enforcement section (cross-referenced mechanism)."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T04:07:30Z] Reporter-privacy duty's consequence lives in the covenant's own enforcement section (cross-referenced mechanism)."
       }
     ]
   }
