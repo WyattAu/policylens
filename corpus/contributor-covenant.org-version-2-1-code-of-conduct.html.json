@@ -1,0 +1,118 @@
+{
+  "fmt": "estate.data",
+  "ver": 1,
+  "kind": "policylens.policydoc",
+  "updated_at": "2026-12-19T23:58:14Z",
+  "data": {
+    "source": "public",
+    "doc_type": "code_of_conduct",
+    "version_history": [
+      {
+        "retrieved_at": "2021-09-30T19:28:54Z",
+        "content_hash": "wayback:I37CXGHJZT2SCEPCMCOE4HAZ2ADRJUBB",
+        "origin_url": "https://web.archive.org"
+      },
+      {
+        "retrieved_at": "2026-12-05T12:46:11Z",
+        "content_hash": "wayback:KBZDS4GQNKCLCKBYCE3XOAICFV2G5T5M",
+        "origin_url": "https://web.archive.org"
+      },
+      {
+        "retrieved_at": "2026-12-19T23:58:14Z",
+        "content_hash": "sha256:a0c6aa93e8433af962f9fdb11e361279c7c51df9a88da118250049e40b7a0c13",
+        "origin_url": "https://www.contributor-covenant.org/version/2/1/code_of_conduct.html"
+      }
+    ],
+    "sections": [
+      {
+        "id": "s1",
+        "heading": "Contributor Covenant |",
+        "text": "Contributor Covenant |",
+        "normative_sentences": []
+      },
+      {
+        "id": "s2",
+        "heading": "Our Pledge",
+        "text": "We as members, contributors, and leaders pledge to make participation in our community a harassment-free experience for everyone, regardless of age, body size, visible or invisible disability, ethnicity, sex characteristics, gender identity and expression, level of experience, education, socio-economic status, nationality, personal appearance, race, caste, color, religion, or sexual identity and orientation.\n\nWe pledge to act and interact in ways that contribute to an open, welcoming, diverse, inclusive, and healthy community.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s3",
+        "heading": "Our Standards",
+        "text": "Examples of behavior that contributes to a positive environment for our community include:\n\nDemonstrating empathy and kindness toward other people\n\nBeing respectful of differing opinions, viewpoints, and experiences\n\nGiving and gracefully accepting constructive feedback\n\nAccepting responsibility and apologizing to those affected by our mistakes, and learning from the experience\n\nFocusing on what is best not just for us as individuals, but for the overall community\n\nExamples of unacceptable behavior include:\n\nThe use of sexualized language or imagery, and sexual attention or advances of any kind\n\nTrolling, insulting or derogatory comments, and personal or political attacks\n\nPublic or private harassment\n\nPublishing others' private information, such as a physical or email address, without their explicit permission\n\nOther conduct which could reasonably be considered inappropriate in a professional setting",
+        "normative_sentences": []
+      },
+      {
+        "id": "s4",
+        "heading": "Enforcement Responsibilities",
+        "text": "Community leaders are responsible for clarifying and enforcing our standards of acceptable behavior and will take appropriate and fair corrective action in response to any behavior that they deem inappropriate, threatening, offensive, or harmful.\n\nCommunity leaders have the right and responsibility to remove, edit, or reject comments, commits, code, wiki edits, issues, and other contributions that are not aligned to this Code of Conduct, and will communicate reasons for moderation decisions when appropriate.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s5",
+        "heading": "Scope",
+        "text": "This Code of Conduct applies within all community spaces, and also applies when an individual is officially representing the community in public spaces. Examples of representing our community include using an official e-mail address, posting via an official social media account, or acting as an appointed representative at an online or offline event.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s6",
+        "heading": "Enforcement",
+        "text": "Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the community leaders responsible for enforcement at [INSERT CONTACT METHOD]. All complaints will be reviewed and investigated promptly and fairly.\n\nAll community leaders are obligated to respect the privacy and security of the reporter of any incident.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s7",
+        "heading": "Enforcement Guidelines",
+        "text": "Community leaders will follow these Community Impact Guidelines in determining the consequences for any action they deem in violation of this Code of Conduct:",
+        "normative_sentences": []
+      },
+      {
+        "id": "s8",
+        "heading": "1. Correction",
+        "text": "Community Impact: Use of inappropriate language or other behavior deemed unprofessional or unwelcome in the community.\n\nConsequence: A private, written warning from community leaders, providing clarity around the nature of the violation and an explanation of why the behavior was inappropriate. A public apology may be requested.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s9",
+        "heading": "2. Warning",
+        "text": "Community Impact: A violation through a single incident or series of actions.\n\nConsequence: A warning with consequences for continued behavior. No interaction with the people involved, including unsolicited interaction with those enforcing the Code of Conduct, for a specified period of time. This includes avoiding interactions in community spaces as well as external channels like social media. Violating these terms may lead to a temporary or permanent ban.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s10",
+        "heading": "3. Temporary Ban",
+        "text": "Community Impact: A serious violation of community standards, including sustained inappropriate behavior.\n\nConsequence: A temporary ban from any sort of interaction or public communication with the community for a specified period of time. No public or private interaction with the people involved, including unsolicited interaction with those enforcing the Code of Conduct, is allowed during this period. Violating these terms may lead to a permanent ban.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s11",
+        "heading": "4. Permanent Ban",
+        "text": "Community Impact: Demonstrating a pattern of violation of community standards, including sustained inappropriate behavior, harassment of an individual, or aggression toward or disparagement of classes of individuals.\n\nConsequence: A permanent ban from any sort of public interaction within the community.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s12",
+        "heading": "Attribution",
+        "text": "This Code of Conduct is adapted from the Contributor Covenant, version 2.1, available at https://www.contributor-covenant.org/version/2/1/code_of_conduct.html.\n\nCommunity Impact Guidelines were inspired by Mozilla's code of conduct enforcement ladder.\n\nFor answers to common questions about this code of conduct, see the FAQ at https://www.contributor-covenant.org/faq. Translations are available at https://www.contributor-covenant.org/translations.\n\nOther formats:\n\ntext/markdown\n\ntext/plain\n\ntext/asciidoc",
+        "normative_sentences": []
+      }
+    ],
+    "defined_terms": {},
+    "cross_refs": [],
+    "metadata": {
+      "owner": null,
+      "approved_at": null,
+      "review_cycle": null
+    },
+    "outbound_links": [
+      "https://www.contributor-covenant.org",
+      "https://www.contributor-covenant.org/version/2/1/code_of_conduct.html",
+      "https://github.com/mozilla/diversity",
+      "https://www.contributor-covenant.org/faq",
+      "https://www.contributor-covenant.org/translations",
+      "https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md",
+      "https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.txt",
+      "https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.adoc"
+    ]
+  }
+}

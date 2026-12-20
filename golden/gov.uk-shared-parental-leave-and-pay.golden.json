@@ -2,10 +2,10 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.golden",
-  "updated_at": "2026-12-19T23:39:45Z",
+  "updated_at": "2026-12-20T00:00:47Z",
   "data": {
     "doc": "gov.uk-shared-parental-leave-and-pay",
-    "doc_type": "hr_policy",
+    "doc_type": "reference_material",
     "findings": [
       {
         "class": "threshold_gaming",
@@ -13,7 +13,7 @@
         "anchor": "s2",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-19T23:39:45Z] Statutory entitlement (50/37 weeks)."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] Statutory entitlement (50/37 weeks)."
       },
       {
         "class": "threshold_gaming",
@@ -21,7 +21,7 @@
         "anchor": "s3",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-19T23:39:45Z] Statutory eligibility criteria."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] Statutory eligibility criteria."
       }
     ]
   }

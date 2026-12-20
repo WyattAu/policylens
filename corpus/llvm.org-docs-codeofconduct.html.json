@@ -1,0 +1,104 @@
+{
+  "fmt": "estate.data",
+  "ver": 1,
+  "kind": "policylens.policydoc",
+  "updated_at": "2026-12-19T23:58:14Z",
+  "data": {
+    "source": "public",
+    "doc_type": "code_of_conduct",
+    "version_history": [
+      {
+        "retrieved_at": "2016-07-13T20:48:46Z",
+        "content_hash": "wayback:6UYLQSJOCL43G5Q7DTND6WPVGP7M5JLU",
+        "origin_url": "https://web.archive.org"
+      },
+      {
+        "retrieved_at": "2026-12-08T10:52:13Z",
+        "content_hash": "wayback:JCH4TXKPOITMWNNBUVFQQ2O7BMYPKPAM",
+        "origin_url": "https://web.archive.org"
+      },
+      {
+        "retrieved_at": "2026-12-19T23:58:14Z",
+        "content_hash": "sha256:e8408edd1a5c025918a147f659e0d88c1cce448335a9eb5ff02642da6184e75c",
+        "origin_url": "https://llvm.org/docs/CodeOfConduct.html"
+      }
+    ],
+    "sections": [
+      {
+        "id": "s1",
+        "heading": "LLVM Community Code of Conduct - LLVM",
+        "text": "Generated with Sphinx 7.2.6 and Furo 2024.01.29 --\nLLVM Community Code of Conduct - LLVM\n\nContents\n\nMenu\n\nExpand\n\nLight mode\n\nDark mode\n\nAuto light/dark mode\n\nHide navigation sidebar\n\nHide table of contents sidebar\n\nBack to top\n\nEdit this page\n\nToggle Light / Dark / Auto color theme\n\nToggle table of contents sidebar",
+        "normative_sentences": []
+      },
+      {
+        "id": "s2",
+        "heading": "LLVM Community Code of Conduct#",
+        "text": "The LLVM community has always worked to be a welcoming and respectful\ncommunity, and we want to ensure that doesn’t change as we grow and evolve. To\nthat end, we have a few ground rules that we ask people to adhere to:\n\nbe friendly and patient,\n\nbe welcoming,\n\nbe considerate,\n\nbe respectful,\n\nbe careful in the words that you choose and be kind to others, and\n\nwhen we disagree, try to understand why.\n\nThis isn’t an exhaustive list of things that you can’t do. Rather, take it in\nthe spirit in which it’s intended - a guide to make it easier to communicate\nand participate in the community.\n\nThis code of conduct applies to all spaces managed by the LLVM project or The\nLLVM Foundation. This includes Discord channels, mailing lists, bug trackers,\nLLVM events such as the developer meetings and socials, and any other forums\ncreated by the project that the community uses for communication. It applies to\nall of your communication and conduct in these spaces, including emails, chats,\nthings you say, slides, videos, posters, signs, or even t-shirts you display in\nthese spaces.\n\nIn rare cases, violations of this code outside of these spaces may affect a\nperson’s ability to participate within these spaces. Important examples\ninclude sexual and gender-based violence, hate crimes, and hate speech.\nWe do not conduct proactive research, but we have an obligation to respond\nto any reported concerns. We are not interested in evaluating severity,\nresponding punitively, or holding people accountable. Both the relevance\nand our response is instead focused on how a person’s continued participation\nimpacts the community’s safety, wellbeing, and inclusivity. We specifically\nprioritize remaining a welcoming community to victims as well as groups\nsubjected to systemic marginalization or underrepresentation.\n\nIn addition, violations of this code outside these spaces may, in rare\ncases, affect a person’s ability to participate within them, when the conduct\namounts to an egregious violation of this code.\n\nIf you believe someone is violating the code of conduct, we ask that you report\nit by emailing conduct@llvm.org. For more details please see the\nReporting Guide.\n\nBe friendly and patient.\n\nBe welcoming. We strive to be a community that welcomes and supports\npeople of all backgrounds and identities. This includes, but is not limited\nto members of any race, ethnicity, culture, national origin, colour,\nimmigration status, social and economic class, educational level, sex, sexual\norientation, gender identity and expression, age, size, family status,\npolitical belief, religion or lack thereof, and mental and physical ability.\n\nBe considerate. Your work will be used by other people, and you in turn\nwill depend on the work of others. Any decision you take will affect users\nand colleagues, and you should take those consequences into account. Remember\nthat we’re a world-wide community, so you might not be communicating in\nsomeone else’s primary language.\n\nBe respectful. Not all of us will agree all the time, but disagreement is\nno excuse for poor behavior and poor manners. We might all experience some\nfrustration now and then, but we cannot allow that frustration to turn into\na personal attack. It’s important to remember that a community where people\nfeel uncomfortable or threatened is not a productive one. Members of the LLVM\ncommunity should be respectful when dealing with other members as well as\nwith people outside the LLVM community.\n\nBe careful in the words that you choose and be kind to others. Do not\ninsult or put down other participants. Harassment and other exclusionary\nbehavior aren’t acceptable. This includes, but is not limited to:\n\nViolent threats or language directed against another person.\n\nDiscriminatory jokes and language.\n\nPosting sexually explicit or violent material.\n\nPosting (or threatening to post) other people’s personally identifying\ninformation (“doxing”).\n\nPersonal insults, especially those using racist or sexist terms.\n\nUnwelcome sexual attention.\n\nAdvocating for, or encouraging, any of the above behavior.\n\nIn general, if someone asks you to stop, then stop. Persisting in such\nbehavior after being asked to stop is considered harassment.\n\nWhen we disagree, try to understand why. Disagreements, both social and\ntechnical, happen all the time and LLVM is no exception. It is important that\nwe resolve disagreements and differing views constructively. Remember that\nwe’re different. The strength of LLVM comes from its varied community, people\nfrom a wide range of backgrounds. Different people have different\nperspectives on issues. Being unable to understand why someone holds\na viewpoint doesn’t mean that they’re wrong. Don’t forget that it is human to\nerr and blaming each other doesn’t get us anywhere. Instead, focus on helping\nto resolve issues and learning from mistakes.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s3",
+        "heading": "Reporting#",
+        "text": "If you believe someone is violating the code of conduct you can always report\nit to the LLVM Foundation Code of Conduct Committee by emailing\nconduct@llvm.org. All reports will be kept confidential. This isn’t a public\nlist and only members of the advisory committee will receive the report. For\ndetails on what to include in the report, please see the Reporting Guide.\n\nIf you believe anyone is in physical danger, please notify appropriate law\nenforcement first. If you are unsure what law enforcement agency is\nappropriate, please include this in your report and we will attempt to notify\nthem.\n\nIf the violation occurs at an event such as a Developer Meeting and requires\nimmediate attention, you can also reach out to any of the event organizers or\nstaff. Event organizers and staff will be prepared to handle the incident and\nable to help. If you cannot find one of the organizers, the venue staff can\nlocate one for you. We will also post detailed contact information for specific\nevents as part of each events’ information. In person reports will still be\nkept confidential exactly as above, but also feel free to (anonymously if\nneeded) email conduct@llvm.org.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s4",
+        "heading": "Bans#",
+        "text": "The code of conduct committee may decide to ban an individual from the\ncommunity for violating the code of conduct. The goal of a ban is to protect\ncommunity members from having to interact with people who are consistently not\nrespecting the code of conduct. Please refer to the\nDeveloper Policy section on Bans for how to handle\ninteractions with former community members. If you need further guidance,\nplease contact conduct@llvm.org.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s5",
+        "heading": "Code of Conduct Committee#",
+        "text": "The committee will consist of a minimum of 5 members and members are asked to\nserve at least a 1 year term. New committee members will be selected by the\ncurrent committee and the LLVM Foundation Board of Directors.\n\nWhen responding to a Code of Conduct report, the committee follows the\nfollowing\nResponse Guide.\n\nThe current committee members are:\n\nAaron Ballman (aaron.ballman@llvm.org)\n\nKristof Beyls (kristof.beyls@llvm.org)\n\nDavid Blaikie (dblaikie@llvm.org)\n\nJonas Devlieghere (jdevlieghere@llvm.org)\n\nCyndy Ishida (cishida@llvm.org)\n\nTanya Lattner (tanyalattner@llvm.org)\n\nStella Stamenova (sstamenova@llvm.org)",
+        "normative_sentences": []
+      },
+      {
+        "id": "s6",
+        "heading": "Transparency Reports#",
+        "text": "July 15, 2025\n\nJuly 15, 2024\n\nJuly 15, 2023\n\nJuly 15, 2022\n\nApril 28, 2022\n\nFor details about what a Transparency Report is and what it contains, please see the Response Guide.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s7",
+        "heading": "Questions?#",
+        "text": "If you have questions, please feel free to contact the LLVM Foundation Code of\nConduct Committee by emailing conduct@llvm.org.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s8",
+        "heading": "Thanks!#",
+        "text": "This text is based on the Django Project Code of Conduct, which is in turn\nbased on wording from the Speak Up! project.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s9",
+        "heading": "License#",
+        "text": "All content on this page is licensed under a Creative Commons Attribution 3.0\nUnported License.",
+        "normative_sentences": []
+      }
+    ],
+    "defined_terms": {},
+    "cross_refs": [],
+    "metadata": {
+      "owner": null,
+      "approved_at": null,
+      "review_cycle": null
+    },
+    "outbound_links": [
+      "https://github.com/llvm/llvm-project/edit/main/llvm/docs/CodeOfConduct.md",
+      "https://hr.un.org/sites/hr.un.org/files/SEA%20Glossary%20%20%5BSecond%20Edition%20-%202017%5D%20-%20English_0.pdf",
+      "https://hatecrime.osce.org",
+      "https://www.un.org/en/genocideprevention/documents/UN%20Strategy%20and%20Plan%20of%20Action%20on%20Hate%20Speech%2018%20June%20SYNOPSIS.pdf",
+      "https://discourse.llvm.org/t/llvm-code-of-conduct-transparency-report-july-15-2024-july-15-2025/88622",
+      "https://discourse.llvm.org/t/llvm-code-of-conduct-transparency-report-july-15-2023-july-15-2024/82687",
+      "https://llvm.org/coc-reports/2023-07-15-report.html",
+      "https://llvm.org/coc-reports/2022-07-15-report.html",
+      "https://llvm.org/coc-reports/2022-04-28-report.html",
+      "https://www.djangoproject.com/conduct/",
+      "http://speakup.io/coc.html",
+      "http://creativecommons.org/licenses/by/3.0/"
+    ]
+  }
+}

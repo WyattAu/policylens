@@ -1,0 +1,44 @@
+{
+  "fmt": "estate.data",
+  "ver": 1,
+  "kind": "policylens.golden",
+  "updated_at": "2026-12-20T00:00:47Z",
+  "data": {
+    "doc": "contributor-covenant.org-version-2-1-code-of-conduct.html",
+    "doc_type": "code_of_conduct",
+    "findings": [
+      {
+        "class": "vague_trigger",
+        "quote": "Community leaders are responsible for clarifying and enforcing our standards of acceptable behavior and will take appropriate and fair corrective action in response to any behavior that they deem inappropriate, threatening, offensive, or harmful.",
+        "anchor": "s4",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] Responsibility explicitly assigned (`responsible for clarifying and enforcing`); acceptable behavior is defined by the covenant's own standards section."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "Community leaders have the right and responsibility to remove, edit, or reject comments, commits, code, wiki edits, issues, and other contributions that are not aligned to this Code of Conduct, and will communicate reasons for moderation decisions when appropriate.",
+        "anchor": "s4",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] Explicit right-and-responsibility grant; the grant IS the enforcement mechanism."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "All complaints will be reviewed and investigated promptly and fairly.",
+        "anchor": "s6",
+        "severity": "low",
+        "verdict": "confirmed",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] Double vague qualifier (`promptly and fairly`) on the complaint-handling duty with no timeframe and no fairness criteria - the classic, well-documented CoC weakness."
+      },
+      {
+        "class": "missing_quadruple",
+        "quote": "All community leaders are obligated to respect the privacy and security of the reporter of any incident.",
+        "anchor": "s6",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] Reporter-privacy duty's consequence lives in the covenant's own enforcement section (cross-referenced mechanism)."
+      }
+    ]
+  }
+}

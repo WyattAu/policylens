@@ -1,0 +1,100 @@
+{
+  "fmt": "estate.data",
+  "ver": 1,
+  "kind": "policylens.golden",
+  "updated_at": "2026-12-20T00:00:47Z",
+  "data": {
+    "doc": "apache.org-foundation-policies-conduct.html",
+    "doc_type": "code_of_conduct",
+    "findings": [
+      {
+        "class": "vague_trigger",
+        "quote": "Each ASF Project Management Committee (PMC) is responsible for clarifying and\nenforcing standards of acceptable behavior within their community, and may\ntake appropriate and fair corrective action in response to any behavior that\nis inconsistent with this Code of Conduct.",
+        "anchor": "s4",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] ASF conduct policy grants responsibilities explicitly (right AND responsibility) or names the deciding body; criteria for delegation/recusal are enumerated in the text."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "PMC members have the right and responsibility to remove or reject comments,\ncommits, code, wiki edits, issues, and other contributions that are not\naligned with this Code of Conduct, and to communicate reasons for their\ndecisions when appropriate.",
+        "anchor": "s4",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] ASF conduct policy grants responsibilities explicitly (right AND responsibility) or names the deciding body; criteria for delegation/recusal are enumerated in the text."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "For matters that go beyond the scope of a single project or raise\nFoundation-wide concerns, the ASF President (or their designee) may investigate\nand take appropriate action, or escalate to the ASF Board or an ASF Officer if\nnecessary.",
+        "anchor": "s4",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] ASF conduct policy grants responsibilities explicitly (right AND responsibility) or names the deciding body; criteria for delegation/recusal are enumerated in the text."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "For matters that go beyond the scope of a single project or raise\nFoundation-wide concerns, the ASF President (or their designee) may investigate\nand take appropriate action, or escalate to the ASF Board or an ASF Officer if\nnecessary.",
+        "anchor": "s4",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] ASF conduct policy grants responsibilities explicitly (right AND responsibility) or names the deciding body; criteria for delegation/recusal are enumerated in the text."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "In such circumstances, responsibility for handling the report\nshould be delegated to uninvolved PMC members or escalated as appropriate.",
+        "anchor": "s5",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] ASF conduct policy grants responsibilities explicitly (right AND responsibility) or names the deciding body; criteria for delegation/recusal are enumerated in the text."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "This includes cases where the\nindividual is a party to the report, has a close personal or professional\nrelationship with one of the parties, or may otherwise be perceived as lacking\nimpartiality.",
+        "anchor": "s5",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] ASF conduct policy grants responsibilities explicitly (right AND responsibility) or names the deciding body; criteria for delegation/recusal are enumerated in the text."
+      },
+      {
+        "class": "missing_quadruple",
+        "quote": "To preserve fairness and avoid conflicts of interest, any PMC member,\nASF officer, or Member who is directly involved in or personally connected to\na reported incident must recuse themselves from participating in the review,\ndecision-making, or enforcement process.",
+        "anchor": "s5",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] ASF conduct policy grants responsibilities explicitly (right AND responsibility) or names the deciding body; criteria for delegation/recusal are enumerated in the text."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "This can be done in public\nor private, as appropriate, but all responses should themselves remain\nrespectful and constructive.",
+        "anchor": "s7",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] ASF conduct policy grants responsibilities explicitly (right AND responsibility) or names the deciding body; criteria for delegation/recusal are enumerated in the text."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "If you are unable to resolve the situation, or feel unsafe or uncomfortable\naddressing it, you may report compliance issues in confidence to:\n\nThe Code of Conduct Enforcement Committee (conduct@apache.org)\n\nPresident of The Apache Software Foundation (president@apache.org)\n\nExecutive Vice President of The Apache Software Foundation\n\nOr one of the ASF's designated volunteers\n\nTo file a formal complaint, use this template to submit your report.",
+        "anchor": "s7",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] ASF conduct policy grants responsibilities explicitly (right AND responsibility) or names the deciding body; criteria for delegation/recusal are enumerated in the text."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "The President (or a designated officer) may refer a report to the relevant PMC\nif the issue is project-specific, or handle it directly in Foundation-wide\ncases.",
+        "anchor": "s7",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] ASF conduct policy grants responsibilities explicitly (right AND responsibility) or names the deciding body; criteria for delegation/recusal are enumerated in the text."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "When a Code of Conduct concern is raised, ASF officers or PMCs will assess the\nissue and determine the appropriate response using the following guidelines.",
+        "anchor": "s8",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] ASF conduct policy grants responsibilities explicitly (right AND responsibility) or names the deciding body; criteria for delegation/recusal are enumerated in the text."
+      }
+    ]
+  }
+}

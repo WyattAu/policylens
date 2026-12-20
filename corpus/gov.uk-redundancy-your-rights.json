@@ -2,10 +2,10 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.policydoc",
-  "updated_at": "2026-12-19T23:21:28Z",
+  "updated_at": "2026-12-19T23:58:14Z",
   "data": {
     "source": "public",
-    "doc_type": "hr_policy",
+    "doc_type": "reference_material",
     "version_history": [
       {
         "retrieved_at": "2019-10-06T18:59:50Z",
@@ -18,8 +18,8 @@
         "origin_url": "https://web.archive.org"
       },
       {
-        "retrieved_at": "2026-12-19T23:21:28Z",
-        "content_hash": "sha256:a3c7f3a497f56dfaf69a8306730445e0492eaafcd30bd18f907c89df8c5c3e40",
+        "retrieved_at": "2026-12-19T23:58:14Z",
+        "content_hash": "sha256:c10d33bbb18f552cdf090ac4978bc58460b90a95f6d77072add766d7fdd9ae71",
         "origin_url": "https://www.gov.uk/redundancy-your-rights"
       }
     ],

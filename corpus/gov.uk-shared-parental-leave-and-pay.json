@@ -2,10 +2,10 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.policydoc",
-  "updated_at": "2026-12-19T23:21:28Z",
+  "updated_at": "2026-12-19T23:58:14Z",
   "data": {
     "source": "public",
-    "doc_type": "hr_policy",
+    "doc_type": "reference_material",
     "version_history": [
       {
         "retrieved_at": "2015-03-15T23:58:07Z",
@@ -18,8 +18,8 @@
         "origin_url": "https://web.archive.org"
       },
       {
-        "retrieved_at": "2026-12-19T23:21:28Z",
-        "content_hash": "sha256:134264640f9562ce142765f40ca3744dbb87015bf7e726a7c94f6be416ea62a9",
+        "retrieved_at": "2026-12-19T23:58:14Z",
+        "content_hash": "sha256:80b76de4e6eaa18a708cda7aaf216fa35ba418a8df86cf6d416fef5fc55c7449",
         "origin_url": "https://www.gov.uk/shared-parental-leave-and-pay"
       }
     ],

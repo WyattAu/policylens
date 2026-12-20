@@ -168,7 +168,7 @@ pub async fn ingest_url(
         .map(|s| s.text.as_str())
         .collect::<Vec<&str>>()
         .join(" ");
-    let doc_type = crate::classify::classify(&extracted.title, &body_text);
+    let doc_type = crate::classify::classify(&extracted.title, &body_text, url);
     let defined_terms = crate::terms::extract_defined_terms(&extracted.sections);
     let mut version_history: Vec<VersionRecord> = Vec::new();
     if let Ok(rows) = fetcher.wayback_rows(url).await {

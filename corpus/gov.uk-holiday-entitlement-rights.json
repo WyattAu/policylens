@@ -2,10 +2,10 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.policydoc",
-  "updated_at": "2026-12-19T23:21:28Z",
+  "updated_at": "2026-12-19T23:58:14Z",
   "data": {
     "source": "public",
-    "doc_type": "hr_policy",
+    "doc_type": "reference_material",
     "version_history": [
       {
         "retrieved_at": "2012-10-17T20:48:25Z",
@@ -18,8 +18,8 @@
         "origin_url": "https://web.archive.org"
       },
       {
-        "retrieved_at": "2026-12-19T23:21:28Z",
-        "content_hash": "sha256:281c31dc045f9f8b37388fb212e15321591f2a8b77fff4640a0d618c03932ba3",
+        "retrieved_at": "2026-12-19T23:58:14Z",
+        "content_hash": "sha256:d2739b7dd22b90b48373f7e2261a67674f9e1ea7157a0cd953a4f1e3b3e805cc",
         "origin_url": "https://www.gov.uk/holiday-entitlement-rights"
       }
     ],

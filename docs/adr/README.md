@@ -20,3 +20,5 @@ deprecated/superseded lifecycle.
 | [0013](0013-loom-miri-disabled-at-mvp.md) | House extras loom and miri disabled at MVP | accepted | 2026-12-19 |
 | [0014](0014-headless-chromium-fallback-leg.md) | JS-rendered pages via headless chromium fallback leg | accepted | 2026-12-19 |
 | [0015](0015-llm-kit-wait-for-publish-trigger.md) | llm-kit wait-for-publish with January 15 trigger | accepted | 2026-12-19 |
+| [0016](0016-reference-material-routing.md) | Reference-material routing at stage 0 | accepted | 2026-12-19 |
+| [0017](0017-foundations-first-acquisition.md) | Foundations-first corporate corpus acquisition | accepted | 2026-12-19 |

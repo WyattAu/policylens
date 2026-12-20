@@ -2,10 +2,10 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.golden",
-  "updated_at": "2026-12-19T23:39:45Z",
+  "updated_at": "2026-12-20T00:00:47Z",
   "data": {
     "doc": "gov.uk-national-minimum-wage-rates",
-    "doc_type": "hr_policy",
+    "doc_type": "reference_material",
     "findings": [
       {
         "class": "missing_quadruple",
@@ -13,7 +13,7 @@
         "anchor": "s2",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-19T23:39:45Z] Statutory age thresholds."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] Statutory age thresholds."
       },
       {
         "class": "threshold_gaming",
@@ -21,7 +21,7 @@
         "anchor": "s3",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-19T23:39:45Z] Scheduled-change rule (1 April) is precise, not vague."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] Scheduled-change rule (1 April) is precise, not vague."
       },
       {
         "class": "threshold_gaming",
@@ -29,7 +29,7 @@
         "anchor": "s4",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-19T23:39:45Z] Statutory apprentice-rate criteria."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] Statutory apprentice-rate criteria."
       },
       {
         "class": "threshold_gaming",
@@ -37,7 +37,7 @@
         "anchor": "s4",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-19T23:39:45Z] Statutory criteria."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] Statutory criteria."
       }
     ]
   }

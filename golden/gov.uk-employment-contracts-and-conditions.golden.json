@@ -2,10 +2,10 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.golden",
-  "updated_at": "2026-12-19T23:27:13Z",
+  "updated_at": "2026-12-19T23:59:27Z",
   "data": {
     "doc": "gov.uk-employment-contracts-and-conditions",
-    "doc_type": "hr_policy",
+    "doc_type": "reference_material",
     "findings": []
   }
 }

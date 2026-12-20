@@ -2,10 +2,10 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.policydoc",
-  "updated_at": "2026-12-19T23:21:28Z",
+  "updated_at": "2026-12-19T23:58:14Z",
   "data": {
     "source": "public",
-    "doc_type": "hr_policy",
+    "doc_type": "reference_material",
     "version_history": [
       {
         "retrieved_at": "2012-03-06T10:19:33Z",
@@ -18,8 +18,8 @@
         "origin_url": "https://web.archive.org"
       },
       {
-        "retrieved_at": "2026-12-19T23:21:28Z",
-        "content_hash": "sha256:686367a533cdfb20f063d3b5c3fcfb9fea68c4d4bfb9b1a90996cda7a2382963",
+        "retrieved_at": "2026-12-19T23:58:14Z",
+        "content_hash": "sha256:9abba8d2cda0c7e68cbb80cd9bfc82535b1eea0439b5489df87c8acc3d2a4299",
         "origin_url": "https://www.gov.uk/employment-contracts-and-conditions"
       }
     ],

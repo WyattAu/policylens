@@ -1,0 +1,44 @@
+{
+  "fmt": "estate.data",
+  "ver": 1,
+  "kind": "policylens.golden",
+  "updated_at": "2026-12-20T00:00:47Z",
+  "data": {
+    "doc": "llvm.org-docs-codeofconduct.html",
+    "doc_type": "code_of_conduct",
+    "findings": [
+      {
+        "class": "vague_trigger",
+        "quote": "If you believe anyone is in physical danger, please notify appropriate law\nenforcement first.",
+        "anchor": "s3",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] LLVM CoC handles the flagged vagueness in the adjacent sentence (agency guidance) or states governance minimums precisely; reporting rights are intended permissions."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "If you are unsure what law enforcement agency is\nappropriate, please include this in your report and we will attempt to notify\nthem.",
+        "anchor": "s3",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] LLVM CoC handles the flagged vagueness in the adjacent sentence (agency guidance) or states governance minimums precisely; reporting rights are intended permissions."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "If you believe someone is violating the code of conduct you can always report\nit to the LLVM Foundation Code of Conduct Committee by emailing\nconduct@llvm.org.",
+        "anchor": "s3",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] LLVM CoC handles the flagged vagueness in the adjacent sentence (agency guidance) or states governance minimums precisely; reporting rights are intended permissions."
+      },
+      {
+        "class": "threshold_gaming",
+        "quote": "The committee will consist of a minimum of 5 members and members are asked to\nserve at least a 1 year term.",
+        "anchor": "s5",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] LLVM CoC handles the flagged vagueness in the adjacent sentence (agency guidance) or states governance minimums precisely; reporting rights are intended permissions."
+      }
+    ]
+  }
+}

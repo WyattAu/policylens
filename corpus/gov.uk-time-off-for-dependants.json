@@ -2,10 +2,10 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.policydoc",
-  "updated_at": "2026-12-19T23:21:28Z",
+  "updated_at": "2026-12-19T23:58:14Z",
   "data": {
     "source": "public",
-    "doc_type": "hr_policy",
+    "doc_type": "reference_material",
     "version_history": [
       {
         "retrieved_at": "2012-04-05T10:42:52Z",
@@ -18,8 +18,8 @@
         "origin_url": "https://web.archive.org"
       },
       {
-        "retrieved_at": "2026-12-19T23:21:28Z",
-        "content_hash": "sha256:1fb384830dffc2c2e15768dd6f389871ed475d21cc06216321674c2e21d7d9bc",
+        "retrieved_at": "2026-12-19T23:58:14Z",
+        "content_hash": "sha256:1e6a7f02ea88d2a5d78b879e154208fa1378b8cc236050bc3c2fbf0a22da7b5c",
         "origin_url": "https://www.gov.uk/time-off-for-dependants"
       }
     ],

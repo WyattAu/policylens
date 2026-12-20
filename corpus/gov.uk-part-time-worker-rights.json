@@ -2,10 +2,10 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.policydoc",
-  "updated_at": "2026-12-19T23:21:28Z",
+  "updated_at": "2026-12-19T23:58:14Z",
   "data": {
     "source": "public",
-    "doc_type": "hr_policy",
+    "doc_type": "reference_material",
     "version_history": [
       {
         "retrieved_at": "2012-04-05T10:40:43Z",
@@ -18,8 +18,8 @@
         "origin_url": "https://web.archive.org"
       },
       {
-        "retrieved_at": "2026-12-19T23:21:28Z",
-        "content_hash": "sha256:650d0fee32f66a60cb00c273a0e533933f4c4c6f85ee212966823e2ef2233961",
+        "retrieved_at": "2026-12-19T23:58:14Z",
+        "content_hash": "sha256:19619c89d493871887865d9df32f57a4e38a72557fa1b88202a059c9e986cc36",
         "origin_url": "https://www.gov.uk/part-time-worker-rights"
       }
     ],

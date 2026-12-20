@@ -43,6 +43,7 @@ fn main() {
     let mut measured_docs: usize = 0;
     let mut no_findings_docs: usize = 0;
     let mut unreviewed_pending: usize = 0;
+    let mut reference_docs: usize = 0;
     for gfile in &golden_files {
         let Ok(raw) = std::fs::read_to_string(gfile) else {
             continue;
@@ -66,6 +67,16 @@ fn main() {
         };
         let findings = run_static_passes(doc);
         let report = gate(doc, findings);
+        if doc.doc_type == policylens_core::DocType::ReferenceMaterial {
+            // ADR-0016: reference material is informational; its findings
+            // stay golden-recorded but exit the precision denominator.
+            reference_docs += 1;
+            println!(
+                "{name}: REFERENCE (informational only) - {} findings, excluded from precision",
+                report.accepted.len()
+            );
+            continue;
+        }
         let eval = eval_precision_at_topn(&report.accepted, &golden, TOPN);
         let doc_confirmed: usize = eval.classes.iter().map(|c| c.confirmed).sum();
         let doc_reviewed: usize = eval.classes.iter().map(|c| c.reviewed).sum();
@@ -103,7 +114,7 @@ fn main() {
         let p = f64::from(u32::try_from(total_confirmed).unwrap_or(0))
             / f64::from(u32::try_from(total_reviewed).unwrap_or(1));
         println!(
-            "corpus precision: {total_confirmed}/{total_reviewed} = {p:.2} across {measured_docs} measured docs ({no_findings_docs} without findings)"
+            "corpus precision: {total_confirmed}/{total_reviewed} = {p:.2} across {measured_docs} measured docs ({no_findings_docs} without findings, {reference_docs} reference)"
         );
     } else {
         println!(

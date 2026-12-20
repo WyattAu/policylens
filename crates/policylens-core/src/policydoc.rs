@@ -37,6 +37,10 @@ pub enum DocType {
     AcceptableUse,
     /// HR policy: leave, grievance, disciplinary, and similar.
     HrPolicy,
+    /// Reference material about rules (gov.uk statutory pages, guidance
+    /// portals): describes rights and duties but binds no party. Routed
+    /// to informational analysis per ADR-0016.
+    ReferenceMaterial,
     /// Anything the classifier cannot place yet.
     Other,
 }

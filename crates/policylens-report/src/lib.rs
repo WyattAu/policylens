@@ -91,9 +91,14 @@ pub fn render_report(doc: &PolicyDoc, doc_name: &str, findings: &[Finding]) -> S
         .first()
         .map_or_else(|| doc_name.to_string(), |s| s.heading.clone());
     let _ = write!(out, "# Redline report: {title}\n\n");
+    let mode_note = if doc.doc_type == DocType::ReferenceMaterial {
+        "reference (informational only; findings are not enforcement defects)"
+    } else {
+        "binding instrument"
+    };
     let _ = write!(
         out,
-        "- Document: `{doc_name}` ({:?})\n- Sections: {}\n- Revisions on record: {}\n- Findings: {}\n\n",
+        "- Document: `{doc_name}` ({:?})\n- Mode: {mode_note}\n- Sections: {}\n- Revisions on record: {}\n- Findings: {}\n\n",
         doc.doc_type,
         doc.sections.len(),
         doc.version_history.len(),

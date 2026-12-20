@@ -1,0 +1,101 @@
+{
+  "fmt": "estate.data",
+  "ver": 1,
+  "kind": "policylens.policydoc",
+  "updated_at": "2026-12-19T23:58:14Z",
+  "data": {
+    "source": "public",
+    "doc_type": "code_of_conduct",
+    "version_history": [
+      {
+        "retrieved_at": "2014-12-29T11:27:01Z",
+        "content_hash": "wayback:N2FIP32BG546WTZNBDRKJIM4VOWHKRUZ",
+        "origin_url": "https://web.archive.org"
+      },
+      {
+        "retrieved_at": "2026-12-16T08:30:14Z",
+        "content_hash": "wayback:5UX74SRU5FI6BUYIZBICWUSXSP5A5LUQ",
+        "origin_url": "https://web.archive.org"
+      },
+      {
+        "retrieved_at": "2026-12-19T23:58:14Z",
+        "content_hash": "sha256:a44dfbfa93cbb76ab181dafd59e4fc40a513646738f2f68ee5464edc9c7687fa",
+        "origin_url": "https://www.apache.org/foundation/policies/conduct.html"
+      }
+    ],
+    "sections": [
+      {
+        "id": "s1",
+        "heading": "Code of Conduct | Apache Software Foundation",
+        "text": "Code of Conduct | Apache Software Foundation\n\nNavigation --",
+        "normative_sentences": []
+      },
+      {
+        "id": "s2",
+        "heading": "Our Pledge&para;",
+        "text": "We, as participants in the Apache Software Foundation, including contributors,\ncommitters, Project Management Committee (PMC) members, ASF Members, and\nofficers, pledge to make participation in our community a harassment-free\nexperience for everyone, regardless of age, body size, visible or invisible\ndisability, ethnicity, sex characteristics, gender identity and expression,\nlevel of experience, education, socio-economic status, nationality, personal\nappearance, race, caste, color, religion, or sexual identity and orientation.\n\nWe pledge to act and interact in ways that contribute to an open, welcoming,\ndiverse, inclusive, and healthy community.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s3",
+        "heading": "Our Standards&para;",
+        "text": "Examples of behavior that contributes to a positive environment for our\ncommunity include:\n\nDemonstrating empathy and kindness toward others\n\nBeing respectful of differing opinions, viewpoints, and experiences\n\nGiving and gracefully accepting constructive feedback\n\nAccepting responsibility and apologizing to those affected by our mistakes,\nand learning from the experience\n\nFocusing on what is best not just for us as individuals, but for the ASF and\nthe overall community\n\nExamples of unacceptable behavior include:\n\nThe use of sexualized language or imagery, and unwelcome sexual attention\nor advances\n\nTrolling, insulting or derogatory comments, and personal or political attacks\n\nPublic or private harassment\n\nPublishing others' private information (such as a physical or email address)\nwithout explicit permission\n\nOther conduct which could reasonably be considered inappropriate in a\nprofessional or open source setting",
+        "normative_sentences": []
+      },
+      {
+        "id": "s4",
+        "heading": "Enforcement Responsibilities&para;",
+        "text": "Each ASF Project Management Committee (PMC) is responsible for clarifying and\nenforcing standards of acceptable behavior within their community, and may\ntake appropriate and fair corrective action in response to any behavior that\nis inconsistent with this Code of Conduct.\n\nPMC members have the right and responsibility to remove or reject comments,\ncommits, code, wiki edits, issues, and other contributions that are not\naligned with this Code of Conduct, and to communicate reasons for their\ndecisions when appropriate.\n\nFor matters that go beyond the scope of a single project or raise\nFoundation-wide concerns, the ASF President (or their designee) may investigate\nand take appropriate action, or escalate to the ASF Board or an ASF Officer if\nnecessary.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s5",
+        "heading": "Recusal&para;",
+        "text": "To preserve fairness and avoid conflicts of interest, any PMC member,\nASF officer, or Member who is directly involved in or personally connected to\na reported incident must recuse themselves from participating in the review,\ndecision-making, or enforcement process. This includes cases where the\nindividual is a party to the report, has a close personal or professional\nrelationship with one of the parties, or may otherwise be perceived as lacking\nimpartiality. In such circumstances, responsibility for handling the report\nshould be delegated to uninvolved PMC members or escalated as appropriate.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s6",
+        "heading": "Scope&para;",
+        "text": "This Code of Conduct applies to all ASF projects, mailing lists, source code\nrepositories, issue trackers, events, chat services and community spaces,\nwhether official or unofficial, and also applies when individuals are\nrepresenting ASF or its projects in public spaces. Representation may include\nusing an official ASF email address, posting via an official project or\nFoundation social media account, or serving as a delegate at an online or\noffline event. It also applies to ASF-wide channels, including the\nmembers@apache.org mailing list, ASF chat services, and other internal\nplatforms.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s7",
+        "heading": "Reporting Guidelines&para;",
+        "text": "While all participants should adhere to this Code of Conduct, we recognize that\npeople may have a bad day or be unaware of the guidelines. When that happens,\nyou may respond by pointing out the Code of Conduct. This can be done in public\nor private, as appropriate, but all responses should themselves remain\nrespectful and constructive.\n\nAssume good faith: it's more likely someone is unaware of how their behavior\nwas received than intentionally trying to be harmful.\n\nFor issues that are specific to a single ASF project, reports may be directed\nto that project's Project Management Committee (PMC), typically via its private\nmailing list (e.g., private@project.apache.org).\n\nIf you are unable to resolve the situation, or feel unsafe or uncomfortable\naddressing it, you may report compliance issues in confidence to:\n\nThe Code of Conduct Enforcement Committee (conduct@apache.org)\n\nPresident of The Apache Software Foundation (president@apache.org)\n\nExecutive Vice President of The Apache Software Foundation\n\nOr one of the ASF's designated volunteers\n\nTo file a formal complaint, use this template to submit your report.\n\nThe President (or a designated officer) may refer a report to the relevant PMC\nif the issue is project-specific, or handle it directly in Foundation-wide\ncases. Privacy and discretion will be respected in all cases.\n\nIf the concern is about inappropriate content in documentation or code (e.g.,\ninappropriate language), please report it privately to the project's private\nmailing list (e.g., private@project.apache.org). If you have the necessary\naccess, consider resolving or removing the concerning material with sensitivity\nto the perspective of the reporter.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s8",
+        "heading": "Enforcement Process&para;",
+        "text": "When a Code of Conduct concern is raised, ASF officers or PMCs will assess the\nissue and determine the appropriate response using the following guidelines.\n\nNote on Frivolous or Malicious Complaints\nThe ASF values and encourages good-faith reporting of concerns. While most\nreports are raised constructively, knowingly filing false or malicious\ncomplaints, or repeatedly misusing the reporting process, may itself be\ntreated as a violation of this Code of Conduct.\n\n1. No Action\nCommunity Impact: Concerns raised do not represent a violation or do not rise\nto the level of requiring intervention.\nConsequence: No formal correction steps; may include an informational\nclarification for awareness.\n\n2. Correction\nCommunity Impact: Use of inappropriate language or other behavior deemed\nunprofessional or unwelcome in the community.\nConsequence: A private, written warning, providing clarity around the nature\nof the violation and an explanation of why the behavior was inappropriate. A\npublic apology may be requested.\n\n3. Warning\nCommunity Impact: A violation through a single incident or series of actions.\nConsequence: A warning with consequences for continued behavior. No\ninteraction with the people involved, including unsolicited interaction with\nthose enforcing the Code of Conduct, for a specified period of time. This\nincludes avoiding community spaces and external channels like social media.\nViolating these terms may lead to a temporary or permanent ban.\n\n4. Temporary Ban\nCommunity Impact: A serious violation of community standards, including\nsustained inappropriate behavior.\nConsequence: A temporary ban from any public interaction with the community.\nNo public or private interaction with the people involved, including\nunsolicited interaction with those enforcing the Code of Conduct, is allowed\nduring this period. Violating these terms may result in a permanent ban.\n\n5. Permanent Ban\nCommunity Impact: A pattern of violating community standards, including\nsustained inappropriate behavior, harassment of an individual, or aggression\ntoward or disparagement of classes of individuals.\nConsequence: A permanent ban from any form of public interaction within\nthe community.\n\nIn the case of ASF Members, any such action must be consistent with\nASF Bylaw 4.7,\nwhich requires a vote of the Membership to terminate ASF membership. A PMC or\nASF Officer may recommend a temporary exclusion from specific channels or\nevents pending that process.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s9",
+        "heading": "Attribution&para;",
+        "text": "This Code of Conduct is adapted from the Contributor Covenant, version 2.1,\navailable at https://www.contributor-covenant.org/version/2/1/code_of_conduct.html.\n\nCommunity Impact Guidelines were inspired by Mozilla's code of conduct\nenforcement ladder.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s10",
+        "heading": "Subscribe to ASF Plus One, Our Monthly Newsletter",
+        "text": "Subscribe Now\n\n/ Footer --",
+        "normative_sentences": []
+      }
+    ],
+    "defined_terms": {},
+    "cross_refs": [],
+    "metadata": {
+      "owner": null,
+      "approved_at": null,
+      "review_cycle": null
+    },
+    "outbound_links": [
+      "https://www.apache.org/foundation/bylaws.html#termination",
+      "https://www.contributor-covenant.org/version/2/1/code_of_conduct.html",
+      "https://news.apache.org/newsletter"
+    ]
+  }
+}

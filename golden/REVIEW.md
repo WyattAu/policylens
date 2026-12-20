@@ -4,6 +4,8 @@ Flip `verdict` to `confirmed` or `false_positive` in each envelope;
 unverified findings do not count toward precision (ADR-0010).
 
 - `apple.com-legal-privacy-en-wwgolden.json` - 28 findings to review
+- `apache.org-foundation-policies-conduct.htmlgolden.json` - 11 findings to review
+- `contributor-covenant.org-version-2-1-code-of-conduct.htmlgolden.json` - 4 findings to review
 - `gov.uk-agency-workers-your-rightsgolden.json` - 0 findings to review
 - `gov.uk-disciplinary-procedures-and-action-at-workgolden.json` - 0 findings to review
 - `gov.uk-dismissalgolden.json` - 1 findings to review
@@ -22,5 +24,7 @@ unverified findings do not count toward precision (ADR-0010).
 - `gov.uk-statutory-sick-paygolden.json` - 2 findings to review
 - `gov.uk-time-off-for-dependantsgolden.json` - 1 findings to review
 - `gov.uk-whistleblowinggolden.json` - 2 findings to review
+- `llvm.org-docs-codeofconduct.htmlgolden.json` - 4 findings to review
 - `python.org-psf-codeofconductgolden.json` - 6 findings to review
 - `rust-lang.org-policies-code-of-conductgolden.json` - 0 findings to review
+- `w3.org-policies-code-of-conductgolden.json` - 9 findings to review

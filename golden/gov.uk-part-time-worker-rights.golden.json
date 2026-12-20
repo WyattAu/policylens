@@ -2,10 +2,10 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.golden",
-  "updated_at": "2026-12-19T23:39:45Z",
+  "updated_at": "2026-12-20T00:00:47Z",
   "data": {
     "doc": "gov.uk-part-time-worker-rights",
-    "doc_type": "hr_policy",
+    "doc_type": "reference_material",
     "findings": [
       {
         "class": "threshold_gaming",
@@ -13,7 +13,7 @@
         "anchor": "s2",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-19T23:39:45Z] Descriptive of the statutory definition."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] Descriptive of the statutory definition."
       },
       {
         "class": "threshold_gaming",
@@ -21,7 +21,7 @@
         "anchor": "s2",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-19T23:39:45Z] Worked statutory example (pro-rata bonus)."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] Worked statutory example (pro-rata bonus)."
       },
       {
         "class": "discretionary_obligation",
@@ -29,7 +29,7 @@
         "anchor": "s3",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-19T23:39:45Z] `may` constrained by the statutory objective-justification test stated in the same passage."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] `may` constrained by the statutory objective-justification test stated in the same passage."
       },
       {
         "class": "missing_quadruple",
@@ -37,7 +37,7 @@
         "anchor": "s3",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-19T23:39:45Z] The evidential burden IS the enforcement mechanism, stated here."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] The evidential burden IS the enforcement mechanism, stated here."
       },
       {
         "class": "threshold_gaming",
@@ -45,7 +45,7 @@
         "anchor": "s4",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-19T23:39:45Z] Statutory deadline (21 days), precisely stated."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] Statutory deadline (21 days), precisely stated."
       },
       {
         "class": "missing_quadruple",
@@ -53,7 +53,7 @@
         "anchor": "s4",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-19T23:39:45Z] Genre: statutory page."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] Genre: statutory page."
       }
     ]
   }

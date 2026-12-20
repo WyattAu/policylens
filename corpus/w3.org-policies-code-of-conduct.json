@@ -1,0 +1,227 @@
+{
+  "fmt": "estate.data",
+  "ver": 1,
+  "kind": "policylens.policydoc",
+  "updated_at": "2026-12-19T23:58:14Z",
+  "data": {
+    "source": "public",
+    "doc_type": "code_of_conduct",
+    "version_history": [
+      {
+        "retrieved_at": "2024-02-05T17:59:53Z",
+        "content_hash": "wayback:KL5TZOXR3LENTCL7ZKCDJ2QHWCB4QIDF",
+        "origin_url": "https://web.archive.org"
+      },
+      {
+        "retrieved_at": "2026-12-16T07:17:15Z",
+        "content_hash": "wayback:6WT5RYQKCLTGLAVFGBKEGVRNY3P2OM3V",
+        "origin_url": "https://web.archive.org"
+      },
+      {
+        "retrieved_at": "2026-12-19T23:58:14Z",
+        "content_hash": "sha256:693e00d7049d8bde40df1022aa6948bc357d8aa04b4615b3f38eb8330937ef3a",
+        "origin_url": "https://www.w3.org/policies/code-of-conduct/"
+      }
+    ],
+    "sections": [
+      {
+        "id": "s1",
+        "heading": "Positive Work Environment at W3C: Code of Conduct",
+        "text": "Positive Work Environment at W3C: Code of Conduct",
+        "normative_sentences": []
+      },
+      {
+        "id": "s2",
+        "heading": "Positive Work Environment at W3C: Code of Conduct",
+        "text": "18 March 2024\n\nMore details about this document\n\nThis version:\nhttps://www.w3.org/policies/code-of-conduct/20240318/\n\nLatest published version:\nhttps://www.w3.org/policies/code-of-conduct/\n\nLatest editor's draft:https://www.w3.org/policies/code-of-conduct/drafts/\nPrevious version:https://www.w3.org/Consortium/cepc/cepc-20200716/\nHistory:\nCommit history\n\nEditors:\nTzviya Siegman (Wiley)\n\nAnqi Li(Angel) (W3C)\n\nAda Rose Cannon (Samsung)\n\nWendy Reid (Rakuten Kobo)\n\nFeedback:\nGitHub w3c/PWETF\n(pull requests,\nnew issue,\nopen issues)\n\nCopyright\n©\n2024\n\nWorld Wide Web Consortium.\nW3C®\nliability,\ntrademark and\npermissive document license rules apply.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s3",
+        "heading": "Abstract",
+        "text": "W3C's Code of Conduct defines\nexpected and unacceptable behaviors and promotes high standards of\nprofessional practice. The goals of this Code are to:\n\nEnsure that everyone who participates is treated equitably and with respect.\n\nDefine a standard of acceptable behavior for the organization.\n\nContribute to the identity of the organization.\n\nIdentify unacceptable behaviors.\n\nProvide guidance to participants on addressing issues.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s4",
+        "heading": "Status of This Document",
+        "text": "This document is the W3C Code of Ethics and Professional Conduct (CEPC) and has been retitled Code of Conduct to reflect its scope and content. If there is a reference to the Code of Ethics and Professional Conduct (CEPC) in a W3C document or space, it is referring to this document.\n\nThis document has been reviewed by W3C Members and is endorsed by W3C as the W3C Code of Conduct. This document supersedes the 2020 CEPC.\n\nThis document was developed by the Positive Work Environment Community Group.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s5",
+        "heading": "Updates to the Code of Conduct",
+        "text": "The Code of Conduct is maintained by the Positive Work Environment Community Group, under delegation from the Advisory Board. In order to keep the Code up to date with the needs and scope of W3C, PWE will routinely review and update the Code as needed, as per the relevant section of the Process.\n\nIf you have any concerns or issues with the Code of Conduct, they can be logged at any time in the PWE GitHub repository.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s6",
+        "heading": "1. Introduction",
+        "text": "W3C is a growing and global community where participants choose\nto work together. W3C is committed to maintaining a positive working\nenvironment, where each participant feels appreciated and respected and\nwhere everyone adheres to the same high level of standards of personal\nbehavior. In that process we experience differences in language,\nlocation, nationality, and experience. In such a diverse environment,\nmisunderstandings and disagreements happen, which in most cases can be\nresolved informally.\n\nW3C's Code of Conduct\nis useful to define accepted and acceptable behaviors and to\npromote high standards of professional practice. The goal of this Code\nof conduct is to ensure that W3C is an environment where everyone who\nparticipates is treated equitably and with respect, including being able to participate without fear of harassment. It also provides a\nbenchmark for self evaluation and acts as a vehicle for better identity\nof the organization.\n\nThe Code is complemented by a set of Procedures and applies\nto any member of the W3C community – staff, members, invited experts,\nand participants in W3C meetings, W3C teleconferences, W3C\nmailing lists, Code repositories, W3C conferences or W3C functions, etc.\nNote that this Code complements rather than replaces legal rights and\nobligations pertaining to any particular situation.\n\nEducation and training\nmaterials are available from the Positive Work Environment public homepage.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s7",
+        "heading": "2. Statement of Intent",
+        "text": "W3C is committed to maintaining a positive work environment for all, including and especially those from historically marginalized communities. This commitment calls for a workplace where\nparticipants at all levels behave according to the rules of the\nfollowing Code. A foundational concept of this Code is that we all\nshare responsibility for our work environment.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s8",
+        "heading": "3.1 Expected Behavior",
+        "text": "Treat each other with respect,\nprofessionalism, fairness, and sensitivity to our many differences\nand strengths, including in situations of high pressure and urgency.\n\nAppreciate and accommodate our similarities and differences. We\ncome from many cultures and backgrounds, ways of life, and standards\nof behavior. Cultural differences can encompass everything from\nofficial religious observances to personal habits to clothing. Be\nrespectful of people with different practices, attitudes, and\nbeliefs.\n\nHave empathy when discussing sensitive issues. Some participants\nmay have experienced (or been subjected to) various forms of violence\nin their lives, which may cause distress when they are reminded of\nit. Avoid making jokes or callously mentioning sexual violence such\nas stalking or sexual assault; in cases when the need arises to\ndiscuss these issues and how they affect people - do so with tact and\nempathy taking into account the gravity of the situation, and make\nsure that participants are appropriately warned in advance so\nthey can choose to step out of these discussions.\n\nTreat everyone with respect. We are a large community of people who are passionate\nabout our work, sometimes holding strong opinions and beliefs. We are\ncommitted to dealing with each other with courtesy, respect, and\ndignity at all times. Misunderstandings and disagreements do happen.\nWhen conflicts arise, we are expected to resolve them maintaining\nthat courtesy, respect, and dignity, even when emotions are\nheightened.\n\nDo not accept or engage in abusive behavior in any form, whether it is\nverbal, physical, sexual, or implied.\n\nBe honest. Be truthful, sincere, forthright and, unless professional duties require confidentiality or special discretion, candid, straightforward, and frank.\n\nBe inclusive and promote diversity. Seek diverse\nperspectives. Diversity of views and of people powers innovation,\neven if it is not always comfortable. Encourage all voices. Help new\nperspectives be heard and listen actively.\n\nBe aware of how much time is taken up by dominant members of the\ngroup. If you find yourself dominating a discussion, it is especially important to step back and\nencourage other voices to join in. Provide alternative ways to\ncontribute.\n\nBe aware that displays of affection may complicate professional\nrelationships. For some people, overtly friendly disposition\ntowards another participant involving body contact (e.g., hugging,\ntouching on the arm or shoulder, or kissing) can be\nan invasion of personal space, or perceived as an unwelcome advance.\n\nWork to eliminate your own biases, prejudices, and discriminatory\npractices.\n\nThink of others’ needs from their point of view. Use preferred\nnames, titles (including pronouns), and the appropriate tone of\nvoice. Therefore, be formal and conservative in what you do and\nliberal in what you accept from others and acknowledge the\ncontributions of your peers.\n\nAccommodate participants' needs for physical distancing and other accommodations or precautions due to health concerns such as immune deficiency, allergies, or chemical sensitivity.\n\nBe sensitive to language differences. English is the default\nlanguage of W3C. However, only some of us are native English\nspeakers. Many participants speak English as a second (or\nthird) language. People who communicate in non-native language often\nstruggle to understand fast and/or quiet speech and may speak louder\nthan they usually would when communicating in their native tongue. If\nsomeone struggles to express their thoughts, help ensure their ideas\nare adequately expressed, heard, and granted thorough consideration.\n\nRespect confidentiality and privacy. Sometimes, matters we discuss may\nfall under various confidentiality\nagreements and strict adherence to these agreements is expected. In\naddition, certain pieces of information disclosed in a group setting\nmay be private in nature, or we may inadvertently learn confidential\ninformation accidentally disclosed by other participants. Please\nexercise good judgment, and make reasonable efforts to protect\nprivacy and confidentiality of all participants.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s9",
+        "heading": "3.2 Unacceptable Behavior",
+        "text": "Unacceptable behaviors run counter to the Code\nof Conduct. This list of unacceptable\nbehaviors does not cover every case. Each person you interact\nwith is unique, and behavior must be assessed on an individual level.\nEnsuring that your behavior does not have a negative impact is your\nresponsibility. W3C strictly prohibits discrimination,\nintimidation, harassment, and bullying of any kind and\non any basis.\n\nUnacceptable behaviors include, but are not limited to:\n\nOffensive comments related to socio-economic status, sexual orientation, religion, race, physical appearance, neurotype, nationality, mental health, language, indigeneity, immigration status, gender, gender identity and gender expression, ethnicity, disability (both visible and invisible), caste, body, or age.\n\nUnwelcome comments regarding a person’s lifestyle choices and\npractices, including those related to food, health, parenting, drugs,\nand employment.\n\nMisgendering someone by deliberately referring to a person\nusing the wrong pronouns or by using someone's proper names or\nother terms that person has asked not to be used, also known as\ndeadnaming.\n\nGratuitous or off-topic sexual images or behavior in spaces where\nthey are not appropriate.\n\nPhysical contact and simulated physical contact (e.g., textual\ndescriptions like “hug” or “backrub”) without consent or after\na request to stop.\n\nThreats.\n\nDeliberate misinformation.\n\nIncitement of violence towards any individual, including\nencouraging a person to commit suicide or to engage in self-harm.\n\nDeliberate intimidation.\n\nPersonal attacks.\n\nStalking or physically following or invading someone's personal space after a request to stop.\n\nDeliberately exposing others to contagious disease.\n\nHarassing photography or recording, including logging online\nactivity for harassment purposes.\n\nSustained disruption of discussion. This may include, but\nis not limited to, various common methods of engaging in bad\nfaith discourse such as:\n\ndisingenuously\nexpressing concern in order to undermine or derail a\ndiscussion; also known as concern trolling.\nGeek\nFeminism Wiki\n\nasking numerous questions about\nbasic concepts in an attempt to derail discussion, to\nstifle participation, or to provoke a critical response in\norder to appear a victim; also known as sealioning.\nRationalWiki\n\noverwhelming a debate with\nmany weak arguments in an attempt to cause others to waste\ntime refuting them; also known as Gish Galloping.\nRationalWiki\n\nrepeatedly making claims already shown to be false;\nalso known as argumentum ad nauseam. RationalWiki\n\nContinuing to raise issues that bring no new information when a group decision has already been made. If you feel that your argument did not get a fair hearing, or if the outcome is otherwise unacceptable to you, contact the chairs, or follow proper escalation paths. Otherwise, accept the decision and move on. (See also “Process §5.2.2 Managing Dissent”.)\n\nRepeatedly interrupting or talking over someone else.\n\nUnwelcome sexual attention.\n\nPatterns of inappropriate social contact, such as\nrequesting/assuming inappropriate levels of intimacy with others.\n\nContinued one-on-one communication after request to stop.\n\nDeliberate disclosure of any aspect of a person’s gender\nidentity, sexuality, disability, or any other\npersonal attributes without their consent.\n\nDisclosure or publication of non-harassing private communication without\nconsent by the involved parties.\n\nUse of coded language (also known as \"dog whistles\") used to\nrally support for hate groups or to intimidate vulnerable groups.\n\nPatronizing language or behavior:\n\nIntentionally or unintentionally making assumptions about the skills or knowledge of others, such as using language that implies the audience is uninformed on a topic (e.g., interjections like \"I can't believe you don't know about [topic]\").\n\nAssuming that particular groups of people are technically unskilled due to their characteristics (e.g., “So easy your grandmother could do it”, which implies an older woman might not be technically competent).\n\nInterrupting or repeatedly commenting in conversations with unneccessary clarifications or comments on audience behaviour (e.g., \"I don't think you understood my previous comment...\", grammar or language corrections that were not invited).\n\nRegardless of the speaker's intentions, some phrases or constructions lead people to expect a patronizing statement to follow. For example, beginning an interjection with a phrase like \"Well, actually...\" can set this expectation and be taken as a sign of disrespect.\n\nMicroaggressions, which are small comments or questions, either\nintentional or unintentional, that marginalize people by\ncommunicating hostile, derogatory, or negative beliefs. Examples\ninclude:\n\nFeigning surprise at someone’s lack of knowledge or awareness\nabout a topic.\n\nThe use of racially charged language to describe an\nindividual or thing.\n\nReferring to an individual in a way that demeans or\nchallenges the validity of any part of their identity.\n\nMocking someone’s real or perceived accent or first language.\n\nRetaliating, or taking adverse action, against anyone who files a complaint that someone has\nviolated this Code of Conduct.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s10",
+        "heading": "3.3 Safety versus Comfort",
+        "text": "This Code prioritizes the safety of individuals, particularly those in marginalized communities, over the comfort of others. For example, the following behaviors are presumed to be acceptable even if they make some participants uncomfortable:\n\nReasonable communication of boundaries, such as “leave me alone,”\n“go away,” or “I’m not discussing this with you”.\n\nCommunication in a tone you don’t find congenial.\n\nCritizing oppressive behavior or assumptions, such as those that are racist, sexist, or cissexist.\n\nNote that claims of perceived \"reverse\"-isms including \"reverse racism,\" \"reverse sexism,\" and \"cisphobia\" are not acceptable.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s11",
+        "heading": "4. Reporting Violations and Supporting the Code",
+        "text": "If you are concerned about your immediate safety, contact local\nemergency services. For a face-to-face event you may need to contact\nvenue staff for assistance contacting emergency services.\n\nIn most instances if you have an issue with someone’s behavior along\nthe lines of this Code then please raise it; there are a few potential\npeople you could raise it to depending on your situation and your\nsafety.\n\nIn most cases, issues are best resolved at the source. Accordingly,\nraising the issue with the group chair or team contact of the relevant\ngroup is usually the best first place to raise an issue. Group chairs\nand team contacts also have more of the context which helps them\naddress the issue.\n\nYou are welcome to raise issues directly with the Ombudspeople as a group or individually. All\ncomplaints will be taken seriously and will receive a response.\n\nIf you are responsible for a community within W3C such as in the\nrole of a chair of a working group and you witness harassment or\nany other behavior which goes against this Code you are encouraged to\naddress the issue directly. If you need assistance, you might get\nassistance from an Ombudsperson or senior W3C management.\n\nChairs, Team Contacts, and Event Organizers should take such immediate\naction as they deem necessary in order to stop unacceptable behavior. This action may take\nmany forms, but examples may include:",
+        "normative_sentences": []
+      },
+      {
+        "id": "s12",
+        "heading": "4.1 Immediately",
+        "text": "Pointing out if someone is violating the Code of Conduct to give them the\nchance to withdraw or edit their statement.\n\nReminding participants that meetings and work operate\nunder the Code.\n\nAsking someone to leave a meeting or a conversation thread.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s13",
+        "heading": "4.2 After the Meeting",
+        "text": "Following up with affected participants, possibly in separate\nmeetings.\n\nReaching out to an Ombudsperson for assistance.\n\nFurther information and resources for Chairs are available via\nthe Chairs Training program.\n\nNote that the action must be directly related to\nstopping harm, and must be proportionate. People affected may request\nan Ombudsperson consider whether such actions are unacceptable\nunder the terms of this Code.\n\nYou can read more in the PWETF Procedures\ndocument.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s14",
+        "heading": "5. If You've Done Something Improper",
+        "text": "As we engage in diverse communities we may accidentally cause offense,\nwhether through using unknowingly offensive terminology or through\nmissing social cues.\n\nIf you realize (or are told) that you have offended someone then take\nthe appropriate steps:\n\nAcknowledge that you've done something improper.\n\nBriefly apologize. Don't try to explain yourself or minimize the\nissue.\n\nIf possible, edit your message, restate your communication in a\nbetter way or withdraw your statement. Publicly revising your statement\nhelps define the culture for others.\n\nFor example:\n\nAlice: “Yeah I used X and it was really crazy!”\nEve: “Hey, could you not use that word? What about ‘ridiculous’ instead?”\nAlice: “oh sorry, sure.”\nAlice edits message to say “Yeah I used X and it was really confusing!”\n\nThis will allow conversation to quickly continue without any need of\nfurther action or escalating the situation.\n\nIf you don't understand what you did wrong, assume that the hurt party\nhas good cause and accept it. We cannot know everyone's background and\nshould do our best to avoid harm. You are welcome to discuss it with a\nW3C ombudsperson later.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s15",
+        "heading": "6. Glossary",
+        "text": "Acceptable Behavior\n\nWithin W3C, this is behavior which abides by this Code of\nConduct.\n\nBullying, Workplace Bullying\n\nA tendency of individuals or groups to use persistent aggressive\nor unreasonable behavior (e.g., verbal or written abuse, offensive\nconduct or any interference which undermines or impedes work)\nagainst a co-worker or any professional relations.\n\nCisgender/cis person\n\nA person whose gender identity matches the one they were\nassigned at birth.\n\nCissexism\n\nThe belief or assumption that cis people's gender\nidentities, expressions, and embodiments are more natural and\nlegitimate than those of trans people. The term is related to\ntransphobia.\n\nConsent\n\nConsent occurs when one person voluntarily agrees to the\nproposal or desires of another. It is a term of common speech, with\nspecific definitions as used in such fields as the law, medicine,\nresearch, and sexual relationships. Wikipedia\n\nDeadnaming\n\nis using someone's name after they have changed it. Often a\nperson's name is not their \"legal\" name, whatever that may mean.\n\nIf someone asks you to use a name for them you should use it. This\nincludes:\n\nA trans person, who has changed their name when transitioning\n\nSomeone who has changed their name through marriage\n\nSomeone who has changed their name for any other reason\n\nDemeaning behavior\n\nActing in a way that reduces another person's dignity, sense of\nself-worth, or respect within the community.\n\nDiscrimination\n\nThe prejudicial treatment of an individual based on criteria\nsuch as: physical appearance, race, ethnic origin, genetic\ndifferences, national or social origin, name, religion, gender,\nsexual orientation, family or health situation, pregnancy,\ndisability, age, education, wealth, domicile,\nmorals, employment, or union activity.\n\nDiversity\n\nDiversity is variation across a wide range of identities, lived experiences, abilities, and perspectives.\n\nThis can include, but is not limited to: socio-economic status, sexual orientation, religion, race, racial identity, physical appearance, neurotype, nationality, mental health, language, indigeneity, immigration status, gender, gender identity and gender expression, ethnicity, disability (both visible and invisible), caste, body, or age.\n\nGender Expression\n\nGender expression is a person's behavior, mannerisms, interests,\nand appearance that are associated with gender in a particular\ncultural context. Wikipedia\n\nGender Identity\n\nGender identity is the personal sense of one's own gender. Gender\nidentity can correlate with assigned sex at birth or can differ\nfrom it. Wikipedia\n\nHarassment\n\nAny conduct, verbal or physical, that has the intent or effect\nof interfering with an individual, or that creates an intimidating,\nhostile, or offensive environment.\n\nInclusivity\n\nThe practice or policy of including people who might otherwise\nbe excluded or marginalized.\n\nInsulting behavior\n\nTreating another person with scorn or disrespect.\n\nMarginalized Communities\n\nCommunities which are often overlooked, ignored or denigrated\nto the detriment of the members of that community. People may often\nbe part of multiple communities such as being queer and disabled.\n\nMental Health\n\nA person’s condition with regard to their psychological and\nemotional well-being.\n\nMicroaggression\n\nMicroaggression refers to commonplace verbal, behavioral, or environmental indignities, whether intentional or unintentional, that communicate hostile, derogatory, or negative prejudicial slights and insults toward any group, especially culturally marginalized groups.\nAdapted from Wikipedia\n\nMisgendering\n\nMisgendering is addressing someone using gendered words to imply or\nstate they are a different gender than the one they have asked\nto be used.\n\nExamples include refusing to use their correct pronouns such as\nhe/him, she/her, they/them or others.\n\nNeurotype\n\nA type of brain, in terms of how a person interprets and responds\nto social cues.\n\nOmbudsperson\n\nOne who assists individuals and groups in the resolution of\nconflicts or concerns. They are a designated neutral who is\nappointed or employed by W3C to facilitate the informal\nresolution of concerns of participants within W3C.\n\nParticipant\n\nIncludes the following persons:\n\nW3C Team (employees, contractors,\n\nFellows)\n\nW3C group participants (member representatives and invited experts)\n\nAdvisory Committee Representatives (and their guests)\n\nAnyone from the Public partaking in the W3C work environment\n(e.g., commenting on our specs, emailing us, attending our\nconferences or functions, etc.)\n\nPatronizing\n\nLanguage or behavior that may appear kind or helpful but conveys a feeling of superiority or condescension. Adapted from the Oxford Languages Dictionary.\n\nPrejudice\n\nPrejudice refers to a set of discriminatory or derogatory attitudes based on assumptions deriving from perceptions about such things as race, culture, religion, skin color, age, sexual orientation, gender, disability, or gender expression.\n\nRacism\n\nRacism is where racial prejudices work to enhance existing power\nimbalances within communities to further marginalize groups based\nupon race.\n\nSexism\n\nPrejudice or discrimination based on sex or perceived sex.\nUsually against women or non-binary people.\n\nSexism is where these prejudices work to enhance existing power\nimbalances within communities to further marginalize groups.\n\nSexual harassment\n\nIncludes requests for sexual favors, and other verbal or physical\nconduct of a sexual nature, where:\n\nsubmission to such conduct is made either explicitly or implicitly\na term or condition of an individual's employment\n\nsubmission to or rejection of such conduct by an individual is used\nas a basis for employment decisions affecting the individual\n\nsuch conduct has the purpose or effect of unreasonably interfering\nwith an individual's work performance or creating an intimidating\nhostile or offensive working environment\n\nSexual Orientation\n\nSexual Orientation relates to the gender(s) a person may be\nattracted to in relation to their own gender.\n\nSocio-economic status\n\nSocio-economic status is the combined effects relating to someone’s\nwealth, social position/class and property ownership.\n\nTransphobia\n\nTransphobia encompasses a range of negative attitudes, feelings, or\nactions toward transgender or transsexual people, or toward\ntranssexuality. Transphobia can include fear, aversion, hatred,\nviolence, anger, or discomfort felt or expressed toward people who\ndo not conform to society's gender expectation.\n\nUnwelcome sexual advance\n\nIncludes visual displays of degrading sexual images, sexually suggestive conduct, offensive remarks of a sexual nature, requests for sexual favors, unwelcome physical contact, and sexual assault.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s16",
+        "heading": "7. Attribution",
+        "text": "Large portions of the text for this policy were taken from the\nfollowing resources:\n\nW3C\nCode of Ethics and Professional Conduct 2014\n\nGeek Feminism Community anti-harassment/Policy",
+        "normative_sentences": []
+      },
+      {
+        "id": "s17",
+        "heading": "8. Change Log",
+        "text": "6-Oct-2023: Revised the new definition for diversity based on the discussion in issue #342, and added a dictionary reference for the definition of \"indigeneity\". See PR #345.\n\n15-Aug-2023: Refined the wording of the section on physical contact, based on the suggestions made in issues #321 and #322. See PR #330.\n\n15-Aug-2023: Refined the wording of the Safety vs Comfort section as suggested in issue #309. See PR #329.\n\n27-Jun-2023: Fixed markup issues relating to Respec, added Wendy Reid as an editor to the document. See PR #301.\n\n20-Jun-2023: Restored an example from the Patronizing Language section that was previously removed. See PR #300.\n\n20-Jun-2023: Revised the definition for Microaggression in the Glossary. See PR #299.\n\n30-May-2023: Changed the name of the CEPC to Code of Conduct. See PR #297, PR #288, and PR #245.\n\n16-May-2023: Edited the Abstract to better reflect the goals and content of the Code of Conduct. See PR #292.\n\n16-May-2023: Changed the unordered lists to numbered ones. See PR #291 and issue #259.\n\n16-May-2023: Revise the section on safety vs comfort for clarity. See PR #290 and PR #251.\n\n16-May-2023: Added editorial recommendations from three issues (#260, #261, and #262), regarding wording and structure for some points in the behavior sections. See PR #287.\n\n8-May-2023: Added text outlining the goal of the Code of Conduct to address issue #250. See PR #258.\n\n25-Apr-2023: Revised section on patronizing language for clarity and better understanding. See PR #237 and issue #232.\n\n28-Mar-2023: Minor editorial changes regarding wording in the abstract and statement of intent. See PR #236.\n\n21-Mar-2023: Added a section to the document outlining the update process PWE will follow for the Code of Conduct. See PR #207.\n\n8-Nov-2022: Update definition of diversity based on the language change from 27-Sep-2022. See PR #214.\n\n27-Sep-2022: Adjust the order and content of identity characteristics mentioned in the Code of Conduct. See PR #209.\n\n27-Sep-2022: Changed the language for the behavior on threats from \"physical threats\". See PR #206.\n\n27-Sep-2022: Add \"personal attacks\" as an unacceptable behavior. See PR #184.\n\n30-Aug-2022: Change the word \"member\" to \"participant\". See PR #208.\n\n7-Jun-2022: Added \"deliberate misinformation\" as an unacceptable behavior. See PR #201.\n\n8-Jun-2021: Expand text for \"sustained disruption of discussion\" to explicitly call out concern trolling, sealioning, gish galloping, and argumentum ad nauseum. See PR #171, with glossary links added on 27-Jun-2021 by PR #172.\n\n16-Feb-2021: Amend definition of Discrimination in the glossary. See PR #163.",
+        "normative_sentences": []
+      },
+      {
+        "id": "s18",
+        "heading": "9. Acknowledgements",
+        "text": "We'd like to acknowledge the efforts of the editors of the 2020 revision of the CEPC, Ada Rose Cannon, An Qi Li, and Tzviya Siegman, whose work got us to the revision we use today. Editing a code of conduct is a challenging task, and their insight and leadership is evident in the quality of the document we continue to work on today.\n\nThe following people contributed to the development of this Code:\n\nAnn Bassetti (W3C Invited Expert)\n\nDan Appelquist (W3C Invited Expert)\n\nDavid Booth (W3C Invited Expert)\n\nJudy Brewer (W3C)\n\nJory Burson (OpenJS Foundation)\n\nNick Doty (Center for Democracy and Technology)\n\nAnnette Greiner (Lawrence Berkeley National Laboratory)\n\nAmy van der Hiel (W3C)\n\nBarbara Hochgesang (Intel Corporation)\n\nJaEun Jemma Ku (University of Illinois)\n\nVlad Levantovsky\n\nLiz Lutgendorff (HM Government)\n\nNigel Megitt (BBC)\n\nCoralie Mercier (W3C)\n\nSheila Moussavi (Bocoup)\n\nCharles Nevile (ConsenSys)\n\nTheresa O'Connor (Apple Inc.)\n\nWendy Reid (Rakuten Group, Inc.)\n\nCybele Sack (W3C Invited Expert)\n\nWendy Seltzer (W3C)\n\nTzviya Siegman (Wiley)\n\nJeanne F Spellman (Tetralogical)\n\nJennifer Strickland (MITRE Corporation)\n\nRalph Swick (W3C)\n\nLéonie Watson (Tetralogical)\n\nChris Wilson (Google LLC)\n\nJeffrey Yasskin (Google LLC)\n\n↑\n\nPermalink\n\nReferenced in:\n\n§ 3.2 Unacceptable Behavior (2)\n\nPermalink\n\nReferenced in:\n\nNot referenced in this document.\n\nPermalink\n\nReferenced in:\n\nNot referenced in this document.\n\nPermalink\n\nReferenced in:\n\nNot referenced in this document.\n\nPermalink\n\nReferenced in:\n\nNot referenced in this document.\n\nPermalink\n\nReferenced in:\n\n§ 1. Introduction\n\nPermalink\n\nReferenced in:\n\n§ 3.2 Unacceptable Behavior\n\nPermalink\n\nReferenced in:\n\n§ 6. Glossary\n\nPermalink\n\nReferenced in:\n\n§ 3.3 Safety versus Comfort\n\nPermalink\n\nReferenced in:\n\n§ 3.2 Unacceptable Behavior (2) (3)\n\n§ 6. Glossary\n\nPermalink\n\nReferenced in:\n\n§ 3.2 Unacceptable Behavior\n\nPermalink\n\nReferenced in:\n\n§ 3.2 Unacceptable Behavior\n\nPermalink\n\nReferenced in:\n\n§ 3.2 Unacceptable Behavior\n\n§ 6. Glossary\n\nPermalink\n\nReferenced in:\n\n§ 3.1 Expected Behavior\n\n§ 8. Change Log\n\nPermalink\n\nReferenced in:\n\n§ 3.2 Unacceptable Behavior\n\nPermalink\n\nReferenced in:\n\n§ 3.2 Unacceptable Behavior (2)\n\n§ 6. Glossary\n\nPermalink\n\nReferenced in:\n\n§ 1. Introduction\n\n§ 3.2 Unacceptable Behavior (2) (3)\n\n§ 4. Reporting Violations and Supporting the Code\n\nPermalink\n\nReferenced in:\n\n§ 3.1 Expected Behavior\n\nPermalink\n\nReferenced in:\n\nNot referenced in this document.\n\nPermalink\n\nReferenced in:\n\n§ 2. Statement of Intent\n\nPermalink\n\nReferenced in:\n\n§ 3.2 Unacceptable Behavior\n\nPermalink\n\nReferenced in:\n\n§ 3.2 Unacceptable Behavior\n\n§ 8. Change Log\n\nPermalink\n\nReferenced in:\n\n§ 3.2 Unacceptable Behavior\n\nPermalink\n\nReferenced in:\n\n§ 3.2 Unacceptable Behavior\n\nPermalink\n\nReferenced in:\n\n§ 4. Reporting Violations and Supporting the Code\n\nPermalink\n\nReferenced in:\n\n§ 1. Introduction (2)\n\n§ 2. Statement of Intent\n\n§ 3.1 Expected Behavior (2)\n\n§ 4.1 Immediately\n\n§ 6. Glossary\n\nPermalink\n\nReferenced in:\n\n§ 3.2 Unacceptable Behavior\n\nPermalink\n\nReferenced in:\n\n§ 3.1 Expected Behavior\n\nPermalink\n\nReferenced in:\n\n§ 3.3 Safety versus Comfort\n\nPermalink\n\nReferenced in:\n\n§ 3.3 Safety versus Comfort\n\nPermalink\n\nReferenced in:\n\nNot referenced in this document.\n\nPermalink\n\nReferenced in:\n\n§ 3.2 Unacceptable Behavior\n\nPermalink\n\nReferenced in:\n\n§ 3.2 Unacceptable Behavior\n\nPermalink\n\nReferenced in:\n\n§ 6. Glossary\n\nPermalink\n\nReferenced in:\n\n§ 3.1 Expected Behavior\n\n§ 3.2 Unacceptable Behavior",
+        "normative_sentences": []
+      }
+    ],
+    "defined_terms": {
+      "microaggression microaggression": "s15",
+      "prejudice prejudice": "s15"
+    },
+    "cross_refs": [],
+    "metadata": {
+      "owner": null,
+      "approved_at": null,
+      "review_cycle": null
+    },
+    "outbound_links": [
+      "https://www.w3.org/",
+      "https://www.w3.org/policies/code-of-conduct/20240318/",
+      "https://www.w3.org/policies/code-of-conduct/",
+      "https://www.w3.org/policies/code-of-conduct/drafts/",
+      "https://www.w3.org/Consortium/cepc/cepc-20200716/",
+      "https://github.com/w3c/PWETF/commits/main",
+      "https://www.wiley.com",
+      "https://www.w3.org",
+      "https://samsung.com",
+      "https://rakuten.com",
+      "https://github.com/w3c/PWETF/",
+      "https://github.com/w3c/PWETF/pulls/",
+      "https://github.com/w3c/PWETF/issues/new/choose",
+      "https://github.com/w3c/PWETF/issues/",
+      "https://www.w3.org/policies/#copyright",
+      "https://www.w3.org/policies/#Legal_Disclaimer",
+      "https://www.w3.org/policies/#W3C_Trademarks",
+      "https://www.w3.org/copyright/software-license-2023/",
+      "https://www.w3.org/community/pwe/",
+      "https://www.w3.org/Consortium/Process/#GAProcess",
+      "https://www.w3.org/guide/process/coc-incident-resolution-ombuds.html",
+      "https://www.w3.org/about/positive-work-environment/#Education",
+      "https://www.w3.org/about/positive-work-environment/",
+      "https://www.w3.org/Consortium/Process/#confidentiality-levels",
+      "https://geekfeminism.wikia.org/wiki/Concern_troll",
+      "https://rationalwiki.org/wiki/Just_asking_questions#Sealioning",
+      "https://rationalwiki.org/wiki/Gish_Gallop",
+      "https://rationalwiki.org/wiki/Argumentum_ad_nauseam",
+      "https://www.w3.org/Consortium/Process/#managing-dissent",
+      "https://en.wikipedia.org/wiki/List_of_emergency_telephone_numbers",
+      "https://www.w3.org/about/positive-work-environment/#Procedures",
+      "https://www.w3.org/about/positive-work-environment/#ombuds",
+      "https://en.wikipedia.org/wiki/Consent",
+      "https://www.google.com/search?q=indigeneity",
+      "https://en.wikipedia.org/wiki/Gender_expression",
+      "https://en.wikipedia.org/wiki/Gender_identity",
+      "https://en.wikipedia.org/wiki/Microaggression",
+      "https://www.w3.org/Consortium/Process/#Team",
+      "https://languages.oup.com/",
+      "https://www.w3.org/Consortium/cepc/cepc-20141022/Overview.html",
+      "https://geekfeminism.wikia.org/wiki/Community_anti-harassment/Policy",
+      "https://github.com/w3c/PWETF/issues/342",
+      "https://github.com/w3c/PWETF/pull/345",
+      "https://github.com/w3c/PWETF/issues/321",
+      "https://github.com/w3c/PWETF/issues/322",
+      "https://github.com/w3c/PWETF/pull/330",
+      "https://github.com/w3c/PWETF/issues/309",
+      "https://github.com/w3c/PWETF/pull/329",
+      "https://github.com/w3c/PWETF/pull/301/",
+      "https://github.com/w3c/PWETF/pull/300",
+      "https://github.com/w3c/PWETF/pull/299",
+      "https://github.com/w3c/PWETF/pull/297",
+      "https://github.com/w3c/PWETF/pull/288",
+      "https://github.com/w3c/PWETF/pull/245",
+      "https://github.com/w3c/PWETF/pull/292",
+      "https://github.com/w3c/PWETF/pull/291",
+      "https://github.com/w3c/PWETF/issues/259",
+      "https://github.com/w3c/PWETF/pull/290",
+      "https://github.com/w3c/PWETF/pull/251",
+      "https://github.com/w3c/PWETF/issues/260",
+      "https://github.com/w3c/PWETF/issues/261",
+      "https://github.com/w3c/PWETF/issues/262",
+      "https://github.com/w3c/PWETF/pull/287",
+      "https://github.com/w3c/PWETF/issues/250",
+      "https://github.com/w3c/PWETF/pull/258",
+      "https://github.com/w3c/PWETF/pull/237",
+      "https://github.com/w3c/PWETF/issues/232",
+      "https://github.com/w3c/PWETF/pull/236",
+      "https://github.com/w3c/PWETF/pull/207",
+      "https://github.com/w3c/PWETF/pull/214",
+      "https://github.com/w3c/PWETF/pull/209",
+      "https://github.com/w3c/PWETF/pull/206",
+      "https://github.com/w3c/PWETF/pull/184",
+      "https://github.com/w3c/PWETF/pull/208",
+      "https://github.com/w3c/PWETF/pull/201",
+      "https://github.com/w3c/PWETF/pull/171",
+      "https://github.com/w3c/PWETF/pull/172",
+      "https://github.com/w3c/PWETF/pull/163"
+    ]
+  }
+}

@@ -2,7 +2,7 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.policydoc",
-  "updated_at": "2026-12-19T23:27:09Z",
+  "updated_at": "2026-12-19T23:58:14Z",
   "data": {
     "source": "public",
     "doc_type": "code_of_conduct",
@@ -18,7 +18,7 @@
         "origin_url": "https://web.archive.org"
       },
       {
-        "retrieved_at": "2026-12-19T23:27:09Z",
+        "retrieved_at": "2026-12-19T23:58:14Z",
         "content_hash": "sha256:7dfa58ad0cf860def7df49b42a7e1cd2bc2db40ee08266be361cc018b8d346c3",
         "origin_url": "https://www.rust-lang.org/policies/code-of-conduct"
       }

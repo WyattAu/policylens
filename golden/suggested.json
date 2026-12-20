@@ -542,6 +542,174 @@
       "index": 5,
       "verdict": "false_positive",
       "rationale": "Scope statement misread as an obligation; `applies to` defines coverage, not a duty."
+    },
+    {
+      "doc": "apache.org-foundation-policies-conduct.html",
+      "index": 0,
+      "verdict": "false_positive",
+      "rationale": "ASF conduct policy grants responsibilities explicitly (right AND responsibility) or names the deciding body; criteria for delegation/recusal are enumerated in the text."
+    },
+    {
+      "doc": "apache.org-foundation-policies-conduct.html",
+      "index": 1,
+      "verdict": "false_positive",
+      "rationale": "ASF conduct policy grants responsibilities explicitly (right AND responsibility) or names the deciding body; criteria for delegation/recusal are enumerated in the text."
+    },
+    {
+      "doc": "apache.org-foundation-policies-conduct.html",
+      "index": 2,
+      "verdict": "false_positive",
+      "rationale": "ASF conduct policy grants responsibilities explicitly (right AND responsibility) or names the deciding body; criteria for delegation/recusal are enumerated in the text."
+    },
+    {
+      "doc": "apache.org-foundation-policies-conduct.html",
+      "index": 3,
+      "verdict": "false_positive",
+      "rationale": "ASF conduct policy grants responsibilities explicitly (right AND responsibility) or names the deciding body; criteria for delegation/recusal are enumerated in the text."
+    },
+    {
+      "doc": "apache.org-foundation-policies-conduct.html",
+      "index": 4,
+      "verdict": "false_positive",
+      "rationale": "ASF conduct policy grants responsibilities explicitly (right AND responsibility) or names the deciding body; criteria for delegation/recusal are enumerated in the text."
+    },
+    {
+      "doc": "apache.org-foundation-policies-conduct.html",
+      "index": 5,
+      "verdict": "false_positive",
+      "rationale": "ASF conduct policy grants responsibilities explicitly (right AND responsibility) or names the deciding body; criteria for delegation/recusal are enumerated in the text."
+    },
+    {
+      "doc": "apache.org-foundation-policies-conduct.html",
+      "index": 6,
+      "verdict": "false_positive",
+      "rationale": "ASF conduct policy grants responsibilities explicitly (right AND responsibility) or names the deciding body; criteria for delegation/recusal are enumerated in the text."
+    },
+    {
+      "doc": "apache.org-foundation-policies-conduct.html",
+      "index": 7,
+      "verdict": "false_positive",
+      "rationale": "ASF conduct policy grants responsibilities explicitly (right AND responsibility) or names the deciding body; criteria for delegation/recusal are enumerated in the text."
+    },
+    {
+      "doc": "apache.org-foundation-policies-conduct.html",
+      "index": 8,
+      "verdict": "false_positive",
+      "rationale": "ASF conduct policy grants responsibilities explicitly (right AND responsibility) or names the deciding body; criteria for delegation/recusal are enumerated in the text."
+    },
+    {
+      "doc": "apache.org-foundation-policies-conduct.html",
+      "index": 9,
+      "verdict": "false_positive",
+      "rationale": "ASF conduct policy grants responsibilities explicitly (right AND responsibility) or names the deciding body; criteria for delegation/recusal are enumerated in the text."
+    },
+    {
+      "doc": "apache.org-foundation-policies-conduct.html",
+      "index": 10,
+      "verdict": "false_positive",
+      "rationale": "ASF conduct policy grants responsibilities explicitly (right AND responsibility) or names the deciding body; criteria for delegation/recusal are enumerated in the text."
+    },
+    {
+      "doc": "contributor-covenant.org-version-2-1-code-of-conduct.html",
+      "index": 0,
+      "verdict": "false_positive",
+      "rationale": "Responsibility explicitly assigned (`responsible for clarifying and enforcing`); acceptable behavior is defined by the covenant's own standards section."
+    },
+    {
+      "doc": "contributor-covenant.org-version-2-1-code-of-conduct.html",
+      "index": 1,
+      "verdict": "false_positive",
+      "rationale": "Explicit right-and-responsibility grant; the grant IS the enforcement mechanism."
+    },
+    {
+      "doc": "contributor-covenant.org-version-2-1-code-of-conduct.html",
+      "index": 2,
+      "verdict": "confirmed",
+      "rationale": "Double vague qualifier (`promptly and fairly`) on the complaint-handling duty with no timeframe and no fairness criteria - the classic, well-documented CoC weakness."
+    },
+    {
+      "doc": "contributor-covenant.org-version-2-1-code-of-conduct.html",
+      "index": 3,
+      "verdict": "false_positive",
+      "rationale": "Reporter-privacy duty's consequence lives in the covenant's own enforcement section (cross-referenced mechanism)."
+    },
+    {
+      "doc": "llvm.org-docs-codeofconduct.html",
+      "index": 0,
+      "verdict": "false_positive",
+      "rationale": "LLVM CoC handles the flagged vagueness in the adjacent sentence (agency guidance) or states governance minimums precisely; reporting rights are intended permissions."
+    },
+    {
+      "doc": "llvm.org-docs-codeofconduct.html",
+      "index": 1,
+      "verdict": "false_positive",
+      "rationale": "LLVM CoC handles the flagged vagueness in the adjacent sentence (agency guidance) or states governance minimums precisely; reporting rights are intended permissions."
+    },
+    {
+      "doc": "llvm.org-docs-codeofconduct.html",
+      "index": 2,
+      "verdict": "false_positive",
+      "rationale": "LLVM CoC handles the flagged vagueness in the adjacent sentence (agency guidance) or states governance minimums precisely; reporting rights are intended permissions."
+    },
+    {
+      "doc": "llvm.org-docs-codeofconduct.html",
+      "index": 3,
+      "verdict": "false_positive",
+      "rationale": "LLVM CoC handles the flagged vagueness in the adjacent sentence (agency guidance) or states governance minimums precisely; reporting rights are intended permissions."
+    },
+    {
+      "doc": "w3.org-policies-code-of-conduct",
+      "index": 0,
+      "verdict": "confirmed",
+      "rationale": "`routinely` on the CEPC update duty: vague cadence with no review interval - the same soft-commitment pattern as Apple's `from time to time`, but on a duty rather than a permission."
+    },
+    {
+      "doc": "w3.org-policies-code-of-conduct",
+      "index": 1,
+      "verdict": "false_positive",
+      "rationale": "Principle-level conduct norm; the CEPC's own interpretation guidance covers tone. Genre-intentional."
+    },
+    {
+      "doc": "w3.org-policies-code-of-conduct",
+      "index": 2,
+      "verdict": "false_positive",
+      "rationale": "Principle-level norm (`good judgment`, `reasonable efforts`) - the genre of conduct codes."
+    },
+    {
+      "doc": "w3.org-policies-code-of-conduct",
+      "index": 3,
+      "verdict": "false_positive",
+      "rationale": "Deliberately judgment-based harassment-adjacent norm; principle-level genre."
+    },
+    {
+      "doc": "w3.org-policies-code-of-conduct",
+      "index": 4,
+      "verdict": "false_positive",
+      "rationale": "Guidance statement, not an obligation."
+    },
+    {
+      "doc": "w3.org-policies-code-of-conduct",
+      "index": 5,
+      "verdict": "false_positive",
+      "rationale": "Clarification example protecting legitimate discussion."
+    },
+    {
+      "doc": "w3.org-policies-code-of-conduct",
+      "index": 6,
+      "verdict": "false_positive",
+      "rationale": "The sentence ITSELF states the criteria (directly related to stopping harm, proportionate) - the flag missed that the criteria are present."
+    },
+    {
+      "doc": "w3.org-policies-code-of-conduct",
+      "index": 7,
+      "verdict": "false_positive",
+      "rationale": "The appropriate steps are enumerated immediately after (`Acknowledge...`); criteria present."
+    },
+    {
+      "doc": "w3.org-policies-code-of-conduct",
+      "index": 8,
+      "verdict": "false_positive",
+      "rationale": "Credits-section extraction artifact (year digits matched the threshold pattern)."
     }
   ]
 }

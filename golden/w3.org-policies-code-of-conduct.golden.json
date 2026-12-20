@@ -1,0 +1,84 @@
+{
+  "fmt": "estate.data",
+  "ver": 1,
+  "kind": "policylens.golden",
+  "updated_at": "2026-12-20T00:00:47Z",
+  "data": {
+    "doc": "w3.org-policies-code-of-conduct",
+    "doc_type": "code_of_conduct",
+    "findings": [
+      {
+        "class": "vague_trigger",
+        "quote": "In order to keep the Code up to date with the needs and scope of W3C, PWE will routinely review and update the Code as needed, as per the relevant section of the Process.",
+        "anchor": "s5",
+        "severity": "low",
+        "verdict": "confirmed",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] `routinely` on the CEPC update duty: vague cadence with no review interval - the same soft-commitment pattern as Apple's `from time to time`, but on a duty rather than a permission."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "Use preferred\nnames, titles (including pronouns), and the appropriate tone of\nvoice.",
+        "anchor": "s8",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] Principle-level conduct norm; the CEPC's own interpretation guidance covers tone. Genre-intentional."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "Please\nexercise good judgment, and make reasonable efforts to protect\nprivacy and confidentiality of all participants.",
+        "anchor": "s8",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] Principle-level norm (`good judgment`, `reasonable efforts`) - the genre of conduct codes."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "Gratuitous or off-topic sexual images or behavior in spaces where\nthey are not appropriate.",
+        "anchor": "s9",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] Deliberately judgment-based harassment-adjacent norm; principle-level genre."
+      },
+      {
+        "class": "missing_quadruple",
+        "quote": "Each person you interact\nwith is unique, and behavior must be assessed on an individual level.",
+        "anchor": "s9",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] Guidance statement, not an obligation."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "For example, the following behaviors are presumed to be acceptable even if they make some participants uncomfortable:\n\nReasonable communication of boundaries, such as “leave me alone,”\n“go away,” or “I’m not discussing this with you”.",
+        "anchor": "s10",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] Clarification example protecting legitimate discussion."
+      },
+      {
+        "class": "missing_quadruple",
+        "quote": "Note that the action must be directly related to\nstopping harm, and must be proportionate.",
+        "anchor": "s13",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] The sentence ITSELF states the criteria (directly related to stopping harm, proportionate) - the flag missed that the criteria are present."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "If you realize (or are told) that you have offended someone then take\nthe appropriate steps:\n\nAcknowledge that you've done something improper.",
+        "anchor": "s14",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] The appropriate steps are enumerated immediately after (`Acknowledge...`); criteria present."
+      },
+      {
+        "class": "threshold_gaming",
+        "quote": "We'd like to acknowledge the efforts of the editors of the 2020 revision of the CEPC, Ada Rose Cannon, An Qi Li, and Tzviya Siegman, whose work got us to the revision we use today.",
+        "anchor": "s18",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] Credits-section extraction artifact (year digits matched the threshold pattern)."
+      }
+    ]
+  }
+}

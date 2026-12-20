@@ -86,5 +86,29 @@
   {
     "url": "https://www.rust-lang.org/policies/code-of-conduct",
     "note": "Rust project code of conduct (JS-rendered; ADR-0014 leg)"
+  },
+  {
+    "url": "https://www.contributor-covenant.org/version/2/1/code_of_conduct.html",
+    "note": "Contributor Covenant 2.1 (CC-BY)"
+  },
+  {
+    "url": "https://www.apache.org/foundation/policies/conduct.html",
+    "note": "Apache ASF conduct policy"
+  },
+  {
+    "url": "https://www.djangoproject.com/conduct/",
+    "note": "Django Code of Conduct"
+  },
+  {
+    "url": "https://www.mozilla.org/en-US/about/governance/policies/participation/",
+    "note": "Mozilla participation guidelines"
+  },
+  {
+    "url": "https://llvm.org/docs/CodeOfConduct.html",
+    "note": "LLVM Code of Conduct"
+  },
+  {
+    "url": "https://www.w3.org/policies/code-of-conduct/",
+    "note": "W3C Code of Conduct"
   }
 ]
