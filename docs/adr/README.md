@@ -22,3 +22,4 @@ deprecated/superseded lifecycle.
 | [0015](0015-llm-kit-wait-for-publish-trigger.md) | llm-kit wait-for-publish with January 15 trigger | accepted | 2026-12-19 |
 | [0016](0016-reference-material-routing.md) | Reference-material routing at stage 0 | accepted | 2026-12-19 |
 | [0017](0017-foundations-first-acquisition.md) | Foundations-first corporate corpus acquisition | accepted | 2026-12-19 |
+| [0018](0018-overlay-proof-before-priors.md) | Overlay proof before priors; flywheel memory | accepted | 2026-12-19 |
