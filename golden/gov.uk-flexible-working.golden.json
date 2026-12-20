@@ -2,7 +2,7 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.golden",
-  "updated_at": "2026-12-20T00:00:47Z",
+  "updated_at": "2026-12-20T02:04:43Z",
   "data": {
     "doc": "gov.uk-flexible-working",
     "doc_type": "reference_material",
@@ -13,7 +13,7 @@
         "anchor": "s3",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] `reasonable manner` is the statutory standard (ERA s.80F); the page reports the law."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] `reasonable manner` is the statutory standard (ERA s.80F); the page reports the law."
       },
       {
         "class": "vague_trigger",
@@ -21,7 +21,7 @@
         "anchor": "s3",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] Statutory examples of the legal standard."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Statutory examples of the legal standard."
       },
       {
         "class": "vague_trigger",
@@ -29,7 +29,7 @@
         "anchor": "s3",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] The tribunal route (the consequence) is stated in this very sentence."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] The tribunal route (the consequence) is stated in this very sentence."
       },
       {
         "class": "missing_quadruple",
@@ -37,7 +37,7 @@
         "anchor": "s3",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] Same statutory-standard argument as #0."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Same statutory-standard argument as #0."
       }
     ]
   }

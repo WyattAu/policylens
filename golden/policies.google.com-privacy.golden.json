@@ -1,0 +1,380 @@
+{
+  "fmt": "estate.data",
+  "ver": 1,
+  "kind": "policylens.golden",
+  "updated_at": "2026-12-20T02:04:43Z",
+  "data": {
+    "doc": "policies.google.com-privacy",
+    "doc_type": "privacy_notice",
+    "findings": [
+      {
+        "class": "discretionary_obligation",
+        "quote": "This Privacy Policy is meant to help you understand what information we collect, why we collect it, and how you can update, manage, export, and delete your information.",
+        "anchor": "s2",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Descriptive purpose statement."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "If European Union or United Kingdom data protection law applies to the processing of your information, you can review the European requirements section below to learn more about your rights and Google’s compliance with these laws.",
+        "anchor": "s2",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Legal-scope statement (EU/UK law applicability)."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "We collect information to provide better services to all our users — from figuring out basic stuff like which language you speak, to more complex things like which ads you’ll find most useful, the people who matter most to you online, or which YouTube videos you might like.",
+        "anchor": "s4",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Descriptive of collection purposes."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "Even if you aren’t signed in to a Google Account, you might choose to provide us with information — like an email address to communicate with Google or receive updates about our services.",
+        "anchor": "s5",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] User-choice description (`might choose to provide`)."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "If you’re using an Android device with Google apps, your device periodically contacts Google servers to provide information about your device and connection to our services.",
+        "anchor": "s6",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Descriptive of device behavior, not a duty."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "We may also receive certain information, such as your general age range, about you from third parties to help us provide age-appropriate experiences.",
+        "anchor": "s8",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Permission qualifier (`may also receive`) - intended permission."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "We may also collect information about you from trusted partners, such as directory services who provide us with business information to be displayed on Google’s services, marketing partners who provide us with information about potential customers of our business services, and security partners who provide us with information to protect against abuse.",
+        "anchor": "s8",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Permission (`may also collect`) - intended permission."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "We may also receive certain information, such as your general age range, about you from third parties to help us provide age-appropriate experiences.",
+        "anchor": "s8",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Permission (`may also receive`)."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "You may choose to allow certain Google services, including services like Search or Gemini Apps, to access data from other Google services you use, such as Google Photos and Workspace apps like Gmail and Drive, in order to provide you with a more personalized experience, subject to the policies and settings of the accessing service.",
+        "anchor": "s13",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] User-choice permission (`You may choose to allow`)."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "You can also visit the Privacy Checkup, which provides an opportunity to review and adjust important privacy settings.",
+        "anchor": "s17",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] User-control permission (`You can also visit`)."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "When you’re signed in, you can always review and update information by visiting the services you use.",
+        "anchor": "s18",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] User-control permission (`you can always review`)."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "When Search Services Personalization is on, these services can provide results, curated feeds, and AI responses that are personalized to you based on info in your Google Account, including Search Services History.",
+        "anchor": "s19",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Feature description (`can provide results`)."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "We provide personal information to our affiliates and other trusted businesses or persons to process it for us, based on our instructions and in compliance with our Privacy Policy and any other appropriate confidentiality and security measures.",
+        "anchor": "s32",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Privacy-notice genre: `trusted businesses` qualifier on a data-sharing permission; enforcement is external (ICO/DPAs)."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "Protect against harm to the rights, property or safety of Google, our users (including taking measures to ensure age-appropriate experiences), or the public.",
+        "anchor": "s33",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] GDPR-art.6(1)(f)-style safety gateway permission."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "We work with the appropriate regulatory authorities, including local data protection authorities, to resolve any complaints regarding the transfer of your data that we cannot resolve with you directly.",
+        "anchor": "s38",
+        "severity": "low",
+        "verdict": "confirmed",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] `We work with the appropriate regulatory authorities`: cooperation commitment with undefined `appropriate` - soft-commitment pattern, same as the Apple complaint-handling catch."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "We maintain servers around the world and your information may be processed on servers located outside of the country where you live.",
+        "anchor": "s38",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Descriptive of server locations."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "If European Union (EU) or United Kingdom (UK) data protection law applies to the processing of your information, we provide the controls described in this policy so you can exercise your rights to request access to, update, remove, and restrict the processing of your information.",
+        "anchor": "s39",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Legal-scope statement."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "We process your data for our legitimate interests and those of third parties while applying appropriate safeguards that protect your privacy.",
+        "anchor": "s41",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] `legitimate interests` is a defined GDPR legal basis, not vague."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "For example, displaying a Google Doodle on the Search homepage to celebrate an event specific to your country, providing security tips adapted to how you use Google products, or tailoring the experience to be age-appropriate, if relevant.",
+        "anchor": "s41",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Illustrative example."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "For example, disclosing limited data to law enforcement authorities whenever appropriate for the purpose of preventing, detecting or investigating crimes.",
+        "anchor": "s41",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Illustrative example of law-enforcement disclosure."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "For example, processing data to detect and combat online child sexual abuse or disclosing data to law enforcement authorities where we have a good faith belief that it is necessary and appropriate for the purpose of preventing an imminent threat to life and the disclosure complies with applicable law.",
+        "anchor": "s41",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Illustrative example (CSAM detection)."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "You can review and control activity data saved as history in your Google Account in My Activity.",
+        "anchor": "s41",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] User-control permission."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "For example, it may help us discover that it’s taking people too long to complete a certain task or that they have trouble finishing steps at all.",
+        "anchor": "s41",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Illustrative example."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "You can review and control activity data saved as history in your Google Account in My Activity.",
+        "anchor": "s41",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] User-control permission (duplicate sentence)."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "You can review and control activity data saved as history in your Google Account in My Activity.",
+        "anchor": "s41",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] User-control permission (duplicate)."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "Google News may provide you with local news results based on your approximate location.",
+        "anchor": "s41",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Feature description."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "Google Search may provide you with results based on your approximate location.",
+        "anchor": "s41",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Feature description."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "You can review and control activity data saved as history in your Google Account in My Activity.",
+        "anchor": "s41",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] User-control permission (duplicate)."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "You can review and control activity data saved as history in your Google Account in My Activity.",
+        "anchor": "s41",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] User-control permission (duplicate)."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "Google services like YouTube Premium and YouTube Music Premium may notify you about upcoming changes to your subscription.",
+        "anchor": "s41",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Feature description (`may notify`)."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "You can review and control activity data saved as history in your Google Account in My Activity.",
+        "anchor": "s41",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] User-control permission (duplicate)."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "You can review and control activity data saved as history in your Google Account in My Activity.",
+        "anchor": "s41",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] User-control permission (duplicate)."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "We change this Privacy Policy from time to time.",
+        "anchor": "s44",
+        "severity": "low",
+        "verdict": "confirmed",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] `We change this Privacy Policy from time to time`: the canonical quiet-change clause - a noticing duty with no defined cadence or notice criteria."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "If changes are significant, we’ll provide a more prominent notice (including, for certain services, email notification of Privacy Policy changes).",
+        "anchor": "s44",
+        "severity": "low",
+        "verdict": "confirmed",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] `If changes are significant`: the materiality criterion for enhanced notice is undefined - pairs with the cadence gap."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "This is information that you provide to us which personally identifies you, such as your name, email address, or billing information, or other data that can be reasonably linked to such information by Google, such as information we associate with your Google Account.",
+        "anchor": "s56",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Definition section."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "For example, a unique identifier such as the Advertising ID is used to provide relevant advertising on Android devices, and can be managed in your device’s settings.",
+        "anchor": "s61",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Illustrative example."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "For example, we may anonymize data, or encrypt data to ensure it can’t be linked to other information about you.",
+        "anchor": "s67",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Illustrative example (anonymization)."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "A flight confirmation email you receive may be used to create a “check-in” button that appears in your Gmail\n\nWhen you purchase services or physical goods from us, you may provide us information like your shipping address or delivery instructions.",
+        "anchor": "s71",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Feature description."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "When we detect spam, malware, illegal content (including child sexual abuse and exploitation material), and other forms of abuse on our systems in violation of our policies, we may disable your account or take other appropriate action.",
+        "anchor": "s72",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Platform-enforcement description."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "In certain circumstances, we may also report the violation to appropriate authorities.",
+        "anchor": "s72",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Enforcement permission (`may also report`) - intended discretion."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "In certain circumstances, we may also report the violation to appropriate authorities.",
+        "anchor": "s72",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Enforcement permission (duplicate)."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "For example, it may help us discover that it’s taking people too long to complete a certain task or that they have trouble finishing steps at all.",
+        "anchor": "s78",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Illustrative example."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "For example, information about security threats can help us notify you if we think your account has been compromised (at which point we can help you take steps to protect your account).",
+        "anchor": "s89",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Feature description."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "For example, we may collect information that’s publicly available online or from other public sources to help train Google’s AI models and build products and features like Google Translate, Gemini Apps, and Cloud AI capabilities.",
+        "anchor": "s90",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Illustrative example (`may collect`)."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "When lots of people start searching for something, it can provide useful information about particular trends at that time.",
+        "anchor": "s99",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Descriptive of search trends."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "For example, we collect information about views and interactions with ads so we can provide aggregated reports to advertisers, like telling them whether we served their ad on a page and whether the ad was likely seen by a viewer.",
+        "anchor": "s108",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Descriptive of ad measurement."
+      }
+    ]
+  }
+}

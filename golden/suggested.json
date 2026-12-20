@@ -710,6 +710,324 @@
       "index": 8,
       "verdict": "false_positive",
       "rationale": "Credits-section extraction artifact (year digits matched the threshold pattern)."
+    },
+    {
+      "doc": "openai.com-policies-usage-policies",
+      "index": 0,
+      "verdict": "false_positive",
+      "rationale": "Principle-level standard (`reasonable bar`) - genre of usage policies."
+    },
+    {
+      "doc": "openai.com-policies-usage-policies",
+      "index": 1,
+      "verdict": "false_positive",
+      "rationale": "Prohibited-category list item; the category is specific, not vague."
+    },
+    {
+      "doc": "openai.com-policies-usage-policies",
+      "index": 2,
+      "verdict": "confirmed",
+      "rationale": "`safeguards designed to reduce exposure to content that may be harmful`: soft child-safety commitment with a vague harm qualifier - the same pattern as the Apple child-data deletion catch."
+    },
+    {
+      "doc": "openai.com-policies-usage-policies",
+      "index": 3,
+      "verdict": "false_positive",
+      "rationale": "Exception mechanism with criteria directionally stated (`provided there are safeguards`); principle-level."
+    },
+    {
+      "doc": "openai.com-policies-usage-policies",
+      "index": 4,
+      "verdict": "false_positive",
+      "rationale": "Reference to requirements stated in the same document."
+    },
+    {
+      "doc": "openai.com-policies-usage-policies",
+      "index": 5,
+      "verdict": "false_positive",
+      "rationale": "Declarative practice statement (`We publish...`), not permission phrasing - the flag misread it."
+    },
+    {
+      "doc": "openai.com-policies-usage-policies",
+      "index": 6,
+      "verdict": "false_positive",
+      "rationale": "User-side duty; the consequence (account action) is stated elsewhere in the policy."
+    },
+    {
+      "doc": "policies.google.com-privacy",
+      "index": 0,
+      "verdict": "false_positive",
+      "rationale": "Descriptive purpose statement."
+    },
+    {
+      "doc": "policies.google.com-privacy",
+      "index": 1,
+      "verdict": "false_positive",
+      "rationale": "Legal-scope statement (EU/UK law applicability)."
+    },
+    {
+      "doc": "policies.google.com-privacy",
+      "index": 2,
+      "verdict": "false_positive",
+      "rationale": "Descriptive of collection purposes."
+    },
+    {
+      "doc": "policies.google.com-privacy",
+      "index": 3,
+      "verdict": "false_positive",
+      "rationale": "User-choice description (`might choose to provide`)."
+    },
+    {
+      "doc": "policies.google.com-privacy",
+      "index": 4,
+      "verdict": "false_positive",
+      "rationale": "Descriptive of device behavior, not a duty."
+    },
+    {
+      "doc": "policies.google.com-privacy",
+      "index": 5,
+      "verdict": "false_positive",
+      "rationale": "Permission qualifier (`may also receive`) - intended permission."
+    },
+    {
+      "doc": "policies.google.com-privacy",
+      "index": 6,
+      "verdict": "false_positive",
+      "rationale": "Permission (`may also collect`) - intended permission."
+    },
+    {
+      "doc": "policies.google.com-privacy",
+      "index": 7,
+      "verdict": "false_positive",
+      "rationale": "Permission (`may also receive`)."
+    },
+    {
+      "doc": "policies.google.com-privacy",
+      "index": 8,
+      "verdict": "false_positive",
+      "rationale": "User-choice permission (`You may choose to allow`)."
+    },
+    {
+      "doc": "policies.google.com-privacy",
+      "index": 9,
+      "verdict": "false_positive",
+      "rationale": "User-control permission (`You can also visit`)."
+    },
+    {
+      "doc": "policies.google.com-privacy",
+      "index": 10,
+      "verdict": "false_positive",
+      "rationale": "User-control permission (`you can always review`)."
+    },
+    {
+      "doc": "policies.google.com-privacy",
+      "index": 11,
+      "verdict": "false_positive",
+      "rationale": "Feature description (`can provide results`)."
+    },
+    {
+      "doc": "policies.google.com-privacy",
+      "index": 12,
+      "verdict": "false_positive",
+      "rationale": "Privacy-notice genre: `trusted businesses` qualifier on a data-sharing permission; enforcement is external (ICO/DPAs)."
+    },
+    {
+      "doc": "policies.google.com-privacy",
+      "index": 13,
+      "verdict": "false_positive",
+      "rationale": "GDPR-art.6(1)(f)-style safety gateway permission."
+    },
+    {
+      "doc": "policies.google.com-privacy",
+      "index": 14,
+      "verdict": "confirmed",
+      "rationale": "`We work with the appropriate regulatory authorities`: cooperation commitment with undefined `appropriate` - soft-commitment pattern, same as the Apple complaint-handling catch."
+    },
+    {
+      "doc": "policies.google.com-privacy",
+      "index": 15,
+      "verdict": "false_positive",
+      "rationale": "Descriptive of server locations."
+    },
+    {
+      "doc": "policies.google.com-privacy",
+      "index": 16,
+      "verdict": "false_positive",
+      "rationale": "Legal-scope statement."
+    },
+    {
+      "doc": "policies.google.com-privacy",
+      "index": 17,
+      "verdict": "false_positive",
+      "rationale": "`legitimate interests` is a defined GDPR legal basis, not vague."
+    },
+    {
+      "doc": "policies.google.com-privacy",
+      "index": 18,
+      "verdict": "false_positive",
+      "rationale": "Illustrative example."
+    },
+    {
+      "doc": "policies.google.com-privacy",
+      "index": 19,
+      "verdict": "false_positive",
+      "rationale": "Illustrative example of law-enforcement disclosure."
+    },
+    {
+      "doc": "policies.google.com-privacy",
+      "index": 20,
+      "verdict": "false_positive",
+      "rationale": "Illustrative example (CSAM detection)."
+    },
+    {
+      "doc": "policies.google.com-privacy",
+      "index": 21,
+      "verdict": "false_positive",
+      "rationale": "User-control permission."
+    },
+    {
+      "doc": "policies.google.com-privacy",
+      "index": 22,
+      "verdict": "false_positive",
+      "rationale": "Illustrative example."
+    },
+    {
+      "doc": "policies.google.com-privacy",
+      "index": 23,
+      "verdict": "false_positive",
+      "rationale": "User-control permission (duplicate sentence)."
+    },
+    {
+      "doc": "policies.google.com-privacy",
+      "index": 24,
+      "verdict": "false_positive",
+      "rationale": "User-control permission (duplicate)."
+    },
+    {
+      "doc": "policies.google.com-privacy",
+      "index": 25,
+      "verdict": "false_positive",
+      "rationale": "Feature description."
+    },
+    {
+      "doc": "policies.google.com-privacy",
+      "index": 26,
+      "verdict": "false_positive",
+      "rationale": "Feature description."
+    },
+    {
+      "doc": "policies.google.com-privacy",
+      "index": 27,
+      "verdict": "false_positive",
+      "rationale": "User-control permission (duplicate)."
+    },
+    {
+      "doc": "policies.google.com-privacy",
+      "index": 28,
+      "verdict": "false_positive",
+      "rationale": "User-control permission (duplicate)."
+    },
+    {
+      "doc": "policies.google.com-privacy",
+      "index": 29,
+      "verdict": "false_positive",
+      "rationale": "Feature description (`may notify`)."
+    },
+    {
+      "doc": "policies.google.com-privacy",
+      "index": 30,
+      "verdict": "false_positive",
+      "rationale": "User-control permission (duplicate)."
+    },
+    {
+      "doc": "policies.google.com-privacy",
+      "index": 31,
+      "verdict": "false_positive",
+      "rationale": "User-control permission (duplicate)."
+    },
+    {
+      "doc": "policies.google.com-privacy",
+      "index": 32,
+      "verdict": "confirmed",
+      "rationale": "`We change this Privacy Policy from time to time`: the canonical quiet-change clause - a noticing duty with no defined cadence or notice criteria."
+    },
+    {
+      "doc": "policies.google.com-privacy",
+      "index": 33,
+      "verdict": "confirmed",
+      "rationale": "`If changes are significant`: the materiality criterion for enhanced notice is undefined - pairs with the cadence gap."
+    },
+    {
+      "doc": "policies.google.com-privacy",
+      "index": 34,
+      "verdict": "false_positive",
+      "rationale": "Definition section."
+    },
+    {
+      "doc": "policies.google.com-privacy",
+      "index": 35,
+      "verdict": "false_positive",
+      "rationale": "Illustrative example."
+    },
+    {
+      "doc": "policies.google.com-privacy",
+      "index": 36,
+      "verdict": "false_positive",
+      "rationale": "Illustrative example (anonymization)."
+    },
+    {
+      "doc": "policies.google.com-privacy",
+      "index": 37,
+      "verdict": "false_positive",
+      "rationale": "Feature description."
+    },
+    {
+      "doc": "policies.google.com-privacy",
+      "index": 38,
+      "verdict": "false_positive",
+      "rationale": "Platform-enforcement description."
+    },
+    {
+      "doc": "policies.google.com-privacy",
+      "index": 39,
+      "verdict": "false_positive",
+      "rationale": "Enforcement permission (`may also report`) - intended discretion."
+    },
+    {
+      "doc": "policies.google.com-privacy",
+      "index": 40,
+      "verdict": "false_positive",
+      "rationale": "Enforcement permission (duplicate)."
+    },
+    {
+      "doc": "policies.google.com-privacy",
+      "index": 41,
+      "verdict": "false_positive",
+      "rationale": "Illustrative example."
+    },
+    {
+      "doc": "policies.google.com-privacy",
+      "index": 42,
+      "verdict": "false_positive",
+      "rationale": "Feature description."
+    },
+    {
+      "doc": "policies.google.com-privacy",
+      "index": 43,
+      "verdict": "false_positive",
+      "rationale": "Illustrative example (`may collect`)."
+    },
+    {
+      "doc": "policies.google.com-privacy",
+      "index": 44,
+      "verdict": "false_positive",
+      "rationale": "Descriptive of search trends."
+    },
+    {
+      "doc": "policies.google.com-privacy",
+      "index": 45,
+      "verdict": "false_positive",
+      "rationale": "Descriptive of ad measurement."
     }
   ]
 }

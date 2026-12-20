@@ -2,7 +2,7 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.golden",
-  "updated_at": "2026-12-20T00:00:47Z",
+  "updated_at": "2026-12-20T02:04:43Z",
   "data": {
     "doc": "gov.uk-night-working-hours",
     "doc_type": "reference_material",
@@ -13,7 +13,7 @@
         "anchor": "s2",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] Statutory definition (3 hours)."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Statutory definition (3 hours)."
       },
       {
         "class": "threshold_gaming",
@@ -21,7 +21,7 @@
         "anchor": "s2",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] Statutory period definition (7 hours incl. midnight-5am)."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Statutory period definition (7 hours incl. midnight-5am)."
       },
       {
         "class": "missing_quadruple",
@@ -29,7 +29,7 @@
         "anchor": "s2",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] Genre: statutory page."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Genre: statutory page."
       },
       {
         "class": "missing_quadruple",
@@ -37,7 +37,7 @@
         "anchor": "s2",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] Statutory writing requirement; remedy stated elsewhere on the page."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Statutory writing requirement; remedy stated elsewhere on the page."
       },
       {
         "class": "threshold_gaming",
@@ -45,7 +45,7 @@
         "anchor": "s5",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] Statutory limit (8-hour average)."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Statutory limit (8-hour average)."
       },
       {
         "class": "threshold_gaming",
@@ -53,7 +53,7 @@
         "anchor": "s5",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] Statutory averaging convention (17 weeks, up to 52 by agreement)."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Statutory averaging convention (17 weeks, up to 52 by agreement)."
       },
       {
         "class": "missing_quadruple",
@@ -61,7 +61,7 @@
         "anchor": "s5",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] Genre: statutory page."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Genre: statutory page."
       },
       {
         "class": "exception_without_criteria",
@@ -69,7 +69,7 @@
         "anchor": "s6",
         "severity": "medium",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] Variation requires written agreement; the criteria leg is present in the statutory text."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Variation requires written agreement; the criteria leg is present in the statutory text."
       },
       {
         "class": "missing_quadruple",
@@ -77,7 +77,7 @@
         "anchor": "s6",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] Genre: statutory page."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Genre: statutory page."
       },
       {
         "class": "threshold_gaming",
@@ -85,7 +85,7 @@
         "anchor": "s7",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] Statutory special-hazards limit."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Statutory special-hazards limit."
       },
       {
         "class": "missing_quadruple",
@@ -93,7 +93,7 @@
         "anchor": "s7",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] Statutory risk-assessment duty; enforcement via HSE/tribunal."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Statutory risk-assessment duty; enforcement via HSE/tribunal."
       },
       {
         "class": "threshold_gaming",
@@ -101,7 +101,7 @@
         "anchor": "s8",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] Statutory record-keeping period (2 years)."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Statutory record-keeping period (2 years)."
       },
       {
         "class": "missing_quadruple",
@@ -109,7 +109,7 @@
         "anchor": "s8",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] Genre: statutory page."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Genre: statutory page."
       },
       {
         "class": "missing_quadruple",
@@ -117,7 +117,7 @@
         "anchor": "s8",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] Genre: statutory page."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Genre: statutory page."
       }
     ]
   }

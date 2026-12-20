@@ -2,7 +2,7 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.golden",
-  "updated_at": "2026-12-20T00:00:47Z",
+  "updated_at": "2026-12-20T02:04:43Z",
   "data": {
     "doc": "gov.uk-whistleblowing",
     "doc_type": "reference_material",
@@ -13,7 +13,7 @@
         "anchor": "s2",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] Statutory public-interest test (PIDA); the page reports the law."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Statutory public-interest test (PIDA); the page reports the law."
       },
       {
         "class": "missing_quadruple",
@@ -21,7 +21,7 @@
         "anchor": "s2",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] Statutory test explanation."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Statutory test explanation."
       }
     ]
   }

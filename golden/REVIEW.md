@@ -4,6 +4,8 @@ Flip `verdict` to `confirmed` or `false_positive` in each envelope;
 unverified findings do not count toward precision (ADR-0010).
 
 - `apple.com-legal-privacy-en-wwgolden.json` - 28 findings to review
+- `openai.com-policies-usage-policiesgolden.json` - 7 findings to review
+- `policies.google.com-privacygolden.json` - 46 findings to review
 - `apache.org-foundation-policies-conduct.htmlgolden.json` - 11 findings to review
 - `contributor-covenant.org-version-2-1-code-of-conduct.htmlgolden.json` - 4 findings to review
 - `gov.uk-agency-workers-your-rightsgolden.json` - 0 findings to review

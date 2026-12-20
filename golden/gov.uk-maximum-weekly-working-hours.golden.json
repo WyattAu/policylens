@@ -2,7 +2,7 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.golden",
-  "updated_at": "2026-12-20T00:00:47Z",
+  "updated_at": "2026-12-20T02:04:43Z",
   "data": {
     "doc": "gov.uk-maximum-weekly-working-hours",
     "doc_type": "reference_material",
@@ -13,7 +13,7 @@
         "anchor": "s2",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] Statutory limit (48 hours) with stated averaging convention."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Statutory limit (48 hours) with stated averaging convention."
       },
       {
         "class": "threshold_gaming",
@@ -21,7 +21,7 @@
         "anchor": "s2",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] Statutory opt-out, precisely stated."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Statutory opt-out, precisely stated."
       },
       {
         "class": "threshold_gaming",
@@ -29,7 +29,7 @@
         "anchor": "s2",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] Statutory young-worker limit."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Statutory young-worker limit."
       },
       {
         "class": "threshold_gaming",
@@ -37,7 +37,7 @@
         "anchor": "s3",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] Descriptive of statutory exceptions."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Descriptive of statutory exceptions."
       },
       {
         "class": "missing_quadruple",
@@ -45,7 +45,7 @@
         "anchor": "s3",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] Genre: statutory page."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Genre: statutory page."
       }
     ]
   }

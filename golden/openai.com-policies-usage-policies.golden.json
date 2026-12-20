@@ -1,0 +1,68 @@
+{
+  "fmt": "estate.data",
+  "ver": 1,
+  "kind": "policylens.golden",
+  "updated_at": "2026-12-20T02:04:43Z",
+  "data": {
+    "doc": "openai.com-policies-usage-policies",
+    "doc_type": "code_of_conduct",
+    "findings": [
+      {
+        "class": "vague_trigger",
+        "quote": "Our terms and policies—including these Usage Policies—set a reasonable bar for acceptable use.",
+        "anchor": "s2",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Principle-level standard (`reasonable bar`) - genre of usage policies."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "real money gambling\n\nbuilding or offering AI tools that provide others with tailored advice that requires a license, without appropriate involvement by a licensed professional.",
+        "anchor": "s2",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Prohibited-category list item; the category is specific, not vague."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "We build age-appropriate safeguards designed to reduce exposure to content that may be harmful or developmentally inappropriate.",
+        "anchor": "s2",
+        "severity": "low",
+        "verdict": "confirmed",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] `safeguards designed to reduce exposure to content that may be harmful`: soft child-safety commitment with a vague harm qualifier - the same pattern as the Apple child-data deletion catch."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "Some otherwise prohibited uses of our services are beneficial to society provided there are appropriate safeguards.",
+        "anchor": "s2",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Exception mechanism with criteria directionally stated (`provided there are safeguards`); principle-level."
+      },
+      {
+        "class": "vague_trigger",
+        "quote": "Subject to the requirements described above, and as described in our Principles for National Security Partnerships⁠(opens in a new window), we support national security, intelligence, and law enforcement uses of our services that benefit people, strengthen democratic governance, and preserve appropriate human judgment and accountability.",
+        "anchor": "s2",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Reference to requirements stated in the same document."
+      },
+      {
+        "class": "discretionary_obligation",
+        "quote": "We publish what our systems can and can’t do, share research and updates, and provide a simple way to report misuse.",
+        "anchor": "s2",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Declarative practice statement (`We publish...`), not permission phrasing - the flag misread it."
+      },
+      {
+        "class": "missing_quadruple",
+        "quote": "When using OpenAI’s services, you must follow our Usage Policies.",
+        "anchor": "s3",
+        "severity": "low",
+        "verdict": "false_positive",
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] User-side duty; the consequence (account action) is stated elsewhere in the policy."
+      }
+    ]
+  }
+}

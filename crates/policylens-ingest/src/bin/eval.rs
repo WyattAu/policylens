@@ -61,6 +61,47 @@ fn main() {
         }
     }
     totals.print();
+
+    // Flywheel memory (ADR-0018): append this run as an eval-history
+    // envelope so precision and confirmed-yield trend over corpus and
+    // label growth.
+    let history_dir = "eval-history";
+    std::fs::create_dir_all(history_dir).unwrap_or_else(|e| {
+        eprintln!("cannot create {history_dir}: {e}");
+        std::process::exit(2);
+    });
+    let stamp = time::OffsetDateTime::now_utc()
+        .format(&time::macros::format_description!(
+            "[year]-[month]-[day]T[hour]:[minute]:[second]Z"
+        ))
+        .unwrap_or_else(|_| String::from("1970-01-01T00:00:00Z"));
+    let run = serde_json::json!({
+        "fmt": "estate.data",
+        "ver": 1,
+        "kind": "policylens.eval-history",
+        "updated_at": stamp,
+        "data": {
+            "measured_at": stamp,
+            "topn": TOPN,
+            "confirmed": totals.confirmed,
+            "reviewed": totals.reviewed,
+            "measured_docs": totals.measured_docs,
+            "no_findings_docs": totals.no_findings_docs,
+            "unreviewed_pending": totals.unreviewed_pending,
+            "reference_docs": totals.reference_docs,
+        }
+    });
+    let stamp_slug = stamp.replace(['-', ':'], "");
+    let history_path = format!("{history_dir}/run-{stamp_slug}.json");
+    std::fs::write(
+        &history_path,
+        serde_json::to_string_pretty(&run).map_or(Vec::new(), std::string::String::into_bytes),
+    )
+    .unwrap_or_else(|e| {
+        eprintln!("cannot write {history_path}: {e}");
+        std::process::exit(2);
+    });
+    println!("history: {history_path}");
 }
 
 /// Collect golden envelope paths, sorted.

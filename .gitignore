@@ -9,3 +9,5 @@ bench/current.tsv
 
 # generated reports (regenerable via cargo run --bin report)
 reports/
+eval-history/
+seeds/overlay-proof.json

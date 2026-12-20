@@ -2,7 +2,7 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.golden",
-  "updated_at": "2026-12-20T00:00:47Z",
+  "updated_at": "2026-12-20T02:04:43Z",
   "data": {
     "doc": "w3.org-policies-code-of-conduct",
     "doc_type": "code_of_conduct",
@@ -13,7 +13,7 @@
         "anchor": "s5",
         "severity": "low",
         "verdict": "confirmed",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] `routinely` on the CEPC update duty: vague cadence with no review interval - the same soft-commitment pattern as Apple's `from time to time`, but on a duty rather than a permission."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] `routinely` on the CEPC update duty: vague cadence with no review interval - the same soft-commitment pattern as Apple's `from time to time`, but on a duty rather than a permission."
       },
       {
         "class": "vague_trigger",
@@ -21,7 +21,7 @@
         "anchor": "s8",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] Principle-level conduct norm; the CEPC's own interpretation guidance covers tone. Genre-intentional."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Principle-level conduct norm; the CEPC's own interpretation guidance covers tone. Genre-intentional."
       },
       {
         "class": "vague_trigger",
@@ -29,7 +29,7 @@
         "anchor": "s8",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] Principle-level norm (`good judgment`, `reasonable efforts`) - the genre of conduct codes."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Principle-level norm (`good judgment`, `reasonable efforts`) - the genre of conduct codes."
       },
       {
         "class": "vague_trigger",
@@ -37,7 +37,7 @@
         "anchor": "s9",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] Deliberately judgment-based harassment-adjacent norm; principle-level genre."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Deliberately judgment-based harassment-adjacent norm; principle-level genre."
       },
       {
         "class": "missing_quadruple",
@@ -45,7 +45,7 @@
         "anchor": "s9",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] Guidance statement, not an obligation."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Guidance statement, not an obligation."
       },
       {
         "class": "vague_trigger",
@@ -53,7 +53,7 @@
         "anchor": "s10",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] Clarification example protecting legitimate discussion."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Clarification example protecting legitimate discussion."
       },
       {
         "class": "missing_quadruple",
@@ -61,7 +61,7 @@
         "anchor": "s13",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] The sentence ITSELF states the criteria (directly related to stopping harm, proportionate) - the flag missed that the criteria are present."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] The sentence ITSELF states the criteria (directly related to stopping harm, proportionate) - the flag missed that the criteria are present."
       },
       {
         "class": "vague_trigger",
@@ -69,7 +69,7 @@
         "anchor": "s14",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] The appropriate steps are enumerated immediately after (`Acknowledge...`); criteria present."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] The appropriate steps are enumerated immediately after (`Acknowledge...`); criteria present."
       },
       {
         "class": "threshold_gaming",
@@ -77,7 +77,7 @@
         "anchor": "s18",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] Credits-section extraction artifact (year digits matched the threshold pattern)."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Credits-section extraction artifact (year digits matched the threshold pattern)."
       }
     ]
   }

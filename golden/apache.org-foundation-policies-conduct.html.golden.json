@@ -2,7 +2,7 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.golden",
-  "updated_at": "2026-12-20T00:00:47Z",
+  "updated_at": "2026-12-20T02:04:43Z",
   "data": {
     "doc": "apache.org-foundation-policies-conduct.html",
     "doc_type": "code_of_conduct",
@@ -13,7 +13,7 @@
         "anchor": "s4",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] ASF conduct policy grants responsibilities explicitly (right AND responsibility) or names the deciding body; criteria for delegation/recusal are enumerated in the text."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] ASF conduct policy grants responsibilities explicitly (right AND responsibility) or names the deciding body; criteria for delegation/recusal are enumerated in the text."
       },
       {
         "class": "vague_trigger",
@@ -21,7 +21,7 @@
         "anchor": "s4",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] ASF conduct policy grants responsibilities explicitly (right AND responsibility) or names the deciding body; criteria for delegation/recusal are enumerated in the text."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] ASF conduct policy grants responsibilities explicitly (right AND responsibility) or names the deciding body; criteria for delegation/recusal are enumerated in the text."
       },
       {
         "class": "vague_trigger",
@@ -29,7 +29,7 @@
         "anchor": "s4",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] ASF conduct policy grants responsibilities explicitly (right AND responsibility) or names the deciding body; criteria for delegation/recusal are enumerated in the text."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] ASF conduct policy grants responsibilities explicitly (right AND responsibility) or names the deciding body; criteria for delegation/recusal are enumerated in the text."
       },
       {
         "class": "discretionary_obligation",
@@ -37,7 +37,7 @@
         "anchor": "s4",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] ASF conduct policy grants responsibilities explicitly (right AND responsibility) or names the deciding body; criteria for delegation/recusal are enumerated in the text."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] ASF conduct policy grants responsibilities explicitly (right AND responsibility) or names the deciding body; criteria for delegation/recusal are enumerated in the text."
       },
       {
         "class": "vague_trigger",
@@ -45,7 +45,7 @@
         "anchor": "s5",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] ASF conduct policy grants responsibilities explicitly (right AND responsibility) or names the deciding body; criteria for delegation/recusal are enumerated in the text."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] ASF conduct policy grants responsibilities explicitly (right AND responsibility) or names the deciding body; criteria for delegation/recusal are enumerated in the text."
       },
       {
         "class": "discretionary_obligation",
@@ -53,7 +53,7 @@
         "anchor": "s5",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] ASF conduct policy grants responsibilities explicitly (right AND responsibility) or names the deciding body; criteria for delegation/recusal are enumerated in the text."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] ASF conduct policy grants responsibilities explicitly (right AND responsibility) or names the deciding body; criteria for delegation/recusal are enumerated in the text."
       },
       {
         "class": "missing_quadruple",
@@ -61,7 +61,7 @@
         "anchor": "s5",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] ASF conduct policy grants responsibilities explicitly (right AND responsibility) or names the deciding body; criteria for delegation/recusal are enumerated in the text."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] ASF conduct policy grants responsibilities explicitly (right AND responsibility) or names the deciding body; criteria for delegation/recusal are enumerated in the text."
       },
       {
         "class": "vague_trigger",
@@ -69,7 +69,7 @@
         "anchor": "s7",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] ASF conduct policy grants responsibilities explicitly (right AND responsibility) or names the deciding body; criteria for delegation/recusal are enumerated in the text."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] ASF conduct policy grants responsibilities explicitly (right AND responsibility) or names the deciding body; criteria for delegation/recusal are enumerated in the text."
       },
       {
         "class": "discretionary_obligation",
@@ -77,7 +77,7 @@
         "anchor": "s7",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] ASF conduct policy grants responsibilities explicitly (right AND responsibility) or names the deciding body; criteria for delegation/recusal are enumerated in the text."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] ASF conduct policy grants responsibilities explicitly (right AND responsibility) or names the deciding body; criteria for delegation/recusal are enumerated in the text."
       },
       {
         "class": "discretionary_obligation",
@@ -85,7 +85,7 @@
         "anchor": "s7",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] ASF conduct policy grants responsibilities explicitly (right AND responsibility) or names the deciding body; criteria for delegation/recusal are enumerated in the text."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] ASF conduct policy grants responsibilities explicitly (right AND responsibility) or names the deciding body; criteria for delegation/recusal are enumerated in the text."
       },
       {
         "class": "vague_trigger",
@@ -93,7 +93,7 @@
         "anchor": "s8",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] ASF conduct policy grants responsibilities explicitly (right AND responsibility) or names the deciding body; criteria for delegation/recusal are enumerated in the text."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] ASF conduct policy grants responsibilities explicitly (right AND responsibility) or names the deciding body; criteria for delegation/recusal are enumerated in the text."
       }
     ]
   }

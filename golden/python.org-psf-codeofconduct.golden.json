@@ -2,7 +2,7 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "policylens.golden",
-  "updated_at": "2026-12-20T00:00:47Z",
+  "updated_at": "2026-12-20T02:04:43Z",
   "data": {
     "doc": "python.org-psf-codeofconduct",
     "doc_type": "code_of_conduct",
@@ -13,7 +13,7 @@
         "anchor": "s7",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] Process description of the enforcement committee; `vague` flag lands on narrative, not on a duty."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Process description of the enforcement committee; `vague` flag lands on narrative, not on a duty."
       },
       {
         "class": "missing_quadruple",
@@ -21,7 +21,7 @@
         "anchor": "s8",
         "severity": "low",
         "verdict": "confirmed",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] Mandatory provision (events MUST provide a CoC committee) with no stated consequence for events that fail to provide one - a genuine quadruple gap in the enforcement instrument."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Mandatory provision (events MUST provide a CoC committee) with no stated consequence for events that fail to provide one - a genuine quadruple gap in the enforcement instrument."
       },
       {
         "class": "missing_quadruple",
@@ -29,7 +29,7 @@
         "anchor": "s8",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] The duty is self-executing (publish contact info); the mechanism is the deliverable."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] The duty is self-executing (publish contact info); the mechanism is the deliverable."
       },
       {
         "class": "missing_quadruple",
@@ -37,7 +37,7 @@
         "anchor": "s8",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] Explicitly discretionary by design: `may (but is not required to)` - deliberate discretion, not a defect."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Explicitly discretionary by design: `may (but is not required to)` - deliberate discretion, not a defect."
       },
       {
         "class": "discretionary_obligation",
@@ -45,7 +45,7 @@
         "anchor": "s9",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] Permission phrasing on moderator disagreement handling; deliberate design."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Permission phrasing on moderator disagreement handling; deliberate design."
       },
       {
         "class": "missing_quadruple",
@@ -53,7 +53,7 @@
         "anchor": "s9",
         "severity": "low",
         "verdict": "false_positive",
-        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T00:00:47Z] Scope statement misread as an obligation; `applies to` defines coverage, not a duty."
+        "note": "[llm-seed suggestion; operator-confirmed 2026-12-20T02:04:43Z] Scope statement misread as an obligation; `applies to` defines coverage, not a duty."
       }
     ]
   }
