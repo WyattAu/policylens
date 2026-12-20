@@ -7,118 +7,215 @@
 use policylens_core::{eval_precision_at_topn, gate, run_static_passes};
 
 use policylens_ingest::envelope::{corpus_files, load_golden, load_policydoc};
+use std::collections::BTreeMap;
 use std::fmt::Write as _;
 
 const TOPN: usize = 5;
 
+/// One golden document paired with its corpus document, plus the name.
+struct Paired {
+    name: String,
+    golden: policylens_core::GoldenRecord,
+    doc: policylens_core::PolicyDoc,
+}
+
 fn main() {
-    let mut golden_files = corpus_files("golden");
-    golden_files.retain(|f| f.ends_with(".golden.json"));
-    golden_files.sort();
-    if golden_files.is_empty() {
+    let files = golden_files();
+    if files.is_empty() {
         eprintln!("no golden envelopes in golden/");
         std::process::exit(2);
     }
+    let corpus = load_corpus();
+    let mut totals = Totals::default();
+    for Paired { name, golden, doc } in pairs(&files, &corpus) {
+        match measure_doc(&doc, &golden, TOPN) {
+            Measurement::Reference { findings } => {
+                // ADR-0016: reference material is informational; its
+                // findings stay golden-recorded but exit the
+                // denominator.
+                totals.reference_docs += 1;
+                println!(
+                    "{name}: REFERENCE (informational only) - {findings} findings, excluded from precision"
+                );
+            }
+            Measurement::NoFindings => {
+                totals.no_findings_docs += 1;
+                println!("{name}: no findings (nothing to review)");
+            }
+            Measurement::Unreviewed { findings } => {
+                totals.unreviewed_pending += 1;
+                println!(
+                    "{name}: {findings} findings, 0 verdicts cast (review in golden/{name}.golden.json)"
+                );
+            }
+            Measurement::Measured {
+                confirmed,
+                reviewed,
+                text,
+            } => {
+                totals.measured_docs += 1;
+                totals.confirmed += confirmed;
+                totals.reviewed += reviewed;
+                println!("{name}: {text}");
+            }
+        }
+    }
+    totals.print();
+}
 
-    let mut corpus: std::collections::BTreeMap<String, policylens_core::PolicyDoc> =
-        std::collections::BTreeMap::new();
+/// Collect golden envelope paths, sorted.
+fn golden_files() -> Vec<String> {
+    let mut files = corpus_files("golden");
+    files.retain(|f| f.ends_with(".golden.json"));
+    files.sort();
+    files
+}
+
+/// Load every corpus document (both directories, ADR-0012) keyed by
+/// envelope stem.
+fn load_corpus() -> BTreeMap<String, policylens_core::PolicyDoc> {
+    let mut corpus: BTreeMap<String, policylens_core::PolicyDoc> = BTreeMap::new();
     for dir in ["corpus", "corpus-local"] {
         for file in corpus_files(dir) {
+            let Some(name) = file
+                .rsplit('/')
+                .next()
+                .and_then(|s| s.strip_suffix(".json"))
+            else {
+                continue;
+            };
             if let Ok(raw) = std::fs::read_to_string(&file) {
-                if let Some(name) = file
-                    .rsplit('/')
-                    .next()
-                    .and_then(|s| s.strip_suffix(".json"))
-                {
-                    if let Ok(doc) = load_policydoc(&raw) {
-                        corpus.insert(String::from(name), doc);
-                    }
+                if let Ok(doc) = load_policydoc(&raw) {
+                    corpus.insert(String::from(name), doc);
                 }
             }
         }
     }
+    corpus
+}
 
-    let mut total_confirmed: usize = 0;
-    let mut total_reviewed: usize = 0;
-    let mut measured_docs: usize = 0;
-    let mut no_findings_docs: usize = 0;
-    let mut unreviewed_pending: usize = 0;
-    let mut reference_docs: usize = 0;
-    for gfile in &golden_files {
-        let Ok(raw) = std::fs::read_to_string(gfile) else {
+/// Pair each golden record with its corpus document; goldens without a
+/// corpus document are reported as skipped.
+fn pairs(files: &[String], corpus: &BTreeMap<String, policylens_core::PolicyDoc>) -> Vec<Paired> {
+    let mut out: Vec<Paired> = Vec::new();
+    for file in files {
+        let Ok(raw) = std::fs::read_to_string(file) else {
             continue;
         };
-        let name = gfile
+        let Some(name) = file
             .rsplit('/')
             .next()
             .and_then(|s| s.strip_suffix(".golden.json"))
-            .unwrap_or_default()
-            .to_string();
-        let golden = match load_golden(&raw) {
-            Ok(g) => g,
-            Err(e) => {
-                println!("SKIP {name}: envelope rejected: {e}");
-                continue;
-            }
+        else {
+            continue;
         };
-        let Some(doc) = corpus.get(&name) else {
+        let Ok(golden) = load_golden(&raw) else {
+            println!("SKIP {name}: envelope rejected");
+            continue;
+        };
+        let Some(doc) = corpus.get(name) else {
             println!("SKIP {name}: no corpus document");
             continue;
         };
-        let findings = run_static_passes(doc);
-        let report = gate(doc, findings);
-        if doc.doc_type == policylens_core::DocType::ReferenceMaterial {
-            // ADR-0016: reference material is informational; its findings
-            // stay golden-recorded but exit the precision denominator.
-            reference_docs += 1;
-            println!(
-                "{name}: REFERENCE (informational only) - {} findings, excluded from precision",
-                report.accepted.len()
-            );
-            continue;
-        }
-        let eval = eval_precision_at_topn(&report.accepted, &golden, TOPN);
-        let doc_confirmed: usize = eval.classes.iter().map(|c| c.confirmed).sum();
-        let doc_reviewed: usize = eval.classes.iter().map(|c| c.reviewed).sum();
-        if doc_reviewed == 0 {
-            if report.accepted.is_empty() {
-                no_findings_docs += 1;
-                println!("{name}: no findings (nothing to review)");
-            } else {
-                unreviewed_pending += 1;
-                println!(
-                    "{name}: {} findings, 0 verdicts cast (review in golden/{name}.golden.json)",
-                    report.accepted.len()
-                );
-            }
-            continue;
-        }
-        measured_docs += 1;
-        total_confirmed += doc_confirmed;
-        total_reviewed += doc_reviewed;
-        let mut line = format!("{name}: precision@{TOPN} overall {doc_confirmed}/{doc_reviewed}");
-        for cp in &eval.classes {
-            if cp.reviewed > 0 {
-                let _ = write!(
-                    line,
-                    " [{} {}/{}]",
-                    cp.class.slug(),
-                    cp.confirmed,
-                    cp.reviewed
-                );
-            }
-        }
-        println!("{line}");
+        out.push(Paired {
+            name: String::from(name),
+            golden,
+            doc: doc.clone(),
+        });
     }
-    if total_reviewed > 0 {
-        let p = f64::from(u32::try_from(total_confirmed).unwrap_or(0))
-            / f64::from(u32::try_from(total_reviewed).unwrap_or(1));
+    out
+}
+
+/// Aggregate counters for the corpus-wide summary.
+#[derive(Default)]
+struct Totals {
+    confirmed: usize,
+    reviewed: usize,
+    measured_docs: usize,
+    no_findings_docs: usize,
+    unreviewed_pending: usize,
+    reference_docs: usize,
+}
+
+impl Totals {
+    /// Print the corpus-wide summary line.
+    fn print(&self) {
+        if self.reviewed == 0 {
+            println!(
+                "no verdicts cast yet across {} docs; run apply_suggestions --confirm after review",
+                self.unreviewed_pending
+            );
+            return;
+        }
+        let p = f64::from(u32::try_from(self.confirmed).unwrap_or(0))
+            / f64::from(u32::try_from(self.reviewed).unwrap_or(1));
         println!(
-            "corpus precision: {total_confirmed}/{total_reviewed} = {p:.2} across {measured_docs} measured docs ({no_findings_docs} without findings, {reference_docs} reference)"
+            "corpus precision: {}/{} = {p:.2} across {} measured docs ({} without findings, {} reference)",
+            self.confirmed,
+            self.reviewed,
+            self.measured_docs,
+            self.no_findings_docs,
+            self.reference_docs
         );
-    } else {
-        println!(
-            "no verdicts cast yet across {unreviewed_pending} docs; run apply_suggestions --confirm after review"
-        );
+    }
+}
+
+/// Per-document measurement outcome.
+enum Measurement {
+    /// Reference material: informational, excluded from the denominator
+    /// (ADR-0016).
+    Reference { findings: usize },
+    /// No findings at all; nothing to review.
+    NoFindings,
+    /// Findings exist but no verdicts are cast.
+    Unreviewed { findings: usize },
+    /// Measured: counts plus the rendered summary text.
+    Measured {
+        confirmed: usize,
+        reviewed: usize,
+        text: String,
+    },
+}
+
+/// Measure one document against its golden record (ADR-0010, ADR-0016).
+fn measure_doc(
+    doc: &policylens_core::PolicyDoc,
+    golden: &policylens_core::GoldenRecord,
+    topn: usize,
+) -> Measurement {
+    let findings = run_static_passes(doc);
+    let report = gate(doc, findings);
+    if doc.doc_type == policylens_core::DocType::ReferenceMaterial {
+        return Measurement::Reference {
+            findings: report.accepted.len(),
+        };
+    }
+    if report.accepted.is_empty() {
+        return Measurement::NoFindings;
+    }
+    let eval = eval_precision_at_topn(&report.accepted, golden, topn);
+    let confirmed: usize = eval.classes.iter().map(|c| c.confirmed).sum();
+    let reviewed: usize = eval.classes.iter().map(|c| c.reviewed).sum();
+    if reviewed == 0 {
+        return Measurement::Unreviewed {
+            findings: report.accepted.len(),
+        };
+    }
+    let mut text = format!("precision@{topn} overall {confirmed}/{reviewed}");
+    for cp in &eval.classes {
+        if cp.reviewed > 0 {
+            let _ = write!(
+                text,
+                " [{} {}/{}]",
+                cp.class.slug(),
+                cp.confirmed,
+                cp.reviewed
+            );
+        }
+    }
+    Measurement::Measured {
+        confirmed,
+        reviewed,
+        text,
     }
 }
