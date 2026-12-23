@@ -4,7 +4,7 @@
 //! (`apply_suggestions --confirm`); this command then reports the
 //! measured precision per document and across the corpus.
 
-use policylens_core::{eval_precision_at_topn, gate, run_static_passes};
+use policylens_core::{eval_precision_at_topn, gate, run_analysis};
 
 use policylens_ingest::envelope::{corpus_files, load_golden, load_policydoc};
 use std::collections::BTreeMap;
@@ -224,7 +224,7 @@ fn measure_doc(
     golden: &policylens_core::GoldenRecord,
     topn: usize,
 ) -> Measurement {
-    let findings = run_static_passes(doc);
+    let findings = run_analysis(doc);
     let report = gate(doc, findings);
     if doc.doc_type == policylens_core::DocType::ReferenceMaterial {
         return Measurement::Reference {

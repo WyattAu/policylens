@@ -23,6 +23,7 @@ pub mod finding;
 pub mod golden;
 pub mod passes;
 pub mod policydoc;
+pub mod priors;
 pub mod taxonomy;
 pub mod versiondiff;
 
@@ -36,5 +37,6 @@ pub use passes::{run_static_passes, split_sentences, tag_modality};
 pub use policydoc::{
     DocType, Modality, NormativeSentence, PolicyDoc, PolicyMetadata, Section, Source, VersionRecord,
 };
+pub use priors::{apply_priors, run_analysis};
 pub use taxonomy::DefectClass;
 pub use versiondiff::{diff_versions, VersionDiff};

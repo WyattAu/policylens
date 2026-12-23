@@ -4,7 +4,7 @@
 //! per-document scorecard. This is the REQ-D-003 real-text validation
 //! harness.
 
-use policylens_core::{gate, run_static_passes, DefectClass};
+use policylens_core::{gate, run_analysis, DefectClass};
 use policylens_ingest::envelope::{corpus_files, load_policydoc};
 use policylens_ingest::quality_signal;
 
@@ -32,7 +32,7 @@ fn main() {
                 continue;
             }
         };
-        let findings = run_static_passes(&doc);
+        let findings = run_analysis(&doc);
         let report = gate(&doc, findings);
         total += report.accepted.len();
         rejected_total += report.rejected.len();

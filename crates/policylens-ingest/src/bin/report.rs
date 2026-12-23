@@ -2,7 +2,7 @@
 //! document plus a cross-corpus summary (ADR-0001 deliverable, ADR-0011
 //! Phase 0 item 1). Reads both corpus directories (ADR-0012 split).
 
-use policylens_core::{gate, run_static_passes};
+use policylens_core::{gate, run_analysis};
 use policylens_ingest::envelope::{corpus_files, load_policydoc};
 use policylens_report::{render_report, render_summary, SummaryRow};
 
@@ -43,7 +43,7 @@ fn main() {
                 continue;
             }
         };
-        let findings = run_static_passes(&doc);
+        let findings = run_analysis(&doc);
         let report = gate(&doc, findings);
         total += report.accepted.len();
         let max_severity = report.accepted.iter().map(|f| f.severity).max();

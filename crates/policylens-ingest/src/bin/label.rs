@@ -4,7 +4,7 @@
 //! verdicts to `confirmed` / `false_positive` in the envelopes; the
 //! next run reports precision per document and per class.
 
-use policylens_core::{gate, run_static_passes, GoldenFinding, GoldenRecord, Verdict};
+use policylens_core::{gate, run_analysis, GoldenFinding, GoldenRecord, Verdict};
 use policylens_ingest::envelope::{corpus_files, load_policydoc, write_golden};
 
 use std::fmt::Write as _;
@@ -59,7 +59,7 @@ fn main() {
                 continue;
             }
         };
-        let findings = run_static_passes(&doc);
+        let findings = run_analysis(&doc);
         let report = gate(&doc, findings);
         let record = GoldenRecord {
             doc: name.clone(),
