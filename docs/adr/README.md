@@ -23,3 +23,4 @@ deprecated/superseded lifecycle.
 | [0016](0016-reference-material-routing.md) | Reference-material routing at stage 0 | accepted | 2026-12-19 |
 | [0017](0017-foundations-first-acquisition.md) | Foundations-first corporate corpus acquisition | accepted | 2026-12-19 |
 | [0018](0018-overlay-proof-before-priors.md) | Overlay proof before priors; flywheel memory | accepted | 2026-12-19 |
+| [0019](0019-measured-doc-type-priors.md) | Measured doc-type priors, demote-only with a Low floor | accepted | 2026-12-23 |
